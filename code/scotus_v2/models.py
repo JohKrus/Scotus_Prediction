@@ -14,6 +14,10 @@ from scotus_v2 import config, keys
 
 log = logging.getLogger(__name__)
 
+# Extra prediction models (config.yaml: extra_prediction_models) are only
+# registered when a runner opts in, so existing runners are unaffected.
+ENABLE_EXTRA_MODELS = False
+
 # Track which models are temporarily quota-exhausted
 _quota_blocked: dict[str, float] = {}  # model_label -> unblock_timestamp
 
@@ -125,6 +129,10 @@ def get_prediction_models() -> dict[str, ChatOpenAI | ChatGoogleGenerativeAI | C
         ),
     }
 
+    if ENABLE_EXTRA_MODELS:
+        for spec in cfg.get("extra_prediction_models", []) or []:
+            all_models[spec["label"]] = (lambda s=spec: _make_extra(s, api_keys))
+
     result = {}
     for label, factory in all_models.items():
         if is_quota_exhausted(label):
@@ -132,6 +140,40 @@ def get_prediction_models() -> dict[str, ChatOpenAI | ChatGoogleGenerativeAI | C
             continue
         result[label] = factory()
     return result
+
+
+def _make_extra(spec: dict, api_keys: dict):
+    """Build a current-generation reasoning model from a config entry.
+
+    These models reject or ignore a custom temperature with thinking enabled,
+    so temperature is only passed when the config sets one explicitly.
+    """
+    provider = spec["provider"]
+    model = spec["model"]
+    max_tokens = spec.get("max_tokens", 32000)
+    timeout = spec.get("timeout", 900)
+    temp = spec.get("temperature")
+    if provider == "anthropic":
+        kw = dict(anthropic_api_key=api_keys["anthropic"], model=model,
+                  max_tokens=max_tokens, timeout=timeout, max_retries=3)
+        if temp is not None:
+            kw["temperature"] = temp
+        return ChatAnthropic(**kw)
+    if provider == "openai":
+        kw = dict(api_key=api_keys["openai"], model=model,
+                  max_completion_tokens=max_tokens, timeout=timeout, max_retries=3)
+        if spec.get("reasoning_effort"):
+            kw["reasoning_effort"] = spec["reasoning_effort"]
+        if temp is not None:
+            kw["temperature"] = temp
+        return ChatOpenAI(**kw)
+    if provider == "google":
+        kw = dict(google_api_key=api_keys["google"], model=model,
+                  max_output_tokens=max_tokens, timeout=timeout, max_retries=3)
+        if temp is not None:
+            kw["temperature"] = temp
+        return ChatGoogleGenerativeAI(**kw)
+    raise ValueError(f"Unknown provider {provider!r} for {spec.get('label')}")
 
 
 def get_syllabus_models() -> dict[str, ChatOpenAI | ChatGoogleGenerativeAI | ChatAnthropic]:

@@ -160,6 +160,25 @@ SUPREME_COURT_JUSTICES = {
 # Helper functions
 # ===========================================================================
 
+def _text(resp) -> str:
+    """Return the text of an LLM response.
+
+    Older chat models return a plain string in ``resp.content`` (unchanged
+    behaviour). Reasoning models (Claude 5.5, GPT-6.x, Gemini 4) can return a
+    list of content blocks (thinking + text); only the text blocks are kept.
+    """
+    content = resp.content
+    if isinstance(content, str):
+        return content
+    parts = []
+    for block in content or []:
+        if isinstance(block, str):
+            parts.append(block)
+        elif isinstance(block, dict) and block.get("type") in (None, "text", "output_text"):
+            parts.append(block.get("text", ""))
+    return "\n".join(parts)
+
+
 def _parse_json(text: str) -> dict | None:
     m = _re.search(r"\{[^{}]*\}", text, _re.DOTALL)
     if m:
@@ -409,7 +428,7 @@ Provide your analysis in JSON format:
 
     try:
         resp = await llm.ainvoke(prompt)
-        analysis = _parse_json(resp.content)
+        analysis = _parse_json(_text(resp))
         return {"case_analysis": analysis if analysis else _fallback_analysis()}
     except Exception as e:
         log.error("Case analysis failed: %s", e)
@@ -446,7 +465,7 @@ async def initial_votes_node(state: DeliberationState) -> dict:
                 transcript_section=transcript_section,
             )
             resp = await llm.ainvoke(research_prompt)
-            research_data = _parse_json(resp.content)
+            research_data = _parse_json(_text(resp))
 
             research_query = "Supreme Court precedent legal analysis"
             if research_data and "research_query" in research_data:
@@ -468,7 +487,7 @@ async def initial_votes_node(state: DeliberationState) -> dict:
                 transcript_section=transcript_section,
             )
             resp = await llm.ainvoke(vote_prompt)
-            vote = _parse_json(resp.content)
+            vote = _parse_json(_text(resp))
 
             if vote and "vote" in vote:
                 round_votes[name] = {
@@ -557,7 +576,7 @@ async def deliberation_node(state: DeliberationState) -> dict:
                 opinion_author_note=opinion_note,
             )
             resp = await llm.ainvoke(prompt)
-            vote = _parse_json(resp.content)
+            vote = _parse_json(_text(resp))
 
             if vote and "vote" in vote:
                 actually_changed = own["vote"] != vote["vote"]

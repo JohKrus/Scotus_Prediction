@@ -1,0 +1,643 @@
+[
+  {
+    "docket": "25-498",
+    "llm_model": "Claude-Sonnet-5.5",
+    "mode": "agentic_v2",
+    "replicate": 1,
+    "has_transcripts": false,
+    "case_analysis": {
+      "focal_point": "Whether an ERISA plaintiff alleging that plan fiduciaries imprudently managed investments, based on circumstantial allegations of underperformance, must plead a 'meaningful benchmark' (a comparator with similar aims, risks, and strategy) to plausibly state a breach of the duty of prudence, or whether the plaintiff may rely on other circumstantial allegations to survive a motion to dismiss.",
+      "legal_provision": "ERISA's fiduciary duty of prudence, \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), enforced through ERISA's civil enforcement provisions (29 U.S.C. \u00a7\u00a7 1132 et seq.), together with the federal pleading standard of Fed. R. Civ. P. 8(a) and 12(b)(6) (Twombly/Iqbal plausibility). The provisions are named only partly in the excerpts; the statutory details are supplied from background knowledge of the case.",
+      "petitioner_position": "Petitioners are Intel plan participants (Anderson, Sulyma) suing on behalf of a class. They argue that the Ninth Circuit imposed a rigid, heightened pleading requirement by demanding a 'meaningful benchmark' before an underperformance-based imprudence claim can proceed. ERISA plaintiffs lack access to fiduciaries' internal deliberations before discovery, so they must be able to rely on circumstantial allegations under ordinary Rule 8 plausibility pleading. Their amici (Americans for Financial Reform and Consumer Federation of America, the American Association for Justice, investment law scholars, and former Labor Department officials and ERISA experts Borzi, Handorf and Khawar) support this view. They say the benchmark rule lets imprudent conduct escape scrutiny and undermines ERISA's protective fiduciary standards. They also say it ignores the context-specific nature of the prudence inquiry that Hughes v. Northwestern University emphasized.",
+      "respondent_position": "Respondents are the Intel Corporation Investment Policy Committee and related defendants. They argue that the Ninth Circuit applied well-established law. Underperformance alone does not make a plausible claim of imprudence unless the plaintiff compares the investment to a meaningful benchmark that shares similar aims, risk profile, and strategy. Without one, the complaint does not nudge the claim from conceivable to plausible. The United States, as amicus supporting respondents, says that drawing inferences from comparisons depends on whether the comparators share relevant characteristics (the excerpt cuts off after '(1)'). The American Benefits Council also supports respondents, citing the need to screen out meritless, costly ERISA suits and to preserve fiduciaries' flexibility in plan design. In the Parker-Hannifin context, the brief excerpted at the start of the documents argues that review is unwarranted because the decisions apply settled law, and that if the Court wants to address the question, this case is a better vehicle than Parker-Hannifin because Parker-Hannifin is interlocutory.",
+      "key_precedents": [
+        "Parker-Hannifin Corp. v. Johnson, No. 24-1030 (6th Cir. decision at 122 F.4th 205; cert. petition raising the same question, with a U.S. amicus brief filed Dec. 9, 2025)",
+        "Va. Military Institute v. United States, 508 U.S. 946 (1993) (Court generally awaits final judgment before granting certiorari)",
+        "Hughes v. Northwestern University (2022) (context-specific prudence inquiry at the pleading stage; background knowledge, not in the excerpts)",
+        "Bell Atlantic v. Twombly and Ashcroft v. Iqbal (plausibility pleading; background knowledge)",
+        "Tibble v. Edison International (2015) (continuing duty of prudence; background knowledge)",
+        "Fifth Third Bancorp v. Dudenhoeffer (2014) (pleading standard for ERISA fiduciary claims; background knowledge)",
+        "Circuit decisions on the meaningful-benchmark requirement, such as Meiners v. Wells Fargo (8th Cir.), Matousek v. MidAmerica (9th Cir.), and the Ninth Circuit's decision in this case (background knowledge; the excerpts refer only generally to a circuit split)"
+      ],
+      "legal_complexity": "Moderate"
+    },
+    "justice_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.78,
+        "reasoning": "Justice Alito's strongest point is that underperformance alone is equally consistent with prudent conduct, and that the motion to dismiss is the screening tool Hughes pointed to. I accept that, but it supports ordinary Twombly/Iqbal review and not a mandatory benchmark element. His concession that the rule cannot be rigid, together with Justice Kavanaugh's observation that the Ninth Circuit disclaimed a categorical requirement, means the narrowest course is to vacate and remand and have the Ninth Circuit reapply the plausibility standard to the complaint as a whole. I would assign the opinion to be short and confined to the question presented. It would say that a meaningful benchmark is often the most natural way to plead underperformance and that bare underperformance will usually fail. It would also reaffirm the obvious-alternative-explanation analysis and deference to fiduciaries, which is the substance of Justice Alito's concern. I follow Justice Gorsuch on not adding a pleading element by judicial gloss. I do not rest on Justices Sotomayor's and Jackson's information-asymmetry point, as Justice Barrett cautions, since the Rules do not shift with asymmetry, and I would leave open whether this complaint survives.",
+        "is_final": true
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.7,
+        "reasoning": "Justice Alito's strongest point is that bare underperformance is equally consistent with prudent conduct, so a complaint needs something more. I accept that, but it describes ordinary Twombly/Iqbal review, and the text of \u00a7 404(a)(1)(B) ('under the circumstances then prevailing') and Rule 8(a) makes no single circumstantial fact a mandatory element. Justice Gorsuch is right that a court-made gloss on the Rules belongs to the Rules Enabling Act process, not to circuit decisions. Justice Alito's suggestion that the Ninth Circuit never imposed a rigid requirement has some force. But the 'meaningful benchmark' formulation, as applied, set aside performance allegations lacking a comparator, so I would vacate and remand for holistic plausibility review. A benchmark is highly probative, and its absence weighs heavily. I do not join the information-asymmetry rationale that Justices Sotomayor and Jackson advance, because the Rules do not bend with who holds the evidence. Justice Barrett is correct on that point.",
+        "is_final": true
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.5,
+        "reasoning": "Justice Kagan and Justice Barrett are right on the doctrine: a comparator is a practical tool, not a freestanding element, and Hughes calls for context-specific plausibility review. But Justice Kavanaugh's point still holds. The Ninth Circuit said a comparator is not always required, and it dismissed because the complaint pleaded only underperformance, which fits prudent, risk-tolerant decisions just as well. Justice Jackson and Justice Sotomayor stress information asymmetry, but Twombly and Iqbal do not relax Rule 8 because discovery might help. Vacating also risks telling district courts to tolerate bare underperformance claims. A remand to the Ninth Circuit is a more defensible result than I assumed, because Justice Roberts's narrow course keeps the obvious-alternative-explanation analysis and deference to fiduciaries. I stay with affirmance, but I would join a narrow opinion, or concur, if it says plainly that underperformance without a meaningful comparator or other concrete circumstantial facts does not state a plausible claim.",
+        "is_final": true
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.85,
+        "reasoning": "Justice Alito's strongest point is that underperformance alone fits prudent, risk-tolerant conduct, and that Rule 8 is not relaxed because discovery might help. I accept the first point and give it real weight. But he concedes the rule cannot harden into a mandatory benchmark, and the Ninth Circuit's formulation, which has courts set aside performance allegations that lack a meaningful comparator, does exactly that. Hughes rejected categorical rules in favor of a context-specific inquiry. I take Justice Barrett's objection to relying on information asymmetry and will not use it to lower the Twombly standard. Braden only recognizes that process failures, conflicts, and other circumstantial facts must be allowed to carry a claim when participants cannot see the fiduciaries' internal process. I would therefore vacate and remand on the narrow course Justices Roberts, Kagan and Kavanaugh describe. A benchmark is often the most natural way to plead underperformance. A weak or missing comparator weighs heavily. Courts must still consider obvious lawful alternative explanations and defer to fiduciaries' reasonable judgments. That addresses Justice Alito's worry about costly suits without adding a judge-made element.",
+        "is_final": true
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.75,
+        "reasoning": "Justice Alito's strongest point is that underperformance alone fits prudent conduct, so a complaint needs something more. I accept that, but it is a reason to apply Twombly rigorously, not to install a benchmark gate. His concession that the rule cannot be categorical and that 'comparable circumstantial facts' will do describes ordinary Rule 8 plausibility review. His reading of the Ninth Circuit, that it disclaimed any categorical requirement, is fair. But the opinion treated the missing comparator as dispositive and set aside the other allegations, which is the gating that Hughes's context-specific inquiry forbids. I agree with Justice Roberts's narrow course: say that a meaningful benchmark is often the most natural way to plead underperformance, that bare underperformance or a poor comparator will usually fail, and that courts must weigh obvious alternative explanations and defer to fiduciaries' reasonable judgments. Then vacate and remand. Justice Gorsuch is right that adding a mandatory element belongs to the Rules Enabling Act process, not to circuit gloss. I don't need the information-asymmetry point, which Justice Barrett resists, to reach this result.",
+        "is_final": true
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Justice Alito's strongest point is that underperformance alone is equally consistent with prudent conduct, and that Twombly does not relax because discovery would help. I accept both, but they argue for rigorous ordinary plausibility review and not for a mandatory benchmark element. Neither Rule 8(a) nor \u00a7 1104(a)(1)(B) ('under the circumstances then prevailing') creates one, and a court cannot add a pleading element by case-law gloss; that is for the Rules Enabling Act process. I agree with Justice Barrett that information asymmetry is no reason to relax the standard, and I would not rest on it. Justice Alito also reads the Ninth Circuit's disclaimer of a categorical rule as saving its judgment. I would vacate and remand so the Ninth Circuit can apply the ordinary standard to the whole complaint, and I would not decide whether this complaint survives. I could join Justice Roberts's short opinion if it stays confined to the text and the question presented.",
+        "is_final": true
+      },
+      "Brett Kavanaugh": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Justice Alito's strongest point is that bare underperformance is equally consistent with prudent, risk-tolerant conduct, and that Twombly and Iqbal do not loosen because discovery might help. I accept that, but it supports rigorous case-by-case plausibility review, not a mandatory benchmark element. Alito also concedes the rule cannot be rigid, and Justice Barrett and Justice Gorsuch are right that neither Rule 8(a) nor \u00a7 404(a)(1)(B) supplies a comparator requirement. I would follow Chief Justice Roberts's narrow course: hold that a meaningful benchmark is often the most natural way to plead underperformance but is not an element, reaffirm the obvious-alternative-explanation analysis and deference to fiduciaries from Dudenhoeffer and Hughes, and vacate and remand. The opinion should also say plainly that underperformance alone, without a meaningful comparator or other concrete circumstantial facts, will usually fail. That addresses Alito's concern about costly discovery without the Court adding a judge-made pleading gate.",
+        "is_final": true
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.7,
+        "reasoning": "Justice Alito's strongest point is that bare underperformance fits prudent conduct just as well as imprudence, and that Twombly and Iqbal do not relax because discovery would help. I accept that, and I would say so in the opinion. But \u00a7 1104(a)(1)(B) asks what a prudent fiduciary would do 'under the circumstances then prevailing,' and Rule 8(a) makes no single species of circumstantial fact a mandatory element. His own concession that the rule cannot harden into a categorical requirement leaves him with only an ordinary plausibility inquiry, so the question presented is answered against a rigid benchmark gate. Justice Gorsuch is right that adding a pleading element by circuit gloss is not our task, and Justice Roberts's narrow course fits. Whether this complaint survives is for the Ninth Circuit on remand. I would not adopt asymmetry as a basis for relaxing the standard, as Justices Sotomayor and Jackson suggest, though Braden makes clear that courts must still weigh process-based allegations. The opinion should state that a benchmark is often the most persuasive allegation, that bare underperformance will usually fail, and that fiduciaries' reasonable judgments get deference.",
+        "is_final": true
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.82,
+        "reasoning": "Justice Alito's strongest point is that underperformance alone is consistent with prudent conduct, and that Rule 8 does not open discovery for an implausible claim. I accept that, but he concedes the rule cannot harden into a categorical requirement and that 'comparable circumstantial facts' can suffice. That concession is the holistic Twombly/Iqbal review I would apply, and it is why I would vacate rather than affirm. His reading that the Ninth Circuit disclaimed a categorical rule is fair, but its operative reasoning treated the missing benchmark as dispositive and set aside the other allegations, which is the error. Justice Barrett is right that the Rules do not bend for asymmetry, so I would not relax the standard. Asymmetry matters only for what counts as a reasonable inference from the facts a participant can plead, such as process failures and conflicts. I join Justice Roberts's narrow course: a benchmark is often the most persuasive allegation, obvious lawful explanations and fiduciary deference stay in the analysis, and the opinion is vacated and remanded.",
+        "is_final": true
+      }
+    },
+    "initial_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.55,
+        "reasoning": "Hughes v. Northwestern University was unanimous. It held that ERISA prudence claims get no special pleading rule, only the ordinary Twombly/Iqbal plausibility standard applied through a 'context-specific' inquiry, and it rejected a categorical rule as inconsistent with that inquiry. Comparison to a meaningful benchmark with similar aims, risks, and strategy is often the most natural way to make an underperformance claim plausible. But making it a mandatory element in every case imposes a judge-made requirement that Rule 8 and \u00a7 1104(a)(1)(B) do not contain, and it ignores that participants cannot see fiduciaries' deliberations before discovery. The narrowest course is to hold that a benchmark is not a rigid prerequisite, that courts must still weigh circumstantial allegations against obvious lawful explanations and the deference owed to fiduciaries' reasonable judgments under Dudenhoeffer and Hughes, and to vacate and remand for the Ninth Circuit to reapply that standard.",
+        "is_final": false
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.6,
+        "reasoning": "Nothing in ERISA \u00a7 404(a)(1)(B), in the common law of trusts it incorporates, or in Rule 8(a) and 12(b)(6) creates a categorical 'meaningful benchmark' pleading requirement. The statute asks what a prudent fiduciary would do 'under the circumstances then prevailing,' which Hughes v. Northwestern University called a context-specific inquiry. A court-made rule that a plaintiff must plead one particular kind of comparator adds a requirement that the text does not contain. That is a judge-made gloss on Twombly/Iqbal plausibility, which already applies to every complaint. Respondents and the United States are right that underperformance alone, and comparisons to dissimilar funds, say little about prudence. But that point shows only that weak comparators make weak inferences. It does not show that a plaintiff may never rely on other circumstantial allegations, such as process failures, conflicts, or the fiduciaries' own benchmarks. District courts can screen out meritless suits by applying ordinary plausibility review to each complaint. I would vacate and remand for that review rather than adopt a rigid rule.",
+        "is_final": false
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.62,
+        "reasoning": "Twombly and Iqbal require facts that make liability plausible, not merely conceivable, and underperformance alone is equally consistent with lawful, prudent decisions, particularly for alternative investments that carry higher risk and different aims. Hughes confirmed that the prudence inquiry is context-specific and that courts must give due regard to the range of reasonable judgments a fiduciary may make, and it expressly pointed to the motion to dismiss as the tool for screening out meritless claims. A comparison to a meaningful benchmark with similar aims, risks, and strategy is the practical way to nudge an underperformance claim across the line. Without one, ERISA suits become costly discovery fishing expeditions that pressure settlements and discourage employers from offering plans or from using flexible investment strategies. Petitioners are right that this should not harden into a rigid categorical rule, but requiring plaintiffs to allege some comparator, or comparable circumstantial facts, is simply Rule 8 plausibility applied sensibly, and the Ninth Circuit's approach does not depart from it.",
+        "is_final": false
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.82,
+        "reasoning": "Hughes v. Northwestern University (2022) unanimously held that ERISA's duty of prudence is 'context specific' and that categorical pleading rules do not fit that inquiry. A rigid 'meaningful benchmark' prerequisite is such a rule. Under Twombly and Iqbal, the question is whether the circumstantial allegations as a whole make breach plausible. A benchmark comparison is one way to do that, and often a good one, but it cannot be the only way. Dudenhoeffer likewise calls for context-sensitive scrutiny, not a mandatory checklist. Practically, participants cannot see the fiduciaries' deliberations, monitoring, or process before discovery. A rule that demands a comparator the participant may be unable to find lets imprudent management escape review and leaves retirees and workers, whose savings are at stake, without a remedy. Concern about meritless, costly suits is real, but Rule 8 plausibility review, Rule 11, and the ordinary summary-judgment stage already screen out weak claims without a judge-made element that ERISA's text does not contain. I would reverse and remand. Courts remain free to treat the quality of comparators as relevant to plausibility, but the absence of a meaningful benchmark cannot by itself be fatal.",
+        "is_final": false
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.62,
+        "reasoning": "Twombly and Iqbal set a single, general plausibility standard under Rule 8(a). Dudenhoeffer told courts to apply that standard to ERISA fiduciary claims, not to create special presumptions or categorical hurdles. Hughes then confirmed that prudence under \u00a7 1104(a)(1)(B) is a context-specific inquiry that turns on the circumstances a fiduciary faces, and it rejected a categorical rule that let a complaint fail as a matter of law. A mandatory 'meaningful benchmark' element is exactly that kind of rule. A good comparator is often the most persuasive circumstantial evidence, and a complaint that relies on a poor or missing one will often fail Twombly for want of plausibility. But that is a conclusion reached case by case, not a freestanding pleading element, and ERISA plaintiffs have no access to internal deliberations before discovery. The sensible middle course is to hold that comparators are highly relevant and that the 'obvious alternative explanation' analysis still applies, while rejecting any rigid requirement. District courts keep their full ability to dismiss weak, underperformance-only claims. That respects both workability and the text of the Federal Rules.",
+        "is_final": false
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.62,
+        "reasoning": "Rules 8(a) and 12(b)(6) require only a short and plain statement showing plausible entitlement to relief, and nothing in their text or in ERISA \u00a7 1104(a)(1)(B) authorizes courts to require one particular kind of comparator. A mandatory 'meaningful benchmark' is a judge-made gloss on Twombly/Iqbal that has no footing in the Rules, which Congress amends through the Rules Enabling Act and not through case-by-case circuit rulemaking. Hughes v. Northwestern and Dudenhoeffer demand 'context-specific' scrutiny of the circumstances then prevailing, and Hughes rejected categorical rules that displace that inquiry. A benchmark will often be the most persuasive circumstantial evidence, and a complaint that offers no comparator at all may well fail on its facts. But that is a judgment about plausibility on the allegations in each case, not a threshold element, and it is especially unwarranted where the process evidence is in the fiduciaries' hands before discovery. I would vacate and remand for a holistic plausibility assessment.",
+        "is_final": false
+      },
+      "Brett Kavanaugh": {
+        "vote": "Petitioner",
+        "confidence": 0.62,
+        "reasoning": "ERISA's duty of prudence under \u00a7 404(a)(1)(B) is a context-specific standard of conduct, and Hughes v. Northwestern University (2022) told courts to evaluate the 'circumstances prevailing' with appropriate deference to fiduciary expertise. That is a holistic, ordinary Twombly/Iqbal plausibility inquiry, not a categorical comparator rule. Plaintiffs usually know only outcomes, not the fiduciaries' process, and Braden v. Wal-Mart recognizes that they lack inside information before discovery. A meaningful benchmark is often the best way to plead underperformance and may often be needed in practice. Even so, I would not make it a mandatory element, and Dudenhoeffer's screening function is served by ordinary plausibility review. The Ninth Circuit itself said a comparator is not always required, which suggests the circuit split is narrower than the parties claim. I would vacate and remand with guidance that a benchmark is a common and useful tool but not a rigid prerequisite. Judges can still dismiss claims that rest on bare underperformance, and that preserves the Court's institutional interest in a workable standard.",
+        "is_final": false
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.55,
+        "reasoning": "Section 404(a)(1)(B) asks whether a fiduciary acted with the care, skill, prudence, and diligence of a prudent person 'under the circumstances then prevailing.' That is a context-specific standard of conduct, and nothing in its text or in Rule 8(a) makes a 'meaningful benchmark' a mandatory element or a required form of pleading. Twombly and Iqbal require facts that make misconduct plausible, not merely conceivable, and Dudenhoeffer and Hughes confirm that ERISA claims get ordinary plausibility review, not special rules in either direction. Hughes also stressed that the prudence inquiry 'will necessarily be context specific.' A comparator with similar aims, risks, and strategy will often be the most persuasive circumstantial allegation of imprudence, and underperformance alone, without any comparison, will usually fail because it is consistent with lawful conduct. But turning that practical observation into a categorical gatekeeping requirement goes beyond the Rules and the statute, so the Ninth Circuit's rigid formulation should be vacated and the case remanded for an ordinary plausibility analysis.",
+        "is_final": false
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Twombly and Iqbal require courts to weigh all non-conclusory allegations together in judging plausibility, and a freestanding 'meaningful benchmark' threshold forces courts to set aside performance allegations that fail it. That is a heightened, categorical pleading rule that Rule 8 does not support. Hughes v. Northwestern University stressed that the prudence inquiry is context-specific, and ERISA plaintiffs cannot see the fiduciaries' deliberations before discovery. The information asymmetry is exactly why circumstantial allegations must be allowed to carry a claim past a motion to dismiss. A comparator can make an inference stronger, and defendants can argue its absence makes the inference weaker, but the rule should not be an absolute gate. I would reverse and remand for the lower court to assess the complaint as a whole. Concerns about meritless suits can be handled through ordinary plausibility review, not a new rule that shields fiduciaries from scrutiny.",
+        "is_final": false
+      }
+    },
+    "petitioner_votes": 8,
+    "respondent_votes": 1,
+    "predicted_winner": "Petitioner",
+    "vote_split": "8-1",
+    "average_confidence": 0.727,
+    "deliberation_rounds": 2,
+    "total_vote_changes": 0,
+    "votes_per_round": [
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.55,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.6,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.62,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.82,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.62,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.62,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.62,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.55,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.65,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.55,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.84,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.62,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.78,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.5,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.85,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.82,
+          "is_final": true
+        }
+      }
+    ],
+    "initial_winner": "Petitioner",
+    "initial_vote_split": "8-1",
+    "run_arm": "ot2026_prereg",
+    "model_id": "claude-sonnet-5-5",
+    "generated_at_utc": "2026-12-02T14:17:33+00:00",
+    "started_at_utc": "2026-12-02T13:36:37+00:00",
+    "argument_date": "2026-10-06",
+    "argued_at_generation": true,
+    "input_manifest_sha256": "a18dd399c91ba5dd380bde7690823d8cb2dd8d1ae958e1ecfc5b20a6f131ebe5",
+    "n_input_files": 21,
+    "briefing_stage": "respondent_merits",
+    "pipeline_commit": "20ef22fee135f67002c962342766dc5e409c3303",
+    "parse_fallback_votes": 0
+  },
+  {
+    "docket": "25-498",
+    "llm_model": "Claude-Sonnet-5.5",
+    "mode": "agentic_v2",
+    "replicate": 2,
+    "has_transcripts": false,
+    "case_analysis": {
+      "focal_point": "Whether an ERISA plaintiff alleging that plan fiduciaries imprudently managed investments, based on underperformance, must plead a 'meaningful benchmark' (a comparator with similar aims, risks, and strategies) to make the claim plausible and survive a motion to dismiss.",
+      "legal_provision": "ERISA's fiduciary prudence duty, \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), enforced through the breach and civil-enforcement provisions (29 U.S.C. \u00a7\u00a7 1109, 1132). The pleading standard comes from Fed. R. Civ. P. 8(a)/12(b)(6) (Twombly/Iqbal plausibility). The documents themselves cite only 29 U.S.C. \u00a7 1001 et seq., \u00a7 1002(13), and \u00a7\u00a7 1132-1138; the specific sections above are inferred from the subject matter.",
+      "petitioner_position": "Inferred from the amicus briefs filed in support of petitioners (AAJ, Americans for Financial Reform/Consumer Federation of America, investment law scholars, and former DOL officials/ERISA experts Borzi, Handorf and Khawar). Petitioners (Anderson, Sulyma, and the putative class of Intel plan participants) argue that the Ninth Circuit imposed an overly strict, atextual pleading burden. They say that participants, who lack access to the fiduciaries' internal deliberations, should be able to plead imprudence through circumstantial allegations, including persistent underperformance and the fiduciaries' choices, without identifying a perfectly matched benchmark. They contend that a rigid benchmark requirement conflicts with ordinary plausibility pleading and with the information asymmetry that discovery is meant to address, and that it undermines ERISA's protective purpose.",
+      "respondent_position": "Intel's Investment Policy Committee and related respondents, supported by the United States (Solicitor General/DOL) and the American Benefits Council as amici, argue that underperformance alone does not plausibly show imprudence. Comparisons support an inference of imprudence only if the comparators share similar objectives, risk profiles, time horizons, and strategies, as the U.S. brief begins to explain. They say the meaningful-benchmark requirement is ordinary Twombly/Iqbal analysis, not a heightened standard. It screens out meritless, costly suits and protects fiduciaries' ability to diversify and use alternative investments. In the Parker-Hannifin context, the quoted brief in opposition adds that the lower-court decisions apply well-established law and seek only fact-bound error correction. In the alternative, it argues that Anderson is a better vehicle than the interlocutory Parker-Hannifin case.",
+      "key_precedents": [
+        "Parker-Hannifin Corp. v. Johnson, No. 24-1030 (6th Cir., 122 F.4th 197) - companion petition raising the same question; the Sixth Circuit reversed a dismissal, and the case is interlocutory",
+        "Virginia Military Institute v. United States, 508 U.S. 946 (1993) - the Court generally awaits final judgment before exercising certiorari jurisdiction",
+        "Bell Atlantic Corp. v. Twombly / Ashcroft v. Iqbal - plausibility pleading (background, not named in the excerpts)",
+        "Hughes v. Northwestern University (2022) - context-specific pleading of ERISA imprudence claims (background, not named in the excerpts)",
+        "Tibble v. Edison International (2015) and Fifth Third Bancorp v. Dudenhoeffer (2014) - ERISA prudence and pleading (background, not named in the excerpts)"
+      ],
+      "legal_complexity": "Moderate"
+    },
+    "justice_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.55,
+        "reasoning": "Justice Kavanaugh and Justice Alito make the strongest case for affirmance: the Ninth Circuit applied the benchmark only to a complaint resting on underperformance, and under the 'like aims' language an apples-to-oranges shortfall shows only possible imprudence. I accept that premise, and I would hold it expressly. But Justice Gorsuch, Justice Kagan and Justice Kavanaugh each say their votes to affirm depend on an opinion stating that a benchmark is one route to plausibility, not a freestanding element, and not a perfect-match requirement. The Ninth Circuit's 'meaningful benchmark' phrasing, applied as a threshold, does not say any of that, and Hughes calls for weighing the complaint as a whole, including the fee, allocation and warning allegations. Since the affirmance camp and the vacatur camp agree on the governing rule, the narrowest course is to state it and remand for the court of appeals to apply it to the whole complaint, which keeps the Rule 12(b)(6) screen intact. I hold this with modest confidence, because a carefully limited affirmance would differ little in practice.",
+        "is_final": false
+      },
+      "Clarence Thomas": {
+        "vote": "Respondent",
+        "confidence": 0.6,
+        "reasoning": "Justice Roberts and Justice Barrett offer the strongest opposing argument: a mandatory 'meaningful benchmark' would be a categorical pleading rule of the kind Hughes rejected. I agree that nothing in \u00a7 1104(a)(1)(B) creates a freestanding comparator element. But the Ninth Circuit applied the benchmark only to a complaint that rested on underperformance, and the statute's 'like aims' and 'circumstances then prevailing' language makes a raw shortfall meaningless unless it is measured against something comparable. That is ordinary Twombly/Iqbal analysis, not a new element. Justice Sotomayor's point about hidden process evidence is a policy concern that Rule 8 does not accommodate, and process-based theories remained open to these plaintiffs. Vacatur would also assume a categorical rule the Ninth Circuit did not apply. I would affirm in an opinion that, as Justice Gorsuch and Justice Kagan urge, treats the benchmark as a feature of plausibility and not a prerequisite, and does not demand a perfect match.",
+        "is_final": true
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.65,
+        "reasoning": "Chief Justice Roberts and Justice Barrett make the strongest case for vacatur: a 'meaningful benchmark' phrased as a threshold looks like the categorical rule Hughes rejected, and the affirmance-side justices all attach conditions to their votes. I still think the better course is to affirm, because the Ninth Circuit applied the benchmark only to a complaint resting on underperformance, and under \u00a7 1104(a)(1)(B)'s 'like aims' language a shortfall against an unlike comparator shows only a conceivable imprudence. That is ordinary Twombly/Iqbal analysis. Vacatur would also send the case back on the premise that the court below applied a rigid rule it did not apply, and the fee and allocation allegations were in fact considered and found insufficient. I would write expressly, as Justices Gorsuch and Kagan urge, that a benchmark is one route to plausibility, need not be a perfect match, and does not displace process-based or circumstantial allegations. That addresses the Hughes concern and gives lower courts clearer guidance than a bare remand would. If the Court will not say those things, I would accept Chief Justice Roberts's narrow vacatur as a second-best course.",
+        "is_final": true
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.66,
+        "reasoning": "Justice Kavanaugh and Justice Alito make the best case for affirmance: \u00a7 1104(a)(1)(B)'s 'like aims' language means a raw shortfall against an apples-to-oranges comparator shows only a possibility of imprudence, and the Ninth Circuit left process theories open. But Justices Gorsuch, Kagan and Kavanaugh each say their votes depend on the opinion stating that a benchmark is one route to plausibility, that a perfect match is not required, and that process, fee and allocation allegations can suffice alone. The Ninth Circuit's 'meaningful benchmark' phrasing, applied as a threshold, says none of that, and Hughes told courts to weigh the whole complaint in context, including the fee, unusual-allocation and warning allegations that were not assessed as circumstantial evidence of a flawed process. Justice Roberts's narrow vacatur and remand for whole-complaint review keeps the Rule 12(b)(6) screen intact and gives lower courts the guidance the affirmance-side justices want, so I stay with Petitioner and would join an affirmance only if it states those limits expressly.",
+        "is_final": true
+      },
+      "Elena Kagan": {
+        "vote": "Respondent",
+        "confidence": 0.55,
+        "reasoning": "Justice Roberts and Justice Sotomayor press the strongest point: if everyone disclaims a rigid comparator rule, why not say so on remand? My answer is that the Ninth Circuit applied the benchmark requirement only to a complaint resting on underperformance, and it left process, fee and allocation theories open and considered the fee and allocation allegations. That is ordinary Twombly/Iqbal analysis under \u00a7 1104(a)(1)(B)'s 'like aims' language. It is not a freestanding element, and a vacatur would assume a categorical rule the court below did not apply. Justice Alito, Justice Kavanaugh and Justice Gorsuch are right that an affirmance can state the limits expressly: the benchmark is one route to plausibility, a perfect match is not required, and process-based and circumstantial allegations can independently suffice. That guidance serves lower courts better than a remand. I hold this only moderately, and if the opinion will not say those things I would join Justice Roberts's narrow vacatur.",
+        "is_final": true
+      },
+      "Neil Gorsuch": {
+        "vote": "Respondent",
+        "confidence": 0.55,
+        "reasoning": "Chief Justice Roberts and Justice Barrett make the strongest case for vacatur. A 'meaningful benchmark' stated as a threshold looks like the categorical pleading rule Hughes rejected, and \u00a7 1104(a)(1)(B) contains no comparator element. But the Ninth Circuit applied the benchmark only to a complaint that rested on underperformance, and the statute's 'like character and like aims' language means a raw shortfall against an unlike comparator shows only conceivable imprudence. That is ordinary Twombly/Iqbal analysis, not a new element. Vacatur would also presume a categorical rule the court below did not apply. Justice Alito, Justice Kagan and Justice Kavanaugh have all said they would write expressly that a benchmark is one route to plausibility, need not be a perfect match, and leaves fee, allocation and process allegations independently sufficient. That answers the concern about lower-court misuse better than a remand would. I hold this only moderately. If the opinion will not say those things plainly, Chief Justice Roberts's narrow vacatur becomes the better course and I would join it.",
+        "is_final": false
+      },
+      "Brett Kavanaugh": {
+        "vote": "Respondent",
+        "confidence": 0.62,
+        "reasoning": "Justice Roberts makes the strongest case for vacatur: the Ninth Circuit's 'meaningful benchmark' phrasing invites lower courts to treat a comparator as a threshold, and Hughes disfavors categorical pleading rules. But Justices Gorsuch, Kagan, Alito and Thomas, along with Justice Barrett's own concession, agree on the same limiting principle. A benchmark is a feature of plausibility for a theory that rests on underperformance, it need not be a perfect match, and process-based and circumstantial allegations remain independently sufficient. Section 1104(a)(1)(B)'s 'like aims' language means raw underperformance against an unlike comparator is only consistent with imprudence, and that is Twombly/Iqbal as applied, not a new element. Because the Ninth Circuit held plaintiffs to the theory they pleaded, I would affirm with an opinion that states these limits expressly. That gives lower courts clear guidance, which a vacatur would not. I recognize the difference from Justice Roberts is narrow, and if the opinion cannot say this clearly I would join a vacatur on his ground.",
+        "is_final": true
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.55,
+        "reasoning": "Justice Kavanaugh and Justice Alito make the strongest case for affirmance: \u00a7 1104(a)(1)(B) measures prudence against an enterprise 'of like character and with like aims,' so a shortfall against an apples-to-oranges comparator does not make imprudence plausible, and the Ninth Circuit left process-based theories open. I accept the premise, and I do not read the statute or Hughes to forbid a court from asking whether a comparator is apt. But the Ninth Circuit's 'meaningful benchmark' formulation is stated as a threshold requirement, and the Respondent-side justices (Justice Gorsuch, Justice Kagan, Justice Thomas) all say the opinion must clarify that it is a feature of plausibility, not a freestanding element, and not a demand for a perfect match. Those clarifications are not in the Ninth Circuit's opinion. Text and Hughes both call for a holistic, context-specific assessment of the complaint, and the proper course is for the court of appeals to do that under a corrected framework. I would vacate and remand along the lines Chief Justice Roberts proposes, and I hold this view with only moderate confidence, because a narrowly written affirmance would leave little practical difference.",
+        "is_final": true
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.66,
+        "reasoning": "Justice Kagan and Justice Gorsuch make the strongest case for affirmance. The Ninth Circuit applied the benchmark only to an underperformance theory, and a raw shortfall against an apples-to-oranges comparator shows only a possibility of imprudence under the 'like aims' language. I accept that premise, but it does not save the judgment. The Ninth Circuit framed 'meaningful benchmark' as a threshold requirement and did not weigh the fee, unusual-allocation and warning allegations together as circumstantial evidence of a flawed process. That is the categorical gatekeeping Hughes rejected, and process facts are exactly what a plaintiff cannot access before discovery. Justice Kagan, Justice Gorsuch and Justice Kavanaugh each say they would move toward vacatur if the opinion cannot state the limits clearly. A vacatur that states them is the more reliable way to ensure lower courts apply them. I would vacate and remand for whole-complaint plausibility review, following Chief Justice Roberts's course, which keeps the Rule 12(b)(6) screen intact.",
+        "is_final": false
+      }
+    },
+    "initial_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.55,
+        "reasoning": "Hughes v. Northwestern University, 595 U.S. 170 (2022), which I joined, applies Twombly/Iqbal plausibility to ERISA claims. It also holds that the prudence inquiry is 'context specific' under \u00a7 1104(a)(1)(B) and rejects categorical pleading rules (see Dudenhoeffer, 573 U.S. at 425). A comparison to a similar fund is often the natural way to make an underperformance claim plausible, and I would not hold that underperformance alone suffices. But the Ninth Circuit made a 'meaningful benchmark' a threshold requirement for every such claim. That risks excluding other circumstantial allegations, such as the fees paid, the unusual allocation to hedge and private-equity funds, and the process the fiduciaries followed, when plaintiffs have no access to internal deliberations. The narrowest course is to vacate and remand. Comparators remain relevant to plausibility, the Rule 12(b)(6) screen for meritless suits stays intact, and the lower court reassesses the whole complaint without a rigid rule.",
+        "is_final": false
+      },
+      "Clarence Thomas": {
+        "vote": "Respondent",
+        "confidence": 0.6,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), codifies the common-law trust duty of prudence. It measures a fiduciary by the 'circumstances then prevailing' and by the care of a prudent person 'with like aims,' so it looks to process, not hindsight or results. Underperformance alone therefore says nothing about imprudence unless the plaintiff compares the investment to something with similar objectives, risks, and strategies. Requiring that comparison is not a heightened pleading standard, and Rule 9(b) is the textual model for those. It is what Twombly/Iqbal plausibility and Dudenhoeffer's 'context-specific scrutiny' already demand, and Hughes does not forbid it, since it rejected only categorical rules that ignore context. Nothing in ERISA's text creates a presumption of imprudence from a bare shortfall, and a court should not add atextual 'protective purpose' gloss that would expose fiduciaries to discovery whenever returns lag. Petitioners' information-asymmetry concerns are policy arguments that do not alter what the statute says.",
+        "is_final": false
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.72,
+        "reasoning": "Section 1104(a)(1)(B) asks whether fiduciaries acted as a prudent person would under the circumstances. Underperformance alone cannot plausibly show imprudence unless it is measured against something comparable. A 'meaningful benchmark' is therefore not a freestanding heightened pleading rule. It is what Twombly and Iqbal already require: well-pleaded facts that permit more than an inference of 'mere possibility of misconduct,' and that rule out the 'obvious alternative explanation' that a fiduciary pursued a different but legitimate strategy, such as diversifying into alternatives. Dudenhoeffer called for 'careful, context-sensitive scrutiny' to 'weed out meritless claims,' and Hughes rejected categorical rules that skip the context-specific inquiry. The benchmark requirement is consistent with both because it asks only for comparators with similar aims, risks, and time horizons. Without it, plaintiffs could use costly discovery to extract settlements over ordinary investment variance, and that would deter fiduciaries from offering diversified options. Petitioners' information-asymmetry argument is real, but Rule 8 does not exempt a plaintiff from pleading facts because the defendant holds the evidence. Comparator data is generally public, and the Court should not rewrite Iqbal on that ground. I would add that the Ninth Circuit's formulation should be applied flexibly and not become a rigid test. My reservation is the interlocutory vehicle and the risk that lower courts will turn 'meaningful' into a demanding requirement of perfect matching.",
+        "is_final": false
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.68,
+        "reasoning": "Hughes v. Northwestern University instructs courts to apply context-specific judgment at the pleading stage. It also recognizes that ERISA participants lack access to the fiduciaries' deliberations before discovery, so a plaintiff should not be required to plead facts that only discovery will reveal. Twombly and Iqbal ask whether a claim is plausible, not whether the plaintiff has identified a perfectly matched comparator. A rigid 'meaningful benchmark' rule, which in practice demands facts about an alternative investment's aims, risks, and strategies, turns a sensible evidentiary consideration into a gatekeeping prerequisite. That would shut out retirees and workers whose retirement savings are at stake before they can see the plan's records. Respondents and the Solicitor General say comparators must be meaningful, and I agree that a comparison with an apples-to-oranges benchmark proves little. But that goes to weight and to the merits, and courts can weigh it case by case, including by considering other circumstantial allegations of process failure. It does not justify a categorical pleading requirement. Dudenhoeffer's categorical rules were tied to specific statutory and structural concerns about insider-information claims and do not extend to ordinary underperformance claims. Tibble's continuing duty to monitor supports letting these claims proceed to discovery when they are plausibly pleaded.",
+        "is_final": false
+      },
+      "Elena Kagan": {
+        "vote": "Respondent",
+        "confidence": 0.6,
+        "reasoning": "Under ERISA \u00a7 404(a)(1)(B), prudence is judged by what a hypothetical prudent fiduciary 'with like aims' would have done. Underperformance alone therefore says little unless the plaintiff shows that the comparison is apt, and that is ordinary Twombly/Iqbal context-specific plausibility analysis, not a heightened standard. Hughes v. Northwestern and Dudenhoeffer require 'careful, context-sensitive scrutiny' to 'divide the plausible sheep from the meritless goats.' An apples-to-oranges comparison between hedge-fund or private-equity allocations and a plain index fund does not support an inference of imprudence. I would write narrowly, though. A meaningful benchmark is one common way to plead circumstantial imprudence, not the only way, and complaints with other circumstantial or direct allegations about process should still survive. Because the Ninth Circuit held plaintiffs to the theory they actually pleaded, and the United States supports the respondents, I would affirm while making clear that this is not a rigid comparator rule.",
+        "is_final": false
+      },
+      "Neil Gorsuch": {
+        "vote": "Respondent",
+        "confidence": 0.6,
+        "reasoning": "Section 1104(a)(1)(B) asks whether fiduciaries acted with the care and diligence of a prudent person 'under the circumstances then prevailing' in 'an enterprise of a like character and with like aims.' That text looks to process and context, not hindsight results, so raw underperformance says nothing about imprudence unless it is measured against something with like aims and risks. Requiring a meaningful comparator for an underperformance theory is therefore not an atextual heightened standard. It applies Twombly and Iqbal, under which facts that show only the 'mere possibility of misconduct' do not state a claim. Dudenhoeffer rejected a special presumption of prudence, and Hughes rejected a court's disregard of context-specific allegations. The Ninth Circuit did neither, because it left plaintiffs free to plead imprudence through process-based facts and required a benchmark only for the theory that rests on results. I stay wary of courts adding judge-made elements to Rule 8, so my vote depends on the benchmark remaining a feature of plausibility, not a freestanding pleading element.",
+        "is_final": false
+      },
+      "Brett Kavanaugh": {
+        "vote": "Respondent",
+        "confidence": 0.68,
+        "reasoning": "Underperformance alone does not make imprudence plausible under Twombly and Iqbal. A complaint must allow the court to infer more than the \"mere possibility of misconduct,\" and a comparison to an investment with different aims, risks, or strategies says nothing about whether the fiduciaries' process or judgment was unreasonable. Requiring a meaningful benchmark for a performance-based theory is therefore ordinary plausibility analysis, not a new heightened standard or a Dudenhoeffer-style presumption of prudence. Hughes calls for a context-specific inquiry that gives due regard to fiduciaries' expertise and the range of reasonable judgments they may make, and that inquiry supports requiring an apt comparator when performance is the only allegation. Practical considerations point the same way. ERISA discovery is expensive and often forces settlement, and fiduciaries need room to diversify and use alternative investments. The United States also supports this approach. I would keep the holding narrow: it applies only to claims resting on underperformance, it does not demand a perfect match, and it does not displace other routes to plausibility such as process-based allegations.",
+        "is_final": false
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.58,
+        "reasoning": "Section 1104(a)(1)(B) asks what a prudent fiduciary would do 'under the circumstances then prevailing.' That is a process-based, context-dependent standard, and nothing in the text prescribes a particular pleading device such as a 'meaningful benchmark.' Dudenhoeffer called the inquiry 'necessarily context specific,' and Hughes, a unanimous decision, rejected categorical pleading rules. A rule that every underperformance claim must name a comparator with matching aims, risks, and strategies looks like the kind of categorical rule Hughes disapproved. Respondents are right that Twombly/Iqbal does not allow a claim to rest on underperformance alone, and a well-matched comparator will often be the most persuasive circumstantial allegation. But it is one way to nudge an inference of imprudence from conceivable to plausible, not a mandatory element. Courts should ask whether the complaint as a whole, read in context and with attention to participants' informational disadvantage before discovery, supports a plausible inference of imprudent process. I vote to reject a rigid benchmark requirement, but my confidence is moderate because the benchmark inquiry is often just ordinary plausibility analysis.",
+        "is_final": false
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.62,
+        "reasoning": "Hughes v. Northwestern University and Dudenhoeffer call for \"careful, context-sensitive scrutiny\" under ordinary Twombly/Iqbal plausibility, and Hughes expressly rejected categorical rules that displace that context-specific inquiry. A comparator can be probative evidence, but a rigid \"meaningful benchmark\" prerequisite works as a heightened pleading standard that Rule 8 does not allow. It also ignores the information asymmetry in ERISA cases: participants cannot see the fiduciaries' deliberations, due diligence, or monitoring process, and discovery exists to fill that gap. Respondents and the United States correctly say that underperformance alone does not make imprudence plausible, and that comparisons need to be meaningful. But that is a point about weighing allegations case by case, not a mandatory element of the complaint. Complaints that plead the fiduciaries' choices, the risks they were warned about, and the circumstantial evidence of a flawed process should survive dismissal, and courts should not shut the courthouse door on the participants least able to know what happened.",
+        "is_final": false
+      }
+    },
+    "petitioner_votes": 4,
+    "respondent_votes": 5,
+    "predicted_winner": "Respondent",
+    "vote_split": "5-4",
+    "average_confidence": 0.599,
+    "deliberation_rounds": 3,
+    "total_vote_changes": 0,
+    "votes_per_round": [
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.55,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Respondent",
+          "confidence": 0.6,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Respondent",
+          "confidence": 0.6,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Respondent",
+          "confidence": 0.6,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Respondent",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.58,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.62,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.5,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Respondent",
+          "confidence": 0.6,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Respondent",
+          "confidence": 0.55,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Respondent",
+          "confidence": 0.55,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Respondent",
+          "confidence": 0.66,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.57,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.62,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.55,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Respondent",
+          "confidence": 0.6,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.7,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.66,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Respondent",
+          "confidence": 0.55,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Respondent",
+          "confidence": 0.55,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Respondent",
+          "confidence": 0.62,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.55,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.64,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.55,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Respondent",
+          "confidence": 0.6,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.65,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.66,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Respondent",
+          "confidence": 0.55,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Respondent",
+          "confidence": 0.55,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Respondent",
+          "confidence": 0.62,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.55,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.66,
+          "is_final": false
+        }
+      }
+    ],
+    "initial_winner": "Respondent",
+    "initial_vote_split": "5-4",
+    "run_arm": "ot2026_prereg",
+    "model_id": "claude-sonnet-5-5",
+    "generated_at_utc": "2026-12-02T14:17:33+00:00",
+    "started_at_utc": "2026-12-02T13:36:37+00:00",
+    "argument_date": "2026-10-06",
+    "argued_at_generation": true,
+    "input_manifest_sha256": "a18dd399c91ba5dd380bde7690823d8cb2dd8d1ae958e1ecfc5b20a6f131ebe5",
+    "n_input_files": 21,
+    "briefing_stage": "respondent_merits",
+    "pipeline_commit": "20ef22fee135f67002c962342766dc5e409c3303",
+    "parse_fallback_votes": 0
+  }
+]

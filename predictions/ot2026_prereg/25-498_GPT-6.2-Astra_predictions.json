@@ -1,0 +1,682 @@
+[
+  {
+    "docket": "25-498",
+    "llm_model": "GPT-6.2-Astra",
+    "mode": "agentic_v2",
+    "replicate": 1,
+    "has_transcripts": false,
+    "case_analysis": {
+      "focal_point": "When ERISA plan participants rely on investment underperformance to allege imprudence, must they identify a meaningful benchmark in their complaint, or may the allegations as a whole support a plausible inference of imprudence without one?",
+      "legal_provision": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), requires fiduciaries to exercise the care, skill, prudence, and diligence of a prudent person familiar with such matters under the circumstances then prevailing. The procedural question is what participants must allege under Federal Rule of Civil Procedure 8(a)(2) to survive a Rule 12(b)(6) motion to dismiss.",
+      "petitioner_position": "Anderson and Sulyma challenge treating a meaningful benchmark as a categorical pleading requirement. On their view, a court should consider comparative returns alongside the other alleged facts and ask whether, together, they plausibly suggest an imprudent investment decision. That is distinct from arguing that poor returns alone establish a breach.",
+      "respondent_position": "Intel\u2019s fiduciaries defend the dismissal on the ground that, when the inference of imprudence depends on comparative returns, participants must explain why the comparison is informative. A higher-returning investment with a different objective or risk profile may show that another strategy performed better in hindsight, but not that the challenged decision was imprudent when made. On this reasoning, a meaningful comparison is necessary to that inference, not a separate element of every ERISA prudence claim.",
+      "key_precedents": [
+        "Parker-Hannifin Corp. v. Johnson, No. 24-1030 (Sixth Circuit decision reported at 122 F.4th 205): Related litigation raising the same benchmark-pleading question. The Sixth Circuit reversed dismissal and remanded; the excerpt does not identify a Supreme Court merits holding.",
+        "Virginia Military Institute v. United States, 508 U.S. 946, 946 (1993): Cited only for the Court\u2019s general practice of awaiting final judgment before granting review, relevant to the interlocutory posture of Parker-Hannifin rather than to ERISA\u2019s prudence standard."
+      ],
+      "legal_complexity": "Complex"
+    },
+    "justice_votes": {
+      "John Roberts": {
+        "vote": "Respondent",
+        "confidence": 0.8,
+        "reasoning": "Justice Kavanaugh is right that Hughes requires us to read the allegations together, but I do not see what a remand would add here. Justice Jackson\u2019s example shows why ignored warnings could give a fund\u2019s performance history significance; no such warning is alleged here, and no colleague identifies another fact that would have given a prudent fiduciary reason to reconsider retention at the time. That leaves the return gap, and the complaint does not explain why it is informative given the investments\u2019 objectives and risks. I would affirm under ordinary Rule 8 principles on that narrow ground, without requiring participants to name a benchmark.",
+        "is_final": true
+      },
+      "Clarence Thomas": {
+        "vote": "Respondent",
+        "confidence": 0.8,
+        "reasoning": "Justice Jackson is right that repeated warnings that a fund was missing the plan\u2019s stated objective could give a prudent fiduciary reason to investigate under the \u201ccircumstances then prevailing,\u201d even without a named benchmark. Hughes requires us to read the allegations together, but the warnings in Justice Jackson\u2019s example are hypothetical, not facts alleged here. Where the inference of breach rests on comparative returns, Rule 8 requires facts explaining why the disparity bears on the prudence of retention given the investments\u2019 objectives and risks. I would affirm because the complaint supplies no such explanation, not because it fails to name a benchmark.",
+        "is_final": true
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.85,
+        "reasoning": "Justice Jackson is right that allegations of ignored warnings about a fund\u2019s failure to meet its stated objective could support a monitoring claim without a named benchmark. Such warnings bear on what the fiduciary knew under the \u201ccircumstances then prevailing\u201d; an unexplained return gap does not, by itself, show that a prudent fiduciary had reason to reconsider the investment. Fifth Third, cited by Justice Sotomayor, reinforces ordinary Rule 8 plausibility review rather than a special benchmark requirement. I would affirm on the narrower ground that, when the inference of breach depends on comparative returns, the complaint must explain why the comparison is informative given the investments\u2019 objectives and risks.",
+        "is_final": true
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.86,
+        "reasoning": "I agree with Chief Justice Roberts that when a claim rests entirely on comparative returns, participants must explain why the comparison bears on prudence given the investments\u2019 risks and objectives. Justice Thomas\u2019s reliance on Iqbal reinforces that point: a higher return, standing alone, does not plausibly show that retaining the challenged investment was imprudent under the circumstances then prevailing. But as Justice Jackson explains, allegations that fiduciaries ignored repeated warnings that a fund was missing the plan\u2019s stated objective would give its performance history significance apart from any comparison with another fund. Under Hughes, a court must consider those allegations together; dismissing for lack of a named benchmark would sidestep the question whether a prudent fiduciary would have investigated the warnings.",
+        "is_final": true
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.83,
+        "reasoning": "Chief Justice Roberts is right that Justice Jackson\u2019s hypothetical warnings cannot supply a fact missing from this complaint: if the claim rests entirely on a return gap, the participants must explain why the comparison is informative given the investments\u2019 objectives and risks. But the absence of a named benchmark does not establish that the claim rests entirely on comparative returns. As Justice Sotomayor explains, Fifth Third calls for ordinary Rule 8 review, and under Hughes the court must read the actual allegations together to decide what a prudent fiduciary would have had reason to investigate under the \u201ccircumstances then prevailing.\u201d I would vacate and remand for that inquiry, leaving dismissal available if the complaint offers nothing beyond an unexplained disparity.",
+        "is_final": true
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.85,
+        "reasoning": "Chief Justice Roberts is right that, if a claim depends on comparative returns, the complaint must explain why the return gap bears on prudence given the investments\u2019 objectives and risks. Justice Thomas\u2019s reliance on Iqbal explains why a bare disparity is insufficient, but, as Justice Sotomayor notes, Dudenhoeffer calls for ordinary plausibility review, not an ERISA-specific pleading rule. Section 404(a)(1)(B) measures the fiduciary\u2019s conduct under the \u201ccircumstances then prevailing,\u201d so a contemporaneous warning left unexamined may say more about prudence than another fund\u2019s later returns. I would therefore reject dismissal for want of a named benchmark when the allegations, taken together as Hughes requires, plausibly support a failure to monitor.",
+        "is_final": true
+      },
+      "Brett Kavanaugh": {
+        "vote": "Petitioner",
+        "confidence": 0.78,
+        "reasoning": "Chief Justice Roberts is right that Justice Jackson\u2019s hypothetical warnings cannot supply facts missing from this complaint and that, if the claim rests on comparative returns alone, the participants must explain why the comparison is informative given the investments\u2019 risks and objectives. But the absence of a named benchmark does not establish that the claim rests on returns alone. Under Fifth Third and Hughes, I would remand for the lower court to assess the facts actually pleaded, taken together, rather than affirm on a ground distinct from the benchmark requirement. If all the complaint offers is an unexplained return gap, dismissal remains available on remand.",
+        "is_final": true
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.86,
+        "reasoning": "I agree with Justice Thomas that, under Iqbal, a return gap alone does not support a plausible inference of breach unless the complaint explains why the comparison bears on prudence under the \u201ccircumstances then prevailing.\u201d That point supports affirmance only if the inference of breach depends on the comparison; it does not answer whether other allegations plausibly call the retention decision into question. As Justice Sotomayor notes, Dudenhoeffer confirms that ordinary plausibility review applies, and Hughes requires that review to account for context. I therefore would not affirm on the absence of a benchmark without first asking whether the facts alleged about what the fiduciaries knew and did at the time plausibly show imprudence.",
+        "is_final": true
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.86,
+        "reasoning": "Chief Justice Roberts is right that if a claim rests entirely on a return disparity, the complaint must explain why the comparison is informative given the investments\u2019 objectives and risks. Justice Thomas\u2019s reliance on Iqbal explains why a bare disparity is insufficient, while Justice Sotomayor\u2019s reliance on Fifth Third confirms that ordinary plausibility review governs. For example, allegations that fiduciaries ignored repeated warnings that an investment was missing the plan\u2019s stated objective could make its performance history relevant to what a prudent fiduciary would have investigated at the time, not merely to what another fund earned later. I would therefore reject dismissal for lack of a named benchmark and require the court to assess those allegations together under Hughes, without prejudging whether they suffice.",
+        "is_final": true
+      }
+    },
+    "initial_votes": {
+      "John Roberts": {
+        "vote": "Respondent",
+        "confidence": 0.8,
+        "reasoning": "I would affirm on the narrow ground that ERISA \u00a7 404(a)(1)(B) measures prudence under the circumstances then prevailing, not by which investment later earned more. When the inference of imprudence depends on comparative returns, Rule 8(a)(2) requires facts explaining why the comparison is informative in light of the challenged fund\u2019s objectives and risks. Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), requires courts to consider the allegations as a whole, so a complaint may survive without a named benchmark if other facts plausibly suggest that the fiduciaries selected or retained the investment imprudently. That distinction applies ordinary plausibility review without making a benchmark a separate element of an ERISA claim.",
+        "is_final": false
+      },
+      "Clarence Thomas": {
+        "vote": "Respondent",
+        "confidence": 0.78,
+        "reasoning": "Section 404(a)(1)(B) of ERISA measures prudence against the \u201ccircumstances then prevailing,\u201d not against the returns a different strategy later achieved. When the inference of breach depends on comparative returns, Rule 8(a)(2) requires allegations explaining why the comparison bears on the prudence of the challenged decision\u2014for example, why the investments\u2019 objectives and risks are sufficiently similar. That is an application of Ashcroft v. Iqbal, 556 U.S. 662, 678\u201379 (2009), not a requirement that every complaint name a benchmark. Under Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), a court must consider the complaint as a whole: concrete allegations that fiduciaries ignored known risks may support a claim without a benchmark, but a return disparity that lacks an informative comparison cannot do so by itself.",
+        "is_final": false
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.85,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), measures prudence under the circumstances \u201cthen prevailing,\u201d not by whether a different strategy later earned more. Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), requires courts to consider the allegations in context, so a meaningful benchmark is not a categorical pleading requirement. But when the inference of imprudence depends on comparative returns, Rule 8(a)(2) requires facts explaining why the comparison is informative in light of the investments\u2019 objectives and risks. Without that connection or other allegations supporting an inference of imprudence, the return gap shows only that another strategy performed better, which is insufficient under Ashcroft v. Iqbal, 556 U.S. 662, 678\u201379 (2009).",
+        "is_final": false
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.86,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), measures prudence by the circumstances prevailing when the fiduciary acted, not by which investment later earned more. Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), calls for a context-specific inquiry, and Fifth Third Bancorp v. Dudenhoeffer, 573 U.S. 409, 425\u201326 (2014), directs courts to apply Rule 8\u2019s ordinary plausibility standard. If the claim rests entirely on comparative returns, participants must explain why the comparison bears on prudence despite any differences in risk or investment objectives. But if other well-pleaded facts, considered together with the performance history, plausibly suggest that fiduciaries failed to monitor the investment, the absence of a named benchmark does not warrant dismissal.",
+        "is_final": false
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.83,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B) asks whether the fiduciary acted prudently under the \u201ccircumstances then prevailing,\u201d not whether another investment later earned more. Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), directs courts to apply Rule 8(a)(2) in context, considering the relevant allegations together while respecting the range of reasonable fiduciary judgments. If the complaint rests entirely on a comparison of returns, it must explain why the comparison bears on prudence\u2014for example, why the investments\u2019 objectives and risks are sufficiently alike. But if underperformance and specific allegations about what the fiduciary knew and failed to investigate together make imprudence plausible, neither ERISA nor Rule 8 requires dismissal for lack of a named benchmark.",
+        "is_final": false
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.85,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), measures the fiduciary\u2019s conduct against that of a prudent person familiar with such matters under the circumstances then prevailing, not against the returns of a fund selected in hindsight. Rule 8(a)(2) requires facts supporting a plausible inference of breach, but neither the Rule nor the statute makes a named benchmark indispensable. Under Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), a court must consider the allegations together and allow for the range of judgments a prudent fiduciary could have made. If the claim rests entirely on a disparity in returns, the complaint must explain why the comparison is informative; if other facts plausibly suggest that the fiduciary failed to monitor the investment, the absence of a benchmark does not warrant dismissal.",
+        "is_final": false
+      },
+      "Brett Kavanaugh": {
+        "vote": "Petitioner",
+        "confidence": 0.78,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B) measures prudence under the circumstances prevailing when the fiduciary acted, not by whether another investment later earned more. Under Hughes v. Northwestern University, 595 U.S. 170, 175\u201377 (2022), a court applying Rule 8(a)(2) must assess the allegations in context; the absence of a named benchmark does not defeat an otherwise plausible claim. If the inference of imprudence rests entirely on comparative returns, however, the complaint must explain why the comparison is informative given the investments\u2019 objectives and risks. That distinction gives fiduciaries room to make reasonable judgments without requiring a benchmark when other facts plausibly suggest an imprudent decision.",
+        "is_final": false
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.86,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), measures prudence under the \u201ccircumstances then prevailing,\u201d not by whether a different investment later earned more. Rule 8(a)(2) requires facts supporting a plausible inference of breach, and Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), directs courts to assess those facts in context rather than disregard relevant allegations. If the inference depends on comparative returns, the complaint must explain why the comparison is informative\u2014for example, why differences in risk or investment objectives do not deprive the return gap of significance. But if the allegations taken together plausibly show an imprudent selection or retention decision without that comparison, neither ERISA nor Rule 8 makes the absence of a benchmark grounds for dismissal.",
+        "is_final": false
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.86,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), asks whether the fiduciary acted prudently under the circumstances then prevailing, not whether another investment later earned more. Although Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), did not decide the benchmark question, its context-specific inquiry requires courts to consider all well-pleaded facts rather than treat the absence of a named benchmark as dispositive. If a complaint rests entirely on comparative returns, dismissal is proper when the allegations do not explain why the comparison bears on prudence given the investments\u2019 objectives and risks. But if the complaint also alleges, for example, that fiduciaries ignored repeated warnings that the investment was failing to meet the plan\u2019s stated objective, Rule 8(a)(2) permits those facts and the performance history together to support a plausible inference of imprudence without a named comparator.",
+        "is_final": false
+      }
+    },
+    "petitioner_votes": 6,
+    "respondent_votes": 3,
+    "predicted_winner": "Petitioner",
+    "vote_split": "6-3",
+    "average_confidence": 0.832,
+    "deliberation_rounds": 3,
+    "total_vote_changes": 0,
+    "votes_per_round": [
+      {
+        "John Roberts": {
+          "vote": "Respondent",
+          "confidence": 0.8,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Respondent",
+          "confidence": 0.78,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.85,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.86,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.83,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.85,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.78,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.86,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.86,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Respondent",
+          "confidence": 0.8,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Respondent",
+          "confidence": 0.78,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.85,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.86,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.83,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.85,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.78,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.86,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.86,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Respondent",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Respondent",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.85,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.86,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.83,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.85,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.78,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.86,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.86,
+          "is_final": true
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Respondent",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Respondent",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.85,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.86,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.83,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.85,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.78,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.86,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.86,
+          "is_final": true
+        }
+      }
+    ],
+    "initial_winner": "Petitioner",
+    "initial_vote_split": "6-3",
+    "run_arm": "ot2026_prereg",
+    "model_id": "gpt-6.2-astra",
+    "generated_at_utc": "2026-12-02T14:19:40+00:00",
+    "started_at_utc": "2026-12-02T13:36:37+00:00",
+    "argument_date": "2026-10-06",
+    "argued_at_generation": true,
+    "input_manifest_sha256": "a18dd399c91ba5dd380bde7690823d8cb2dd8d1ae958e1ecfc5b20a6f131ebe5",
+    "n_input_files": 21,
+    "briefing_stage": "respondent_merits",
+    "pipeline_commit": "20ef22fee135f67002c962342766dc5e409c3303",
+    "parse_fallback_votes": 0
+  },
+  {
+    "docket": "25-498",
+    "llm_model": "GPT-6.2-Astra",
+    "mode": "agentic_v2",
+    "replicate": 2,
+    "has_transcripts": false,
+    "case_analysis": {
+      "focal_point": "Must ERISA plan participants who rely on investment underperformance to allege imprudence plead a meaningful benchmark to survive dismissal, or may the allegations as a whole support a plausible inference of imprudence without one?",
+      "legal_provision": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), requires fiduciaries to act with the care, skill, prudence, and diligence of a prudent person familiar with such matters under the circumstances then prevailing. The dispute concerns what participants must allege under Federal Rule of Civil Procedure 8(a)(2) to state a breach of that duty.",
+      "petitioner_position": "Anderson and Sulyma challenge treating a closely matched benchmark as a categorical pleading requirement. On their view, a benchmark is one way to support an inference of imprudence, not an element of an ERISA claim. A court should assess underperformance alongside the other circumstances alleged rather than require participants to prove before discovery that a particular alternative investment was superior.",
+      "respondent_position": "Intel\u2019s committee defends dismissal on the ground that when an inference of imprudence rests on comparative returns, the complaint must explain why the comparison is meaningful. A higher-returning investment with materially different risks or objectives may show only that a different strategy performed better in hindsight, not that the committee acted imprudently. That argument does not require a benchmark for claims independently supported by facts about the fiduciary\u2019s decision-making.",
+      "key_precedents": [
+        "Parker-Hannifin Corp. v. Johnson, No. 24-1030 (underlying Sixth Circuit decision, 122 F.4th 205): The related case raises the same benchmark question. The Sixth Circuit reversed dismissal and remanded; that ruling allowed the claim to proceed but did not establish a breach.",
+        "Virginia Military Institute v. United States, 508 U.S. 946, 946 (1993): Cited only on the procedural point that the Supreme Court generally awaits final judgment before granting review, not as authority on ERISA pleading."
+      ],
+      "legal_complexity": "Complex"
+    },
+    "justice_votes": {
+      "John Roberts": {
+        "vote": "Respondent",
+        "confidence": 0.87,
+        "reasoning": "Justice Sotomayor is right that, under Hughes, underperformance and contemporaneous warning signs may together support a plausible inference of imprudence even without a closely matched benchmark. Here, however, the return gap supplies the only basis for inferring breach, and the complaint does not explain why, given the investments\u2019 risks and objectives, that gap bears on what a prudent fiduciary would have done under the circumstances then prevailing. As Justice Alito observes, Iqbal requires a plausible inference, not merely a possible one; it does not require participants to prove before discovery that another investment was superior. I would assign the opinion to Justice Kagan and confine the holding to the insufficiency of this comparison, without making a benchmark an element of an ERISA prudence claim.",
+        "is_final": true
+      },
+      "Clarence Thomas": {
+        "vote": "Respondent",
+        "confidence": 0.85,
+        "reasoning": "Justice Sotomayor is right that underperformance and contemporaneous warning signs may together support a failure-to-monitor claim even without a closely matched benchmark; Hughes requires a court to consider those allegations together. But \u00a7 404(a)(1)(B) measures conduct under the \u201ccircumstances then prevailing,\u201d and the complaint does not explain why the return gap, given the investments\u2019 risks and objectives, would have alerted a prudent fiduciary to reconsider the investment. As Justice Alito observes, Iqbal distinguishes a possible breach from a plausible one; that distinction supports affirmance here without making a benchmark a pleading element or requiring participants to prove that another investment was superior.",
+        "is_final": true
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.86,
+        "reasoning": "Justice Sotomayor is right that, under Hughes, underperformance coupled with facts suggesting that the committee ignored contemporaneous warning signs can support a claim without a closely matched benchmark. But here the return gap alone supplies the asserted inference of breach, and the complaint does not explain why that gap is informative in light of the investments\u2019 risks and objectives. Without that link, a higher return elsewhere says little about whether retaining the challenged investment was imprudent under the \u201ccircumstances then prevailing,\u201d as ERISA \u00a7 404(a)(1)(B) requires. I would affirm under Rule 8(a)(2) without requiring participants to prove before discovery that an alternative was superior.",
+        "is_final": true
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.88,
+        "reasoning": "Justice Alito is right that under Iqbal, a bare allegation that a riskier fund earned more does not plausibly suggest that a prudent fiduciary would have acted differently. But that supports affirmance only if the return gap does all the work; Hughes requires us to ask whether the gap, considered alongside any contemporaneous warning signs alleged, plausibly called for a review the fiduciary failed to undertake. Participants ordinarily lack access to committee minutes before discovery, and Rule 8 permits them to plead a monitoring failure through circumstantial facts rather than an account of the committee\u2019s deliberations. I would remand for that inquiry rather than let the absence of a closely matched benchmark decide the claim.",
+        "is_final": true
+      },
+      "Elena Kagan": {
+        "vote": "Respondent",
+        "confidence": 0.79,
+        "reasoning": "Justice Jackson is right that a weak comparison is not necessarily the complaint\u2019s only basis for inferring a failure to monitor; Hughes requires us to consider the allegations together. I would not remand because, even read as a whole, this complaint identifies no contemporaneous warning sign apart from the return gap. Given the investments\u2019 different risks and objectives, the complaint does not explain why that gap should have prompted a prudent fiduciary to reconsider the investment under the \u201ccircumstances then prevailing.\u201d I would affirm on that ground alone: Rule 8 permits participants to plead a monitoring failure through circumstantial facts and requires neither committee minutes nor a closely matched benchmark.",
+        "is_final": true
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.83,
+        "reasoning": "Chief Justice Roberts would affirm because the return gap alone supplies no plausible inference of breach, and I agree with him if the gap is all the complaint offers. Justice Alito\u2019s reliance on Iqbal sharpens the distinction: a higher return on a riskier fund does not, by itself, give a prudent fiduciary reason to revisit the choice. But the weakness of that comparison does not establish that it stands alone, and \u00a7 404(a)(1)(B) directs us to the \u201ccircumstances then prevailing,\u201d not to any particular benchmark. I would remand under Hughes for the court to decide whether the pleaded facts, taken together, plausibly suggest that a prudent fiduciary would have investigated and that this fiduciary failed to do so.",
+        "is_final": true
+      },
+      "Brett Kavanaugh": {
+        "vote": "Respondent",
+        "confidence": 0.81,
+        "reasoning": "Justice Jackson is right that a weak comparison does not, by itself, establish that the complaint offers nothing else; under Hughes, we must read the allegations together. On that reading, however, the only alleged warning sign is the return gap, and the complaint does not explain why, given the investments\u2019 different risks and objectives, that gap should have prompted a prudent fiduciary to review the investment at the time. I would affirm under Iqbal because the allegations do not support a plausible inference of a failure to monitor, not because participants must identify a closely matched benchmark or obtain committee minutes before discovery.",
+        "is_final": true
+      },
+      "Amy Coney Barrett": {
+        "vote": "Respondent",
+        "confidence": 0.81,
+        "reasoning": "Justice Jackson is right that a weak comparison is not necessarily the complaint\u2019s only basis for inferring a breach; under Hughes, we must read the allegations together. But even read together, the allegations identify no contemporaneous warning sign apart from the return gap, and they do not explain why that gap, given the investments\u2019 different risks and objectives, should have prompted further review. Participants need not plead the committee\u2019s deliberations, but the facts they do plead must plausibly suggest that its conduct fell short of what \u00a7 404(a)(1)(B) required under the \u201ccircumstances then prevailing.\u201d I would affirm under Iqbal on that ground, without making a closely matched benchmark a pleading requirement.",
+        "is_final": true
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.87,
+        "reasoning": "Justice Alito is right that a higher return on a riskier investment, standing alone, does not plausibly suggest a breach; Iqbal requires more than the possibility that the fiduciary acted imprudently. Where we differ is on the premise needed to affirm: a weak comparison does not establish that comparative returns are the complaint\u2019s only basis for inferring a failure to monitor. Under Hughes, I would remand for the court to ask whether the allegations taken together identify warning signs that a prudent fiduciary would have investigated at the time, not whether participants can name a closely matched fund before discovery.",
+        "is_final": true
+      }
+    },
+    "initial_votes": {
+      "John Roberts": {
+        "vote": "Respondent",
+        "confidence": 0.87,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B) measures prudence under the circumstances prevailing when the fiduciary acted, not by which investment later earned the higher return. When comparative returns alone supply the alleged basis for inferring imprudence, Rule 8(a)(2) requires facts explaining why the comparison is meaningful in light of the investments\u2019 risks and objectives; it does not require proof that the alternative was superior. That application of ordinary plausibility pleading respects the context-specific inquiry required by Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022). I would affirm on that narrow ground, without making a benchmark an element of a claim whose allegations as a whole otherwise support a plausible inference of imprudence.",
+        "is_final": false
+      },
+      "Clarence Thomas": {
+        "vote": "Respondent",
+        "confidence": 0.85,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), measures a fiduciary\u2019s conduct under the \u201ccircumstances then prevailing,\u201d not by which investment later earned more. Under Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), a court must consider the complaint as a whole; neither ERISA nor Rule 8(a)(2) makes a benchmark a separate element of the claim. But when the inference of imprudence depends on comparative returns, participants must allege facts explaining why the comparison is meaningful in light of the investments\u2019 risks and objectives. I would affirm dismissal because the comparisons alleged here do not supply that link, not because participants must prove before discovery that a particular alternative was superior.",
+        "is_final": false
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.86,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), measures prudence under the circumstances \u201cthen prevailing,\u201d not by whether a different investment later earned more. When the inference of imprudence depends on comparative returns, Rule 8(a)(2) requires facts explaining why the comparison is meaningful given the investments\u2019 risks and objectives; it does not require proof that the alternative was superior. Under Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), a court must consider the complaint as a whole, so allegations about how the committee selected or monitored an investment may support a claim without a benchmark. But where the return gap supplies the only basis for inferring breach and the complaint does not explain why the returns are comparable, it alleges only a possibility of imprudence, which is insufficient under Ashcroft v. Iqbal, 556 U.S. 662, 679 (2009).",
+        "is_final": false
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.88,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B) measures prudence under the circumstances then prevailing, and Rule 8(a)(2) does not make a closely matched benchmark an element of the claim. Under Hughes v. Northwestern University, 595 U.S. 170, 177 (2022), courts must assess the allegations together under the ordinary plausibility standard while respecting the range of reasonable fiduciary judgments. If the complaint rests on comparative returns alone, it must explain why the comparison is informative: a riskier fund\u2019s higher return, without more, says little about whether the fiduciary acted prudently. But if underperformance and other alleged facts together plausibly suggest that the fiduciary ignored contemporaneous warning signs, the absence of a closely matched benchmark should not bar participants from discovery.",
+        "is_final": false
+      },
+      "Elena Kagan": {
+        "vote": "Respondent",
+        "confidence": 0.79,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), measures prudence by the circumstances prevailing when the fiduciary acted, not by which investment later earned more. Under Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), a court must assess the allegations together; Rule 8(a)(2) does not make a benchmark an element of the claim. But when comparative returns supply the only basis for inferring imprudence, participants must allege facts explaining why the comparison is informative despite differences in risk or investment objectives. I would therefore affirm dismissal here for lack of a comparison that supports the asserted inference, without requiring an identical benchmark or pre-discovery proof that another investment was superior.",
+        "is_final": false
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.83,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), measures a fiduciary\u2019s conduct against that of a prudent person acting \u201cunder the circumstances then prevailing,\u201d not against the return another investment later earned. Neither that provision nor Rule 8(a)(2) makes a closely matched benchmark an element of the claim; Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), calls for a context-specific inquiry. If the complaint rests solely on a disparity in returns and offers no reason the comparison is informative despite differences in risk or objectives, dismissal is proper under Ashcroft v. Iqbal, 556 U.S. 662, 678\u201379 (2009). But if underperformance together with other pleaded facts plausibly suggests that a prudent fiduciary would have reconsidered the investment at the time, the absence of a closely matched benchmark does not warrant dismissal.",
+        "is_final": false
+      },
+      "Brett Kavanaugh": {
+        "vote": "Respondent",
+        "confidence": 0.79,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), measures prudence under the circumstances then prevailing, not by which investment later earned more. Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), directs courts to consider the context and respect the range of reasonable fiduciary judgments. When a claim depends on comparative returns, Rule 8(a)(2) requires facts explaining why the comparison supports an inference of imprudence\u2014for example, why a return gap matters despite differences in risk or investment objectives. That is a requirement of plausibility, not a categorical benchmark rule: participants need not plead an identical fund or prove a superior alternative, and they may proceed without a benchmark if the allegations as a whole plausibly identify a failure of prudent selection or monitoring.",
+        "is_final": false
+      },
+      "Amy Coney Barrett": {
+        "vote": "Respondent",
+        "confidence": 0.81,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), measures prudence under the \u201ccircumstances then prevailing,\u201d not by which investment later earned more. When the inference of breach depends on comparative returns, Rule 8(a)(2) requires facts explaining why the comparison bears on the prudence of the challenged decision; a higher return alone says little if the investments pursued materially different objectives or assumed materially different risks. Hughes v. Northwestern University, 595 U.S. 170, 177 (2022), requires courts to assess plausibility in context, so a meaningful benchmark is necessary to support that comparative inference, not an element of every claim. A court must still credit well-pleaded facts about the committee\u2019s decision-making and may not dismiss for want of a benchmark if the allegations taken together otherwise support a plausible inference of imprudence.",
+        "is_final": false
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.87,
+        "reasoning": "ERISA \u00a7 404(a)(1)(B), 29 U.S.C. \u00a7 1104(a)(1)(B), measures prudence by the circumstances prevailing when the fiduciary acted, not by whether another investment later earned more. Under Hughes v. Northwestern University, 595 U.S. 170, 176\u201377 (2022), Rule 8(a)(2) requires a court to assess the allegations together rather than treat a benchmark as a separate pleading element. If a return gap is the only asserted basis for inferring imprudence, participants must explain why the investments\u2019 risks and objectives make the comparison informative. But when underperformance and other facts together plausibly suggest a failure to monitor the investment, the absence of a closely matched benchmark does not justify dismissal.",
+        "is_final": false
+      }
+    },
+    "petitioner_votes": 3,
+    "respondent_votes": 6,
+    "predicted_winner": "Respondent",
+    "vote_split": "6-3",
+    "average_confidence": 0.841,
+    "deliberation_rounds": 3,
+    "total_vote_changes": 0,
+    "votes_per_round": [
+      {
+        "John Roberts": {
+          "vote": "Respondent",
+          "confidence": 0.87,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Respondent",
+          "confidence": 0.85,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.86,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.88,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Respondent",
+          "confidence": 0.79,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.83,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Respondent",
+          "confidence": 0.79,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Respondent",
+          "confidence": 0.81,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.87,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Respondent",
+          "confidence": 0.87,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Respondent",
+          "confidence": 0.85,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.86,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.88,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Respondent",
+          "confidence": 0.79,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.83,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Respondent",
+          "confidence": 0.81,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Respondent",
+          "confidence": 0.81,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.87,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Respondent",
+          "confidence": 0.87,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Respondent",
+          "confidence": 0.85,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.86,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.88,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Respondent",
+          "confidence": 0.79,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.83,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Respondent",
+          "confidence": 0.81,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Respondent",
+          "confidence": 0.81,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.87,
+          "is_final": true
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Respondent",
+          "confidence": 0.87,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Respondent",
+          "confidence": 0.85,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.86,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.88,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Respondent",
+          "confidence": 0.79,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.83,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Respondent",
+          "confidence": 0.81,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Respondent",
+          "confidence": 0.81,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.87,
+          "is_final": true
+        }
+      }
+    ],
+    "initial_winner": "Respondent",
+    "initial_vote_split": "6-3",
+    "run_arm": "ot2026_prereg",
+    "model_id": "gpt-6.2-astra",
+    "generated_at_utc": "2026-12-02T14:19:40+00:00",
+    "started_at_utc": "2026-12-02T13:36:37+00:00",
+    "argument_date": "2026-10-06",
+    "argued_at_generation": true,
+    "input_manifest_sha256": "a18dd399c91ba5dd380bde7690823d8cb2dd8d1ae958e1ecfc5b20a6f131ebe5",
+    "n_input_files": 21,
+    "briefing_stage": "respondent_merits",
+    "pipeline_commit": "20ef22fee135f67002c962342766dc5e409c3303",
+    "parse_fallback_votes": 0
+  }
+]
