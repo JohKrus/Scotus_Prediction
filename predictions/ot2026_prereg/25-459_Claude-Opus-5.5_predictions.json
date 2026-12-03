@@ -1,0 +1,700 @@
+[
+  {
+    "docket": "25-459",
+    "llm_model": "Claude-Opus-5.5",
+    "mode": "agentic_v2",
+    "replicate": 1,
+    "has_transcripts": false,
+    "case_analysis": {
+      "focal_point": "Whether a person who subscribes to a non-video good or service (here, a free online newsletter) from a business that also offers prerecorded video content is a 'consumer' under the Video Privacy Protection Act, 18 U.S.C. \u00a7 2710(a)(1), or whether the 'goods or services' subscribed to must themselves be audiovisual.",
+      "legal_provision": "Video Privacy Protection Act of 1988 (VPPA), 18 U.S.C. \u00a7 2710. Key provisions: \u00a7 2710(a)(1), defining 'consumer' as 'any renter, purchaser, or subscriber of goods or services from a video tape service provider'; \u00a7 2710(a)(4), defining 'video tape service provider'; \u00a7 2710(a)(3), defining 'personally identifiable information'; \u00a7 2710(b)(1), barring knowing disclosure of PII; and \u00a7 2710(c), the private right of action with liquidated damages of $2,500 per violation.",
+      "petitioner_position": "Michael Salazar subscribed to 247Sports' newsletter and, while logged into Facebook, watched videos on 247Sports.com. He alleges that the Meta Pixel transmitted his Facebook ID and video-viewing history to Meta without his consent. He argues that the statutory text is unambiguous: a 'consumer' is a subscriber of 'goods or services' (unmodified, broad terms) 'from a video tape service provider.' The phrase 'from a video tape service provider' identifies the source of the goods or services, not their character. Congress knew how to say 'video' and used it elsewhere in the statute, and courts may not add an atextual 'audiovisual' limitation. On this reading, Salazar's newsletter subscription makes him a consumer because 247Sports is a video tape service provider. He relies on the Second Circuit's Salazar v. NBA and the Seventh Circuit's Gardner v. Me-TV. He also argues the statute's privacy-protective purpose supports the broader reading: the harm Congress targeted is disclosure of video-viewing history, whatever the customer relationship. Amicus Professor Victoria Schwartz supports him on the text and the privacy-law context.",
+      "respondent_position": "Paramount, represented by Paul Clement, defends the Sixth Circuit's holding. Read in context, 'goods or services from a video tape service provider' refers to the audiovisual goods or services that make the entity a video tape service provider, i.e., prerecorded video cassette tapes or similar audiovisual materials. Its supporting arguments are: (1) structure and context, including noscitur a sociis and the statute's focus on video rental relationships; (2) the absurd consequences of the broad reading, under which buying a coffee mug or signing up for any newsletter from a company that also offers video would trigger VPPA liability; (3) the 1988 statute's purpose of protecting video-rental records, not general web activity; and (4) the massive statutory-damages exposure and litigation wave against websites that embed video and use tracking pixels. The D.C. Circuit's reasoning in Pileggi supports this reading. Amici News/Media Alliance, Chamber of Progress, the U.S. Chamber of Commerce, WLF/TechFreedom, and SIIA/CCIA emphasize the burdens on news publishers and online businesses, the chilling of digital media and First Amendment-protected activity, and the need for Congress rather than courts to update a 1988 statute for modern internet technology.",
+      "key_precedents": [
+        "Salazar v. Paramount Global, 133 F.4th 642 (6th Cir. 2025) (decision below; 'goods or services' limited to audiovisual material)",
+        "Salazar v. National Basketball Ass'n, 118 F.4th 533 (2d Cir. 2024) (broad reading; newsletter subscriber is a 'consumer')",
+        "Gardner v. Me-TV National Ltd. Partnership, 132 F.4th 1022 (7th Cir. 2025) (broad reading)",
+        "Pileggi v. Washington Newspaper Publishing Co., 146 F.4th 1219 (D.C. Cir. 2025) (narrow reading)",
+        "Yershov v. Gannett Satellite Information Network, Inc., 820 F.3d 482 (1st Cir. 2016) (app user as 'subscriber')",
+        "Ellis v. Cartoon Network, Inc., 803 F.3d 1251 (11th Cir. 2015) (meaning of 'subscriber')",
+        "In re Nickelodeon Consumer Privacy Litigation, 827 F.3d 262 (3d Cir. 2016) (scope of PII under VPPA)",
+        "Eichenberger v. ESPN, Inc., 876 F.3d 979 (9th Cir. 2017) (VPPA PII)",
+        "Fischer v. United States, 603 U.S. 480 (2024) (contextual reading of statutory terms / noscitur a sociis)",
+        "Yates v. United States, 574 U.S. 528 (2015) (context-limited reading of broad statutory terms)",
+        "TransUnion LLC v. Ramirez, 594 U.S. 413 (2021) and Spokeo, Inc. v. Robins, 578 U.S. 330 (2016) (background on statutory privacy claims and standing)"
+      ],
+      "legal_complexity": "Moderate"
+    },
+    "justice_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.5,
+        "reasoning": "Justice Alito and Justice Kavanaugh have sharpened the strongest point against my position. Subsection (a)(3) limits what information is protected, not whose, so a mug buyer who also streams a free clip can still recover. I concede that this weakens part of my earlier reliance on (a)(3) to answer the coffee-mug hypotheticals. But it does not restore the textual footing the audiovisual gloss lacks. As Justice Kagan candidly acknowledges, the resulting line follows from Congress's chosen words. Nor is that line arbitrary: it turns on whether the person has a commercial relationship with the video provider, which is what gives the provider his identity to disclose. Justices Gorsuch, Barrett, and Jackson remain right that \u00a7 2710(a)(4) fixes the source of the goods or services, not their character. Fischer's residual-clause reasoning has no list to work on here, and supplying 'audiovisual' where Congress used it elsewhere but not in (a)(1) is legislating. I would reverse on the narrowest ground, holding only that a 'consumer' need not subscribe to audiovisual goods or services. I would expressly reserve the PII, knowing-disclosure, and standing questions for remand, which I hope allows Justice Kavanaugh's institutional concerns to be addressed in the lower courts and by Congress.",
+        "is_final": true
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Justice Alito and Justice Kavanaugh are right that \u00a7 2710(a)(1) defines whose information is protected and \u00a7 2710(a)(3) defines what information is protected. I therefore do not rest on the surplusage argument; the text alone decides the case. Congress defined 'consumer' as 'any renter, purchaser, or subscriber of goods or services from a video tape service provider.' 'From' marks the source of the goods or services, and \u00a7 2710(a)(4) identifies that source by its line of business. Nothing in that language specifies the character of what is bought. Justice Kavanaugh calls the result arbitrary because a newsletter subscriber is protected while a purely anonymous free viewer is not. But drawing the protected class at a commercial relationship with a video business is an ordinary legislative line, not an absurdity. Under Digital Realty we enforce such a definition even where a colloquial sense of 'consumer' might suggest something narrower. Bond's departure from an express definition was wrong when it was decided, and it should not be extended to a statute raising no federalism concern. If a 1988 statute's liquidated damages fit poorly with tracking pixels, Congress may amend the words it chose. We may not.",
+        "is_final": true
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.6,
+        "reasoning": "The Chief Justice's change of position rests on the premise that \u00a7 2710(a)(3)'s 'specific video materials or services' requirement answers the coffee-mug problem, but no colleague has answered the response Justice Kavanaugh and I gave. Subsection (a)(3) limits what information is protected, while (a)(1) limits whose, so the mug buyer or newsletter subscriber who also watches a free clip satisfies (a)(3) automatically, and only the 'consumer' definition can draw a meaningful line. Justice Thomas's reliance on Digital Realty is misplaced. There the Court enforced an unambiguous definitional element that Congress spelled out ('to the Commission'). Here the question is what an ambiguous definition means, and reading it in light of the defined term and the cross-referenced business definition in (a)(4) is ordinary interpretation, not displacement of the text. I concede that the source-limitation reading has genuine grammatical force and that the votes have moved, which lowers my confidence. But the strength of a position does not depend on the count, and turning a 1988 rental-records statute into a $2,500-per-violation regime for every website with a newsletter and an embedded video is a policy choice Congress has not clearly made, so I would affirm and write in dissent.",
+        "is_final": true
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Justice Alito's sharpened point is fair, and I concede part of it: \u00a7 2710(a)(3) does not exclude the newsletter subscriber who also streams a clip, so my redundancy argument answers the coffee-mug hypotheticals about non-video disclosures, not the case of a customer whose viewing history is shared. But that customer is not a reason for alarm. A business sending a person's identity, linked to the specific videos he watched, to Facebook is exactly what Congress set out to prohibit, and the purpose of \u00a7 2710 is no reason to withhold its protection from him. Justice Kavanaugh calls the resulting line arbitrary, but Congress chose to protect people with a commercial relationship ('renter, purchaser, or subscriber') with a video business rather than every viewer, and respondent's reading draws its own unwritten line between a newsletter about videos and a video subscription. As Justices Jackson and Gorsuch note, Congress wrote 'video' and 'audio visual' into neighboring provisions and left 'goods or services' unmodified here, so I join the Chief Justice in reversing on that narrow ground and would leave the remaining questions for remand.",
+        "is_final": true
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.74,
+        "reasoning": "Justice Alito and Justice Kavanaugh make the strongest point against us, and I accept part of it: subsections (a)(1) and (a)(3) do different work, so \u00a7 2710(a)(3) alone does not screen out the newsletter subscriber who also streams a free clip. That is the arbitrariness I acknowledged last round. But the line Congress drew, between people who have a commercial relationship with a video provider (renter, purchaser, or subscriber) and anonymous passers-by, is not irrational. And respondent's alternative creates its own anomaly: a person who subscribes to a video provider's film-news service and whose viewing history is then disclosed suffers exactly the harm the VPPA targets, yet would go unprotected. As Justice Jackson and Justice Gorsuch emphasize, Congress used 'video' and 'audio visual' as modifiers elsewhere in \u00a7 2710 and left 'goods or services' unmodified in (a)(1). I therefore join the Chief Justice's narrow disposition: hold only that a 'consumer' need not subscribe to audiovisual goods, and leave the personally-identifiable-information, knowing-disclosure, and standing questions for remand.",
+        "is_final": true
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Justice Alito and Justice Kavanaugh make the strongest point against me: subsections (a)(1) and (a)(3) do different work, so a mug buyer who streams a free clip satisfies (a)(3). I concede that (a)(3) does not fully dispose of the parade of horribles. But it does not follow that we may add an 'audiovisual' modifier Congress wrote into (a)(3) and (b)(2)(D)(ii) yet omitted from (a)(1), the textual point Justice Jackson presses. Nor is the resulting line arbitrary, as Justice Kavanaugh suggests. Congress protected 'renters, purchasers, or subscribers,' people whose commercial relationship gives a video provider their identity, and it left anonymous browsers outside the statute. That line follows the enacted words, and a person in that relationship whose viewing history is disclosed suffers exactly the harm the VPPA targets. Bostock reminds us that unexpected applications do not license judicial amendment, so any recalibration of $2,500-per-violation exposure for the internet age belongs to Congress, and I would reverse on the narrow 'consumer' ground the Chief Justice describes.",
+        "is_final": true
+      },
+      "Brett Kavanaugh": {
+        "vote": "Petitioner",
+        "confidence": 0.41000000000000003,
+        "reasoning": "Justice Alito's reply, that a mug buyer who also streams a free clip has 'requested or obtained specific video materials,' shows that (a)(1) and (a)(3) do different work. But on reflection it does not rescue my position, because my 'arbitrary line' objection cuts equally against the audiovisual reading. Under either reading, a free viewer with no subscription is unprotected, and protection turns on whether the person has a subscriber relationship with the provider rather than on anything about the viewing itself. Congress chose that relationship as the trigger, and as Justices Thomas and Gorsuch note under Digital Realty, we follow an express definition even where it departs from colloquial usage. Justice Jackson's point that Congress wrote 'video' and 'audio visual' qualifiers elsewhere in \u00a7 2710 but left 'goods or services' unmodified, together with the Chief Justice's candid concession that Fischer's residual-clause reasoning has no analogue here, persuades me that the audiovisual gloss is an addition to the text rather than a reading of it. I therefore join the Chief Justice on the narrow ground that a 'consumer' need not subscribe to audiovisual goods or services. I would leave the PII, knowing-disclosure, and TransUnion standing questions for remand, and I would note that recalibrating $2,500-per-violation exposure for internet-era tracking pixels is a matter Congress should take up.",
+        "is_final": true
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.7,
+        "reasoning": "Justice Alito and Justice Kavanaugh make the strongest rejoinder, and I concede part of it: subsection (a)(1) defines whose information is protected and (a)(3) defines what information is protected, so my earlier redundancy argument proves less than I claimed. A newsletter subscriber who streams a free clip has 'requested or obtained specific video materials,' and (a)(3) does not exclude him. But the concession does not change the text. Section 2710(a)(1) asks only whether the person obtained 'goods or services from a video tape service provider.' Congress wrote 'video' and 'audio visual' elsewhere in \u00a7 2710 and left this phrase unmodified, and even in 1988 video stores sold goods other than tapes. As Justices Thomas and Gorsuch explain, Bond and Reves do not license narrowing an express definition with no list or term of art to anchor it, and the line Justice Kavanaugh calls arbitrary is the one Congress drew: a commercial relationship with a video provider. I would reverse on the narrow 'consumer' ground the Chief Justice describes and leave the remaining questions for remand.",
+        "is_final": true
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.78,
+        "reasoning": "Justice Alito and Justice Kavanaugh press the strongest remaining point. They argue that \u00a7 2710(a)(3) does no limiting work for the mug buyer who also streams a free clip, and that petitioner's reading draws an arbitrary line between viewers who once bought something and viewers who did not. But Justice Alito's concession that (a)(3) is satisfied in that scenario actually confirms my view: once a provider discloses a person's identity linked to the specific videos he watched, the precise privacy harm Congress targeted has occurred, and the only remaining question is whether Congress chose to protect that person. Congress answered that question by tying protection to a commercial relationship, 'any goods or services from a video tape service provider,' rather than to the character of the item purchased. Every statutory trigger draws a line somewhere, and Justice Kavanaugh's reading would produce its own oddities, such as protecting a subscriber to a paid video newsletter but not a paying subscriber to a text newsletter, even when the same viewing history is leaked. I am encouraged that the Chief Justice now joins Justices Gorsuch, Barrett, and Kagan in recognizing that 'from' marks source, not content. I would join his narrow disposition reversing on the 'consumer' question and leave the PII, knowledge, and standing issues for remand.",
+        "is_final": true
+      }
+    },
+    "initial_votes": {
+      "John Roberts": {
+        "vote": "Respondent",
+        "confidence": 0.6,
+        "reasoning": "Standing alone, 'goods or services' is broad, and petitioner's point that 'from a video tape service provider' reads naturally as a source limitation is a serious one. But as I wrote in Fischer v. United States, 603 U.S. 480 (2024), and as the Yates plurality explained, 574 U.S. at 543-44, a general term must be read in light of the words and statutory function surrounding it. Here, \u00a7 2710(a)(1) is anchored to the defined term in \u00a7 2710(a)(4), whose core is the 'rental, sale, or delivery of prerecorded video cassette tapes or similar audio visual materials.' Read as a whole, the definition protects the customer relationship that makes the business a video tape service provider, not every mug purchase or newsletter sign-up with a company that happens to offer video. That reading also tracks the 1988 Act's focus on video-rental records. It avoids turning a narrow privacy statute into a source of $2,500-per-violation liability across the modern web, which is a policy judgment Congress, not this Court, should make. Consistent with judicial minimalism, I would affirm the Sixth Circuit on this narrow ground, that the subscribed-to goods or services must be audiovisual, without reaching the scope of 'personally identifiable information' or standing under TransUnion. I acknowledge the textual force of the Second and Seventh Circuits' reading, which keeps my confidence moderate.",
+        "is_final": false
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.62,
+        "reasoning": "Section 2710(a)(1) defines a 'consumer' as 'any renter, purchaser, or subscriber of goods or services from a video tape service provider.' In 1988, as now, 'goods or services' was a broad, unmodified phrase, and 'from a video tape service provider' names the source of the goods or services, not their character. Congress used the word 'video' repeatedly elsewhere in \u00a7 2710 and chose not to use it here, and we may not add an 'audiovisual' limitation the text does not contain. I joined Justice Kagan's dissent in Yates v. United States, 574 U.S. 528 (2015), because noscitur a sociis cannot shrink a general term that does not sit in a list of specific terms. Fischer applied the canon to a residual clause tied to enumerated examples, a structure absent here. Paramount's warnings about litigation burdens, and about applying a 1988 statute to tracking pixels, are policy arguments for Congress. They do not license narrowing the enacted text, and Congress may create private rights enforceable through liquidated damages, see TransUnion LLC v. Ramirez, 594 U.S. 413 (2021) (Thomas, J., dissenting).",
+        "is_final": false
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.74,
+        "reasoning": "The definition of 'consumer' in \u00a7 2710(a)(1) cannot be read in isolation from the statute it appears in. The phrase 'goods or services from a video tape service provider' takes its meaning from \u00a7 2710(a)(4), which defines such a provider by its business in the 'rental, sale, or delivery of prerecorded video cassette tapes or similar audio visual materials.' As I explained in my Yates concurrence and in Fischer, a general phrase can be given a more focused meaning by the terms linked to it. Bond likewise teaches that the ordinary meaning of the term being defined, here a 'consumer' under a Video Privacy Protection Act, informs how its definition should be read. Petitioner's reading would turn anyone who signs up for a free newsletter or buys a coffee mug from a company that happens to host videos into a VPPA 'consumer,' exposing news publishers and websites to $2,500-per-violation liability under \u00a7 2710(c). Congress did not enact that liability in 1988, and only Congress should extend this statute to modern tracking technology. Because Salazar subscribed only to a non-audiovisual newsletter, he is not a 'consumer,' and the Sixth Circuit's judgment should be affirmed.",
+        "is_final": false
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Section 2710(a)(1) defines 'consumer' as 'any renter, purchaser, or subscriber of goods or services from a video tape service provider.' 'Goods or services' is unmodified, and 'from a video tape service provider' names the source of the transaction, not its content. Congress used 'video' deliberately elsewhere in the statute, most notably in \u00a7 2710(a)(3), which already limits protected PII to information identifying a person as having 'requested or obtained specific video materials or services.' Reading a second audiovisual limit into 'consumer' would make that PII limit superfluous (TRW Inc. v. Andrews), and it would answer Paramount's coffee-mug hypotheticals with a restriction the statute already contains. As I concluded in joining the Fischer dissent, courts should not use noscitur a sociis or Yates-style contextual narrowing to cut broad terms Congress chose. That is especially true here, where the narrow reading would leave ordinary people's video-viewing histories open to secret transmission to Meta, the very harm Congress targeted. Concerns about litigation volume and statutory damages are for Congress to weigh, not grounds for rewriting the text against the privacy interests the VPPA was enacted to protect.",
+        "is_final": false
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Section 2710(a)(1) defines a 'consumer' as 'any renter, purchaser, or subscriber of goods or services from a video tape service provider.' The phrase 'from a video tape service provider' identifies the source of the goods or services, not their character. Congress showed in the very next definitions that it knew how to write 'specific video materials or services' in \u00a7 2710(a)(3), and its choice not to say 'video' in (a)(1) must be respected (Rotkiske v. Klemm; Babb v. Wilkie). As I argued in my Yates dissent and as the Fischer dissent echoed, noscitur a sociis cannot shrink broad, unmodified terms whose ordinary meaning fits comfortably with their neighbors. Nor do Paramount's coffee-mug hypotheticals justify judicial rewriting, because liability still requires a knowing disclosure of PII identifying the specific video materials a person requested or obtained (\u00a7 2710(a)(3), (b)(1)), which limits the statute's reach in a workable way. If the liquidated-damages exposure in the digital age is too great, that is a policy judgment for Congress to revisit, not a reason for courts to add an atextual 'audiovisual' limit that would also undercut the statute's core purpose of protecting video-viewing histories.",
+        "is_final": false
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.68,
+        "reasoning": "Section 2710(a)(1) defines a 'consumer' as 'any renter, purchaser, or subscriber of goods or services from a video tape service provider.' The words 'goods or services' are broad and unmodified, and the phrase 'from a video tape service provider' most naturally identifies who supplies them, not what they must be. Congress showed in the same statute that it knew how to require 'audio visual material' (\u00a7\u00a7 2710(a)(4), (b)(2)(D)(ii)), and we do not lightly read in a limitation Congress left out (Jama v. ICE). Noscitur a sociis, as used in Yates and Fischer, helps clarify ambiguous terms placed among associated words, but 'goods or services' sits in no such list, and the canon cannot rewrite clear text. The predicted absurdities are also overstated, because liability still requires disclosure of PII, meaning information identifying a person as having requested or obtained 'specific video materials or services' (\u00a7 2710(a)(3)), so the statute stays focused on video-viewing records. As in Bostock, a statute's application to circumstances its 1988 drafters did not foresee is no reason to depart from its plain terms. If the liquidated-damages exposure is too severe for the internet age, Congress is the body to fix it, not this Court.",
+        "is_final": false
+      },
+      "Brett Kavanaugh": {
+        "vote": "Respondent",
+        "confidence": 0.64,
+        "reasoning": "Courts must read statutory words in their ordinary meaning, not their most literal sense, as I explained in my Bostock dissent. The ordinary meaning of a 'consumer' of a 'video tape service provider' in a 1988 Video Privacy Protection Act is a person who rents, buys, or subscribes to the audiovisual materials that make the business a video tape service provider under \u00a7 2710(a)(4). It is not someone who receives a free newsletter or buys a coffee mug. Fischer v. United States, 603 U.S. 480, 488 (2024), confirms that 'a general phrase can be given a more focused meaning by the terms linked to it.' This Court has likewise declined to read 'any note' (Reves) or 'every contract' (Professional Engineers) with literal breadth when context shows Congress meant something narrower. The broad reading would also impose $2,500-per-violation liability on essentially any website that embeds video and offers any other product, and that practical consequence confirms the narrower reading. Whether to extend a 1988 video-rental statute to modern tracking pixels is a policy judgment for Congress, not this Court.",
+        "is_final": false
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.68,
+        "reasoning": "Section 2710(a)(1) defines 'consumer' as a subscriber of 'goods or services from a video tape service provider.' In ordinary grammar, 'from a video tape service provider' identifies the source of the goods or services, not their character, and Congress used 'video' expressly elsewhere in \u00a7 2710 when it meant to limit scope. As I explained in my Fischer v. United States dissent, noscitur a sociis and related canons cannot shrink broad, unmodified terms where there is no list of associated words to supply a limiting principle, and Yates v. United States does not license courts to add an atextual 'audiovisual' qualifier. Respondent's absurdity concerns are largely answered by the statute's own structure: \u00a7 2710(a)(3) and (b)(1) already confine liability to disclosure of information identifying a person as having 'requested or obtained specific video materials or services.' So a coffee-mug buyer whose video viewing is never disclosed creates no liability, and any further narrowing of a 1988 statute for the internet era is for Congress, not courts.",
+        "is_final": false
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.74,
+        "reasoning": "The text of \u00a7 2710(a)(1) defines 'consumer' as 'any renter, purchaser, or subscriber of goods or services from a video tape service provider.' The phrase 'from a video tape service provider' identifies the source of the goods or services, not their character, and Congress knew how to say 'video' when it wanted to, as it did in \u00a7 2710(a)(3) ('specific video materials or services'). Paramount's 'coffee mug' absurdity concern is answered by the statute's own structure. Liability under \u00a7 2710(b)(1) attaches only to disclosure of 'personally identifiable information,' which \u00a7 2710(a)(3) ties to records showing a person 'requested or obtained specific video materials or services.' Reading a second audiovisual limit into 'consumer' would make that built-in limit largely redundant, contrary to TRW Inc. v. Andrews. Unlike Yates and Fischer, where noscitur a sociis narrowed a general term sitting at the end of a list of specific items, 'goods or services' here appears in no such list, so there is nothing from which to borrow a narrower meaning. As for the litigation wave and damages exposure, that is a matter for Congress to address by amendment; courts should not resolve it by narrowing a privacy statute whose core harm (disclosing what a person watched, tied to their identity) is exactly what Salazar alleges.",
+        "is_final": false
+      }
+    },
+    "petitioner_votes": 8,
+    "respondent_votes": 1,
+    "predicted_winner": "Petitioner",
+    "vote_split": "8-1",
+    "average_confidence": 0.663,
+    "deliberation_rounds": 3,
+    "total_vote_changes": 2,
+    "votes_per_round": [
+      {
+        "John Roberts": {
+          "vote": "Respondent",
+          "confidence": 0.6,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.62,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.74,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Respondent",
+          "confidence": 0.64,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.74,
+          "is_final": false
+        }
+      },
+      {
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.7,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Respondent",
+          "confidence": 0.57,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.76,
+          "is_final": false
+        },
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.4,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.5,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.6,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.74,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.78,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.41000000000000003,
+          "is_final": true
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.5,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.6,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.74,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.41000000000000003,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.78,
+          "is_final": true
+        }
+      }
+    ],
+    "initial_winner": "Petitioner",
+    "initial_vote_split": "6-3",
+    "run_arm": "ot2026_prereg",
+    "model_id": "claude-opus-5-5",
+    "generated_at_utc": "2026-12-02T17:48:26+00:00",
+    "started_at_utc": "2026-12-02T17:22:52+00:00",
+    "argument_date": "2026-10-14",
+    "argued_at_generation": true,
+    "input_manifest_sha256": "868785db8a7df65c5ca84e0d5f1f74fa5bc714c77b20502530cdee64bd9e9f6d",
+    "n_input_files": 19,
+    "briefing_stage": "respondent_merits",
+    "pipeline_commit": "20ef22fee135f67002c962342766dc5e409c3303",
+    "parse_fallback_votes": 0
+  },
+  {
+    "docket": "25-459",
+    "llm_model": "Claude-Opus-5.5",
+    "mode": "agentic_v2",
+    "replicate": 2,
+    "has_transcripts": false,
+    "case_analysis": {
+      "focal_point": "Whether a person who subscribes to a non-video good or service (here, a free online newsletter) from a business that also provides video content is a 'consumer' under the Video Privacy Protection Act, or whether 'goods or services from a video tape service provider' covers only audiovisual goods or services.",
+      "legal_provision": "Video Privacy Protection Act of 1988, 18 U.S.C. \u00a7 2710, specifically \u00a7 2710(a)(1). That section defines 'consumer' as 'any renter, purchaser, or subscriber of goods or services from a video tape service provider.' Related provisions: \u00a7 2710(a)(3), defining 'personally identifiable information' by reference to 'specific video materials or services'; \u00a7 2710(a)(4), defining 'video tape service provider' as one engaged in the business of 'rental, sale, or delivery of prerecorded video cassette tapes or similar audio visual materials'; \u00a7 2710(b)(1), prohibiting knowing disclosure of a consumer's personally identifiable information; and \u00a7 2710(c), the private right of action with liquidated damages of $2,500.",
+      "petitioner_position": "Salazar subscribed to 247Sports' online newsletter and, while logged into Facebook, watched videos on 247Sports.com. He alleges Paramount used the Meta Pixel to send his Facebook ID and video-viewing history to Meta without consent. He argues: (1) The plain text controls. 'Goods or services' is broad and unmodified, and 'from a video tape service provider' identifies the source of the goods or services, not their character. Anyone who subscribes to any good or service from an entity that qualifies as a video tape service provider is a 'consumer.' (2) Congress knew how to say 'video' when it meant it. It used 'video' and 'audio visual' qualifiers elsewhere in \u00a7 2710, for example in 'specific video materials or services' in \u00a7 2710(a)(3) and in \u00a7 2710(a)(4). Omitting such a qualifier in \u00a7 2710(a)(1) is meaningful, and the Sixth Circuit improperly added words to the statute. (3) Other parts of the statute already prevent overbreadth. Liability still requires a video tape service provider, a knowing disclosure, and personally identifiable information linking a person to specific video materials. (4) His reading fits the Act's remedial privacy purpose: protecting video-viewing records held by businesses that have an ongoing relationship with the viewer. Congress reaffirmed the Act's continued application to online video in its 2013 amendments. (5) His reading matches the Second Circuit (Salazar v. NBA) and Seventh Circuit (Gardner v. Me-TV), which rejected the 'audiovisual-only' limitation. In reply, petitioner likely contends that respondent's policy concerns about class-action exposure and the news industry are for Congress, not the courts.",
+      "respondent_position": "Paramount Global (247Sports), represented by Paul Clement, defends the Sixth Circuit's holding. It argues: (1) Read in context, 'goods or services from a video tape service provider' means the audiovisual goods or services that make the entity a video tape service provider. The definition of 'consumer' is tethered to \u00a7 2710(a)(4), whose focus is renting, selling, or delivering prerecorded video and similar audiovisual materials. Under noscitur a sociis and whole-act reasoning, the phrase cannot extend to unrelated products like newsletters. (2) The statute protects people in their capacity as video customers. The 1988 Act, passed after Judge Bork's video rental records were disclosed, targeted the video-store relationship, not every commercial relationship with a company that happens to offer video. (3) Petitioner's reading leads to sweeping, implausible results. Any person who signs up for any free service from a media company, retailer, or sports site with embedded video becomes a 'consumer.' Combined with ubiquitous web analytics tools and $2,500 per-violation liquidated damages, this would create massive, potentially ruinous class-action liability. (4) The Act's liquidated-damages scheme is quasi-penal and should not be expanded beyond its clear scope. Respondent may also raise alternative grounds, such as the meaning of 'personally identifiable information' and whether a Facebook ID plus a video URL satisfies the 'ordinary person' standard. Amici supporting respondent (News/Media Alliance, Chamber of Progress, U.S. Chamber of Commerce, Washington Legal Foundation/TechFreedom, SIIA/CCIA) likely stress the burden on digital publishers and the news industry, the risk of chilling free and ad-supported online content, possible First Amendment concerns, and the litigation explosion of VPPA pixel suits.",
+      "key_precedents": [
+        "Salazar v. Paramount Global, 133 F.4th 642 (6th Cir. 2025): decision below. Held that 'goods or services' means audiovisual goods or services; a newsletter subscription does not qualify. A dissent reportedly adopted the broader reading.",
+        "Salazar v. National Basketball Ass'n, 118 F.4th 533 (2d Cir. 2024): held that a newsletter subscriber can be a 'consumer' because 'goods or services' is not limited to audiovisual content (same plaintiff, different defendant).",
+        "Gardner v. Me-TV National Ltd. Partnership, 132 F.4th 1022 (7th Cir. 2025): adopted the broad reading; a subscriber to non-video services from a video provider is a 'consumer.'",
+        "Pileggi v. Washington Newspaper Publishing Co. (D.C. Cir. 2025): another newsletter-subscriber VPPA case cited in the split; its precise holding and rationale should be confirmed against the briefs.",
+        "Ellis v. Cartoon Network, Inc., 803 F.3d 1251 (11th Cir. 2015): construed 'subscriber' to require an ongoing commitment or relationship, not mere app downloading.",
+        "Yershov v. Gannett Satellite Information Network, Inc., 820 F.3d 482 (1st Cir. 2016): broader reading of 'subscriber' and 'personally identifiable information' in the mobile-app context.",
+        "Perry v. Cable News Network, Inc., 854 F.3d 1336 (11th Cir. 2017): 'subscriber' analysis for free apps.",
+        "In re Nickelodeon Consumer Privacy Litigation, 827 F.3d 262 (3d Cir. 2016): 'ordinary person' standard for personally identifiable information.",
+        "Eichenberger v. ESPN, Inc., 876 F.3d 979 (9th Cir. 2017): 'ordinary person' standard for personally identifiable information; standing for VPPA claims.",
+        "Spokeo, Inc. v. Robins, 578 U.S. 330 (2016), and TransUnion LLC v. Ramirez, 594 U.S. 413 (2021): Article III standing for statutory privacy violations.",
+        "Statutory-interpretation authorities likely invoked: Yates v. United States, 574 U.S. 528 (2015); Fischer v. United States, 603 U.S. 480 (2024); Dubin v. United States, 599 U.S. 110 (2023) (context and noscitur a sociis narrowing broad terms); Russello v. United States, 464 U.S. 16 (1983) (meaningful variation in statutory language); Bostock v. Clayton County, 590 U.S. 644 (2020) (plain text controls despite unexpected applications)."
+      ],
+      "legal_complexity": "Moderate"
+    },
+    "justice_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.62,
+        "reasoning": "Justice Alito's relational argument is the strongest case for Respondent: 'consumer' describes a person by reference to an entity defined by its video business. But reading it to require a relationship with the provider 'in its capacity as' a video tape service provider adds a qualifier the text omits. Justice Gorsuch's surplusage point is decisive for me, because \u00a7 2710(a)(3) uses the same 'from a video tape service provider' construction and still adds the word 'video,' which would be pointless if the cross-reference already carried that limit. I remain concerned about $2,500-per-violation exposure, as Justice Alito is, but the Act already confines liability through knowing disclosure and information tied to specific video materials, and recalibrating the statute for modern tracking is Congress's job. I will assign an opinion that holds only that \u00a7 2710(a)(1) is not limited to audiovisual goods or services and leaves the subscriber, personally identifiable information, and standing questions for remand, in the hope that Justice Alito can join at least that narrow holding.",
+        "is_final": true
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Justice Alito's strongest point is that 'consumer' is a relational definition: a person must relate to the provider in its capacity as a video business. But the enacted text contains no 'in its capacity as' qualifier. Section 2710(a)(1) requires only that the person subscribe to goods or services from an entity that meets \u00a7 2710(a)(4)'s definition, and supplying that capacity limitation is adding words just as surely as inserting 'audiovisual' would be. Justice Gorsuch's surplusage point closes the matter for me: \u00a7 2710(a)(3) uses the identical 'from a video tape service provider' construction yet still adds 'video,' and Justice Kagan rightly notes that \u00a7 2710(b)(2)(D)(ii) places an unmodified 'goods and services' beside 'audio visual material,' so the variation must be given effect. I rest on the text alone, not on the Senate Report or on inferences from Congress's 2013 inaction, and the Chief Justice's narrow disposition, which leaves 'subscriber,' personally identifiable information, and standing for remand, is the proper course.",
+        "is_final": true
+      },
+      "Samuel Alito": {
+        "vote": "Petitioner",
+        "confidence": 0.44999999999999996,
+        "reasoning": "Justice Gorsuch's surplusage point, which Justice Barrett also makes, defeats the textual core of my position. Section 2710(a)(3) uses the same construction, 'video materials or services from a video tape service provider,' and still adds 'video.' If, as I argued, 'from a video tape service provider' already limited the goods or services to audiovisual ones, that word would do no work. I cannot defend my reading of (a)(1) without making Congress's express qualifier in (a)(3) meaningless. My remaining concern was practical: that a newsletter signup would expose media companies to $2,500-per-violation liquidated damages. The Chief Justice answers it persuasively. No such liability arises unless the provider knowingly discloses information identifying the specific video materials that person requested or obtained, so the statute itself confines the exposure I feared. I would therefore join a narrow opinion reversing only on the definition of 'consumer.' I would stress that the 'subscriber,' personally-identifiable-information, and knowing-disclosure requirements remain serious and open limits on remand, and that any broader recalibration for modern web tracking belongs to Congress.",
+        "is_final": true
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Justice Alito's refined argument, that 'consumer' is relational and so a newsletter subscriber has no relationship with the provider 'in its capacity as' a video tape service provider, is the strongest case for Respondent. But it still depends on that unwritten capacity qualifier, and Justice Gorsuch's surplusage point answers it: \u00a7 2710(a)(3) uses the same 'from a video tape service provider' construction and still adds 'video,' which would be pointless if the cross-reference already carried that limit. The Chief Justice's reconsideration confirms what I argued last round. The Act's real safeguard is that a person recovers only when a provider knowingly discloses information tying that person to specific video materials, and that is exactly the harm to ordinary users whose viewing histories are sent to Meta without their knowledge. I would reverse narrowly, leaving the 'subscriber,' personally-identifiable-information, and standing questions for remand, and leaving any recalibration for modern web tracking to Congress.",
+        "is_final": true
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.7,
+        "reasoning": "Section 2710(a)(1) defines 'consumer' as a subscriber of 'goods or services from a video tape service provider.' Read most naturally, 'from a video tape service provider' identifies the source of the goods or services, not their character. Congress showed it knew how to say 'video' when it meant to: it wrote 'specific video materials or services' in \u00a7 2710(a)(3) and 'audio visual materials' in \u00a7 2710(a)(4) and \u00a7 2710(b)(2)(D)(ii), sometimes in the same sentence as an unmodified 'goods or services.' Under Russello and Pulsifer, that variation is deliberate. As in my Yates dissent, I would not use noscitur a sociis to shrink a broad term when the statute's structure gives no sign that Congress meant anything narrower. Fischer and Dubin narrowed general phrases tied to specific lists or to a statute's evident core, but here the 'video' limit already operates elsewhere. The provider must be a video tape service provider, and the disclosed information must identify specific video materials a person requested or obtained. So the Act's privacy focus on viewing records survives intact without importing a qualifier Congress left out. Respondent's concerns about class-action exposure and pixel litigation are real, but they belong to Congress, which revisited the Act in 2013 and left this definition alone. Courts should not rewrite clear text to make it more workable, though the 'subscriber' and 'personally identifiable information' requirements remain meaningful limits on remand.",
+        "is_final": true
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.75,
+        "reasoning": "Justice Alito and the Chief Justice argue that the cross-reference to a 'video tape service provider' already colors 'goods or services,' so no words need be added. But \u00a7 2710(a)(3) refutes that. It uses the identical construction, 'video materials or services from a video tape service provider,' and still adds the word 'video.' If 'from a video tape service provider' already limited the phrase to audiovisual products, that qualifier would be surplusage. Their reading therefore asks us to treat Congress's express word in (a)(3) as meaningless in order to imply the same word in (a)(1). As Justice Barrett says, the cross-reference tells us which entities are covered, not which of their products count. And unlike Yates, Fischer, and Dubin, there is no list of specific terms here whose company could confine a general one. I share the Chief Justice's concern about quasi-penal liquidated damages and would apply lenity to a civil penalty scheme where it is warranted. But a 'clear statement' rule cannot manufacture ambiguity in a definition Congress wrote plainly. The statute's own limits remain to be applied on remand: a genuine subscriber, a knowing disclosure, and information identifying specific video materials. Justice Jackson's reading of the Senate Report is consistent with this result, though I would rest on the text alone. I would reverse.",
+        "is_final": true
+      },
+      "Brett Kavanaugh": {
+        "vote": "Petitioner",
+        "confidence": 0.74,
+        "reasoning": "Justice Alito's refined argument, that 'consumer' is a relational term describing a person's dealings with the provider in its capacity as a video tape service provider, is the best version of Respondent's case. But the phrase 'in its capacity as' appears nowhere in \u00a7 2710(a)(1). Justice Gorsuch's surplusage point answers it directly: \u00a7 2710(a)(3) uses the same 'from a video tape service provider' construction and still adds the word 'video,' which would be pointless if the cross-reference already carried that limitation. I take seriously Justice Alito's concern about $2,500-per-violation exposure for incidental video content, and I agree with the Chief Justice that the answer lies in the statute's own limits. Those limits are a knowing disclosure, a genuine subscriber relationship, and information identifying the specific video materials a person requested or obtained, all of which remain open on remand. I would join a narrow opinion that reverses on the definition of 'consumer' alone and leaves any recalibration for modern web tracking to Congress, which left this definition untouched in 2013.",
+        "is_final": true
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.76,
+        "reasoning": "Justice Alito's revised 'relational' argument is the strongest remaining case for Respondent: a consumer, he says, must relate to the provider 'in its capacity as' a video tape service provider. That phrase appears nowhere in \u00a7 2710(a)(1). Supplying it is the same addition he disclaims, just moved from the object ('goods or services') to the relationship, and \u00a7 2710(a)(3)'s express 'video materials or services from a video tape service provider' still shows that Congress added the qualifier when it wanted one. His reading of the marketing exception does not rescue the point either. Congress used an unmodified 'goods and services' in the very provision governing what providers may disclose to and about consumers, which confirms that it knew the difference and chose the broader term in the definition. I agree with the Chief Justice and Justice Kavanaugh that we should write narrowly, resting on text and structure rather than on the Bork-era purpose Justice Jackson emphasizes, and leave the subscriber, personally-identifiable-information, and standing questions for remand.",
+        "is_final": true
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Justice Alito's relational argument is the strongest on the other side: 'consumer' describes a person by reference to an entity defined by its video business, so a newsletter subscriber supposedly has no relationship with that entity 'in its capacity as' a video tape service provider. But that capacity limitation appears nowhere in \u00a7 2710(a)(1). As Justice Gorsuch shows, \u00a7 2710(a)(3) uses the identical 'from a video tape service provider' construction and still adds the word 'video,' which would be surplusage if the cross-reference already did that work. My public-defender instincts make me attentive to the Chief Justice's quasi-penal concerns, but as he now recognizes, the Act already confines liability to knowing disclosures that identify the specific video materials a person requested or obtained. That is precisely the Bork-type harm Congress targeted, however the person's relationship with the provider began. I would reverse on the definitional question alone and leave the 'subscriber,' personally-identifiable-information, and standing issues for remand.",
+        "is_final": true
+      }
+    },
+    "initial_votes": {
+      "John Roberts": {
+        "vote": "Respondent",
+        "confidence": 0.6,
+        "reasoning": "As this Court held in Fischer v. United States, 603 U.S. 480, 488 (2024), 'a general phrase can be given a more focused meaning by the terms linked to it.' Section 2710(a)(1) does not define 'consumer' in isolation. It ties the relevant 'goods or services' to a 'video tape service provider,' a term defined in \u00a7 2710(a)(4) solely by the business of renting, selling, or delivering prerecorded video and 'similar audio visual materials.' Read as a whole, and consistent with Yates and Dubin, the statute protects people in their capacity as patrons of that video business, not everyone who has any commercial dealing with a company that happens to offer video. Russello's presumption of meaningful variation carries less weight where the defined term itself supplies the audiovisual limitation. Petitioner's reading would turn a free newsletter signup into the trigger for $2,500-per-violation liquidated damages, so I would require clearer language before reading such quasi-penal exposure into the Act. I would affirm on this narrow definitional ground alone, without reaching the 'personally identifiable information' or standing questions. Congress remains free to extend the Act to modern digital relationships, as it showed it could in 2013.",
+        "is_final": false
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.62,
+        "reasoning": "Section 2710(a)(1) defines 'consumer' as 'any renter, purchaser, or subscriber of goods or services from a video tape service provider.' In 1988, as now, the preposition 'from' ordinarily marked the source of a thing, not its character, and the unmodified, capacious phrase 'goods or services,' preceded by the expansive 'any,' contains no audiovisual limitation. Congress knew how to impose that limitation and did so in the same section: \u00a7 2710(a)(3) speaks of 'video materials or services from a video tape service provider,' and \u00a7 2710(a)(4) of 'audio visual materials.' Under Russello v. United States, 464 U.S. 16 (1983), that deliberate variation within parallel language must be given effect, and the Sixth Circuit's contextual narrowing in the style of Yates and Dubin improperly adds words Congress chose to omit. Respondent's warnings about class-action exposure and liquidated damages are policy arguments for Congress. The statute's other elements (a qualifying provider, a knowing disclosure, and personally identifiable information tied to specific video materials) already confine liability, so the text need not be rewritten to avoid absurdity.",
+        "is_final": false
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.72,
+        "reasoning": "Read in isolation, 'goods or services' is broad. But statutory terms are not read in isolation. Section 2710(a)(1) defines a 'consumer' by reference to a 'video tape service provider,' and \u00a7 2710(a)(4) defines that entity entirely by its business of renting, selling, or delivering prerecorded video cassette tapes or similar audiovisual materials. The natural reading is that the relevant goods or services are the ones that make the entity a video tape service provider, not every unrelated product it happens to offer. As in Yates, where I reasoned that 'tangible object' took its color from 'record' and 'document,' and in Fischer, where the general 'otherwise' clause was confined by the specific text around it, the associated-words canon keeps us from giving 'goods or services' a meaning so broad that it is unmoored from the audiovisual focus of the definitions and the \u00a7 2710(a)(3) reference to 'specific video materials or services.' The Russello presumption is weaker here because Congress tied the phrase directly to a defined term that itself supplies the 'video' qualifier, so no words need to be added. Petitioner's reading would also turn any free newsletter sign-up with a media company into a gateway to $2,500-per-violation liquidated damages under \u00a7 2710(c), a quasi-penal exposure that a 1988 statute aimed at video-rental records, enacted after the Bork disclosures, cannot plausibly have contemplated. We should not lightly attribute that result to Congress.",
+        "is_final": false
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Section 2710(a)(1) defines 'consumer' as 'any renter, purchaser, or subscriber of goods or services from a video tape service provider.' The phrase 'from a video tape service provider' identifies the source of the goods or services, not their character. Congress showed it knew how to add a video qualifier: it wrote 'specific video materials or services' in \u00a7 2710(a)(3) and 'prerecorded video cassette tapes or similar audio visual materials' in \u00a7 2710(a)(4), but left 'goods or services' unmodified in \u00a7 2710(a)(1). Under Russello, we presume that omission was intentional, and the Sixth Circuit's reading improperly adds a word Congress chose not to use. The contextual-narrowing cases Respondent invokes, such as Yates, Dubin, and Fischer, involved criminal provisions where a general term threatened to swallow its specific neighbors. Here there is no such problem, because the statute's other elements already confine liability: the defendant must be a video tape service provider, the disclosure must be knowing, and the information disclosed must link a person to specific video materials. Respondent's warnings about class-action exposure are policy arguments for Congress, which reaffirmed the Act's reach into online video in 2013. They do not justify narrowing a remedial privacy statute that protects ordinary people whose viewing histories are quietly passed to third parties like Meta.",
+        "is_final": false
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.7,
+        "reasoning": "Section 2710(a)(1) defines 'consumer' as a subscriber of 'goods or services from a video tape service provider.' Read most naturally, 'from a video tape service provider' identifies the source of the goods or services, not their character. Congress showed it knew how to say 'video' when it meant to: it wrote 'specific video materials or services' in \u00a7 2710(a)(3) and 'audio visual materials' in \u00a7 2710(a)(4) and \u00a7 2710(b)(2)(D)(ii), sometimes in the same sentence as an unmodified 'goods or services.' Under Russello and Pulsifer, that variation is deliberate. As in my Yates dissent, I would not use noscitur a sociis to shrink a broad term when the statute's structure gives no sign that Congress meant anything narrower. Fischer and Dubin narrowed general phrases tied to specific lists or to a statute's evident core, but here the 'video' limit already operates elsewhere. The provider must be a video tape service provider, and the disclosed information must identify specific video materials a person requested or obtained. So the Act's privacy focus on viewing records survives intact without importing a qualifier Congress left out. Respondent's concerns about class-action exposure and pixel litigation are real, but they belong to Congress, which revisited the Act in 2013 and left this definition alone. Courts should not rewrite clear text to make it more workable, though the 'subscriber' and 'personally identifiable information' requirements remain meaningful limits on remand.",
+        "is_final": false
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.7,
+        "reasoning": "Section 2710(a)(1) defines 'consumer' as 'any renter, purchaser, or subscriber of goods or services from a video tape service provider.' In ordinary English, the prepositional phrase 'from a video tape service provider' identifies the source of the goods or services, not their character. Congress knew how to say 'video materials or services' and 'audio visual materials' when it wanted to, as it did in \u00a7\u00a7 2710(a)(3) and (a)(4), so its choice to leave 'goods or services' unmodified in (a)(1) is presumed deliberate under Russello v. United States. Canons like noscitur a sociis, as used in Yates, Fischer, and Dubin, help resolve genuinely ambiguous terms in a list, but they do not license a court to write a limitation into an express statutory definition that is unambiguous on its face. The statute already guards against the overbreadth respondent fears: it requires a qualifying provider, a knowing disclosure, and information identifying 'specific video materials.' Respondent's warnings about class-action exposure are policy arguments for Congress; as Bostock teaches, unexpected applications of plain text are no reason to disregard it. I take the quasi-penal character of liquidated damages seriously, and lenity may reach civil penalty schemes (see my views in Bittner). But lenity applies only to a genuine ambiguity left after the ordinary tools of construction run out, and none remains here.",
+        "is_final": false
+      },
+      "Brett Kavanaugh": {
+        "vote": "Petitioner",
+        "confidence": 0.58,
+        "reasoning": "Section 2710(a)(1) defines 'consumer' as a 'renter, purchaser, or subscriber of goods or services from a video tape service provider.' The phrase 'goods or services' is broad and unmodified. 'From a video tape service provider' most naturally identifies the source of the goods or services, not their character. Congress expressly used 'video' and 'audio visual' qualifiers in the neighboring \u00a7\u00a7 2710(a)(3) and (a)(4), so their absence in (a)(1) is meaningful under Russello v. United States, 464 U.S. 16 (1983). Yates, Fischer, and Dubin do not support a different result: in those cases noscitur a sociis narrowed a general word that appeared within a list of more specific terms. Here no such list exists, and the definition of 'video tape service provider' already supplies the audiovisual limitation. I take seriously respondent's concerns about class-action exposure and quasi-penal liquidated damages. But the statute's other elements remain meaningful limits: a knowing disclosure, personally identifiable information tied to 'specific video materials or services,' and a qualifying provider. Any further narrowing in light of modern web-tracking technology is a policy judgment for Congress, which revisited the Act in 2013 and left this definition untouched. I would therefore reverse and remand. Respondent's alternative arguments, including whether a Facebook ID plus a video URL is personally identifiable information under an 'ordinary person' standard, can be addressed on remand.",
+        "is_final": false
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.65,
+        "reasoning": "Section 2710(a)(1) defines 'consumer' as 'any renter, purchaser, or subscriber of goods or services from a video tape service provider.' The prepositional phrase 'from a video tape service provider' most naturally identifies the source of the goods or services, not their character. Congress repeatedly attached 'video' or 'audio visual' qualifiers in neighboring provisions (\u00a7 2710(a)(3)'s 'specific video materials or services' and \u00a7 2710(a)(4)'s 'similar audio visual materials'), so under Russello v. United States its omission in (a)(1) should be presumed deliberate. The cross-reference to \u00a7 2710(a)(4) tells us which entities are covered, not which of their products count. Reading 'audiovisual' into 'goods or services' is therefore a purpose-driven limitation rather than genuine textual context, the same move I resisted in my Fischer dissent, where I warned against narrowing broad, unmodified language because its application exceeds the statute's motivating event (here, the Bork disclosure). Context matters, but it must come from the words Congress enacted, not a reconstructed purpose. The statute already contains real limits that answer respondent's overbreadth concerns: the defendant must be a video tape service provider, the disclosure must be knowing, the plaintiff must be a genuine 'subscriber,' and the disclosed information must identify a person as having requested or obtained specific video materials. Respondent's warnings about ruinous class-action exposure are policy arguments for Congress, as Bostock reminds us that unexpected applications of plain text do not license judicial revision. I would reverse the Sixth Circuit and join the Second and Seventh Circuits.",
+        "is_final": false
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Section 2710(a)(1) defines 'consumer' as 'any renter, purchaser, or subscriber of goods or services from a video tape service provider.' In that phrase, 'from a video tape service provider' identifies the source of the goods or services, not their character. Congress used 'video' and 'audio visual' qualifiers in the neighboring definitions, \u00a7\u00a7 2710(a)(3) and (a)(4), and under Russello v. United States that omission in (a)(1) is meaningful. Courts may not add the word 'audiovisual' where Congress declined to. The Sixth Circuit's legislative-history footnote cuts the other way once the omitted opening clause of S. Rep. No. 100-599 is restored. That passage explains that Congress placed the 'video' limitation in the definition of personally identifiable information, not in the definition of consumer. The statute already contains a calibrated limit: liability attaches only to disclosure of information identifying a person as having requested or obtained 'specific video materials or services.' Unlike Yates, Dubin, or Fischer, then, there is no contextual mismatch requiring a narrowing construction, because the Act's structure already keeps it within bounds. Paramount's warnings about class-action exposure and the burden on digital publishers are legitimate policy concerns, but Congress reaffirmed the Act's application to online video in 2013 and has not narrowed 'consumer.' The remedy for perceived overbreadth in a remedial privacy statute lies with Congress, not with a judicial rewrite. The Second and Seventh Circuits (Salazar v. NBA; Gardner v. Me-TV) read the text correctly.",
+        "is_final": false
+      }
+    },
+    "petitioner_votes": 9,
+    "respondent_votes": 0,
+    "predicted_winner": "Petitioner",
+    "vote_split": "9-0",
+    "average_confidence": 0.704,
+    "deliberation_rounds": 3,
+    "total_vote_changes": 2,
+    "votes_per_round": [
+      {
+        "John Roberts": {
+          "vote": "Respondent",
+          "confidence": 0.6,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.62,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.58,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.65,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        }
+      },
+      {
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.62,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.76,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.66,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": false
+        },
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.44999999999999996,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.62,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.74,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.76,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Petitioner",
+          "confidence": 0.44999999999999996,
+          "is_final": true
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.62,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Petitioner",
+          "confidence": 0.44999999999999996,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.74,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.76,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        }
+      }
+    ],
+    "initial_winner": "Petitioner",
+    "initial_vote_split": "7-2",
+    "run_arm": "ot2026_prereg",
+    "model_id": "claude-opus-5-5",
+    "generated_at_utc": "2026-12-02T17:48:26+00:00",
+    "started_at_utc": "2026-12-02T17:22:52+00:00",
+    "argument_date": "2026-10-14",
+    "argued_at_generation": true,
+    "input_manifest_sha256": "868785db8a7df65c5ca84e0d5f1f74fa5bc714c77b20502530cdee64bd9e9f6d",
+    "n_input_files": 19,
+    "briefing_stage": "respondent_merits",
+    "pipeline_commit": "20ef22fee135f67002c962342766dc5e409c3303",
+    "parse_fallback_votes": 0
+  }
+]

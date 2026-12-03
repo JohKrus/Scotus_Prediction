@@ -1,0 +1,589 @@
+[
+  {
+    "docket": "25-735",
+    "llm_model": "Claude-Sonnet-5.5",
+    "mode": "agentic_v2",
+    "replicate": 1,
+    "has_transcripts": false,
+    "case_analysis": {
+      "focal_point": "Whether the Veterans' Judicial Review Act (VJRA) displaced federal district courts' general federal-question jurisdiction (28 U.S.C. \u00a7 1331), recognized in Johnson v. Robison (1974), to hear constitutional challenges to acts of Congress affecting veterans' benefits, or whether such claims must go through the VA and the specialized review channel (Board of Veterans' Appeals, Court of Appeals for Veterans Claims, Federal Circuit).",
+      "legal_provision": "The VJRA, Pub. L. No. 100-687, Div. A, 102 Stat. 4105 (1988), including its review-channeling provisions (38 U.S.C. \u00a7 511 and \u00a7\u00a7 7251-7292), read against the general federal-question jurisdiction statute, 28 U.S.C. \u00a7 1331. Constitutional avoidance and clear-statement principles also bear on the question.",
+      "petitioner_position": "Floyd Johnson, supported by amici (Institute for Justice, New Civil Liberties Alliance, Pacific Legal Foundation, Washington Legal Foundation, Federal Circuit Bar Association, Military-Veterans Advocacy, Connecticut Veterans Legal Center), argues that the VJRA did not strip district courts of jurisdiction over facial constitutional challenges to acts of Congress. Their main points are: (1) Congress must speak clearly to override \u00a7 1331, and the VJRA has no such clear statement; (2) courts should not decline jurisdiction through multi-factor policy balancing (the Thunder Basin-style approach), which lower courts apply unpredictably, and should instead focus on statutory text; (3) constitutional avoidance, as in Johnson v. Robison, requires a particularly clear statement before barring review of constitutional claims; (4) the VJRA's channel was designed for individual benefits determinations, not constitutional challenges to Congress's own statutes.",
+      "respondent_position": "The federal government (Solicitor General) argues that the district court lacked jurisdiction over the constitutional challenge to the reduction of Johnson's benefits because of the administrative and judicial review scheme the VJRA created. On this view, the VJRA channels veterans' benefits disputes, including constitutional challenges to benefits statutes, through the VA, the Board of Veterans' Appeals, the Court of Appeals for Veterans Claims, and the Federal Circuit, with possible review in this Court. The Eleventh Circuit (151 F.4th 1287) agreed. The respondent's merits arguments are inferred from the question presented and the case posture, since the full brief text was not provided.",
+      "key_precedents": [
+        "Johnson v. Robison, 415 U.S. 361 (1974) (district courts could hear constitutional challenges to veterans' benefits statutes; the pre-VJRA bar on review did not reach them)",
+        "28 U.S.C. \u00a7 1331 as the baseline grant of federal-question jurisdiction",
+        "Likely also relevant, though not named in the provided excerpts: Webster v. Doe (clear statement needed to bar colorable constitutional claims), Thunder Basin Coal Co. v. Reich, Elgin v. Department of the Treasury, Axon Enterprise v. FTC, and Bowen v. Michigan Academy of Family Physicians"
+      ],
+      "legal_complexity": "Complex"
+    },
+    "justice_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.75,
+        "reasoning": "Justice Alito makes the strongest opposing case. Section 511(a) was reworded from 'administered by' to 'affects,' and the VJRA expressly gives the Veterans Court and Federal Circuit authority over constitutional questions. But that rewording does not amount to the clear statement Webster v. Doe requires. The VJRA's constitutional-review provisions most naturally cover constitutional questions that arise in individual benefits decisions, not a facial attack on Congress's own enactment, which the VA cannot adjudicate. Robison's reading of 'decision of the Administrator' was the settled backdrop against which Congress re-enacted similar language, as Justices Kavanaugh and Barrett note. I would not follow Justice Gorsuch in setting Thunder Basin aside altogether, or Justice Kagan in drawing lines about as-applied claims. The narrowest holding is that \u00a7 511(a) does not strip \u00a7 1331 jurisdiction over facial constitutional challenges to acts of Congress. That holding can draw the widest coalition, and it leaves the Thunder Basin/Axon framework and as-applied claims for another day.",
+        "is_final": true
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.7,
+        "reasoning": "Justice Alito offers the strongest opposing argument. Section 511(a) was reworded from 'administered by' to 'affects,' the VJRA gives the Veterans Court and Federal Circuit power to decide constitutional questions, and so the Robison gap has arguably closed. But the operative text still covers only questions 'necessary to a decision by the Secretary under a law.' A facial challenge to Congress's enactment is not necessary to any decision the Secretary makes, because the Secretary must apply the statute and cannot invalidate it. That is the distinction Robison drew, and the rewording does not clearly displace it. I agree with Justices Gorsuch and Barrett that the text decides this case, and that Thunder Basin's atextual balancing is neither needed nor a sound way to find jurisdiction stripped. Because the text is not clear enough to displace \u00a7 1331, I would hold that district courts retain jurisdiction over facial constitutional challenges to acts of Congress. I would decline to reach as-applied claims, as Chief Justice Roberts suggests.",
+        "is_final": true
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.55,
+        "reasoning": "Justice Kagan and Justice Barrett make the strongest case. The Secretary cannot invalidate a statute, so a facial challenge is not 'necessary to a decision by the Secretary,' and Robison's line between a decision of the Administrator and a decision of Congress is intuitive. I still read the VJRA differently. Congress replaced 'administered by' with 'under a law that affects the provision of benefits,' and it gave the CAVC and Federal Circuit express power over constitutional questions in \u00a7\u00a7 7261(a)(1) and 7292(c). That closes the forum gap that drove Robison's avoidance holding. The re-enactment presumption Justices Roberts and Kavanaugh invoke is weak when Congress rewrote the text and the review structure. Webster's clear-statement rule is also met when the claim still gets full judicial review, with no forum denied. The validity of \u00a7 5313 is a question necessary to the decision to reduce benefits, and a facial challenge is the same claim as an as-applied one with a broader remedy. Justice Roberts's facial/as-applied line is the best narrow alternative, but it is hard to square with the text, and it invites pleading games. I stay in dissent, though the question is close and the majority's narrow holding limits the damage.",
+        "is_final": true
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.84,
+        "reasoning": "Justice Alito's best point is that 'affects' broadened \u00a7 511(a) and that \u00a7\u00a7 7261 and 7292 closed the forum gap that drove Robison. But I agree with Justices Kagan and Gorsuch that the phrase 'necessary to a decision by the Secretary' still describes questions the Secretary must resolve. The Secretary must apply \u00a7 5313 and cannot invalidate it, so a facial attack on Congress's own enactment is not such a question. Congress re-enacted that language against the Robison backdrop, and Webster v. Doe requires a clear statement before colorable constitutional claims are cut off from a forum. Justice Alito concedes the question is close, which shows the text is not clear. I join Chief Justice Roberts's narrow holding: \u00a7 511(a) does not strip \u00a7 1331 jurisdiction over facial constitutional challenges to acts of Congress. As-applied claims and the broader Thunder Basin framework are left for another day. Veterans who depend on these benefits to live should not wait years in a channel that cannot decide a facial challenge.",
+        "is_final": true
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.74,
+        "reasoning": "Justice Alito's strongest point is that Congress replaced 'administered by' with 'affects' while giving the CAVC and Federal Circuit express constitutional authority in \u00a7\u00a7 7261(a)(1) and 7292(c), which closes the forum gap behind Robison's avoidance holding. I accept that, but it only answers the avoidance rationale. Robison also turned on the phrase 'decision by the Secretary,' and that phrase survived the rewrite. The Secretary must apply \u00a7 5313 and cannot invalidate it, so a facial attack on the statute is not a question 'necessary to' his decision. Webster's clear-statement rule applies, and the rewording is at best ambiguous. As Justice Barrett reads \u00a7 7292(d)(1), it fits constitutional questions arising within individual adjudications, not facial attacks on Congress's own acts. I join Chief Justice Roberts in a narrow holding limited to facial challenges, with text and the Robison backdrop as the main ground and Thunder Basin only as confirmation. That leaves as-applied claims in the VJRA channel. Alito is right that the case is close, but I stay with Petitioner.",
+        "is_final": true
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Justice Alito's argument is the strongest on the other side. 'Affects' is broader than 'administered by,' and \u00a7\u00a7 7261(a)(1) and 7292(c) close the forum gap that drove Robison. But widening which laws are covered does not change the operative limit, which is that the question be 'necessary to a decision by the Secretary.' The Secretary must apply \u00a7 5313 and cannot invalidate it, so a facial attack on Congress's enactment is not a question he must resolve. I agree with Justice Barrett that the VJRA's constitutional-review provisions fit questions that arise inside an individual adjudication, and that Congress re-enacted the 'decision' language against the Robison backdrop. Section 1331 is the default grant of jurisdiction, and I would not find it displaced without a clearer textual command. I would rest on the text of \u00a7\u00a7 511(a) and 1331 rather than Thunder Basin balancing, and I join Justice Roberts in limiting the holding to facial challenges to acts of Congress.",
+        "is_final": true
+      },
+      "Brett Kavanaugh": {
+        "vote": "Petitioner",
+        "confidence": 0.74,
+        "reasoning": "Justice Alito's argument is the strongest on the other side: Congress changed 'administered by' to 'affects' and gave the Veterans Court and Federal Circuit express constitutional authority in \u00a7\u00a7 7261(a)(1) and 7292(c), so the forum gap behind Robison's avoidance reasoning has closed. But that rewording answers which benefits laws are covered. It does not answer whether a facial attack on Congress's own enactment is a question 'necessary to a decision by the Secretary,' since the Secretary must apply \u00a7 5313 and cannot invalidate it. As Justices Barrett and Gorsuch explain, \u00a7\u00a7 7261 and 7292 fit constitutional questions that arise inside an individual benefits adjudication, and Congress kept the 'decision by the Secretary' language that Robison read narrowly. Under Webster v. Doe, that is not the clear statement needed to displace \u00a7 1331. I join Chief Justice Roberts in a narrow holding limited to facial challenges to acts of Congress. It respects precedent, leaves as-applied claims and the Thunder Basin/Axon framework for another day, and does not unsettle the VJRA scheme. Justice Alito is right that the question is close, and I hold my view with that in mind.",
+        "is_final": true
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.75,
+        "reasoning": "Justice Alito's strongest point is that Congress replaced 'administered by' with 'affects' and, in \u00a7\u00a7 7261(a)(1) and 7292(c), gave the veterans courts express authority over constitutional questions, which closes the forum gap behind Robison's avoidance holding. That point shows the rewording matters. It does not show that Congress changed the operative phrase, 'necessary to a decision by the Secretary,' which Robison read to exclude a challenge to a decision of Congress. The Secretary must apply \u00a7 5313 whether or not it is valid, so a facial attack is not a question he must resolve. I agree with Justices Roberts and Kavanaugh that Congress re-enacted that phrase against Robison's settled construction, and that Webster v. Doe requires a clearer statement before \u00a7 1331 jurisdiction is withdrawn. I would hold narrowly that \u00a7 511(a) leaves \u00a7 1331 jurisdiction over facial challenges to acts of Congress intact, rest on text and the Robison backdrop as Justice Gorsuch urges, and leave as-applied claims and the Thunder Basin framework open.",
+        "is_final": true
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.75,
+        "reasoning": "Justice Alito makes the best case for Respondent. 'Affects' is broader than 'administered by,' and \u00a7\u00a7 7261(a)(1) and 7292(c) close the forum gap that drove Robison's avoidance holding. But Robison's central point rested on the phrase 'decision by the Secretary,' which Congress kept. As Justices Kagan and Barrett explain, the Secretary must apply \u00a7 5313 and cannot invalidate it, so a facial attack on Congress's own enactment is not a question 'necessary to' his decision. Webster's clear-statement rule requires more than a rewording that arguably reaches the claim. I agree with Chief Justice Roberts and Justice Gorsuch that the holding should rest on text and be limited to facial challenges. Veterans should not be sent into a channel whose competence over such claims is doubtful, and as-applied claims and Thunder Basin can wait for another case.",
+        "is_final": true
+      }
+    },
+    "initial_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Section 511(a) channels review of the Secretary's decisions on questions \"necessary to a decision by the Secretary under a law that affects the provision of benefits.\" That language naturally describes the VA interpreting and applying benefits statutes. It does not obviously describe a facial challenge to the validity of an Act of Congress, a question the VA and the Board of Veterans' Appeals have no authority to resolve. Johnson v. Robison construed materially similar preclusion language to leave district courts open for constitutional challenges to veterans' benefits statutes. Congress is presumed to have legislated against that backdrop when it enacted the VJRA, and nothing in the VJRA clearly abrogates it. Under Webster v. Doe, barring colorable constitutional claims requires a clear statement, and avoiding the serious constitutional question that would arise from foreclosing review reinforces that result. Under Thunder Basin and Elgin, a channeling scheme is implied only when Congress's intent is fairly discernible. Sending a facial challenge through a process that cannot grant relief on it is not a fairly discernible intent. A narrow holding is available. I would hold only that \u00a7 511(a) does not strip \u00a7 1331 jurisdiction over facial constitutional challenges to acts of Congress, and I would not reach the broader Thunder Basin/Axon framework or the status of as-applied claims.",
+        "is_final": false
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.68,
+        "reasoning": "The analysis starts with the text. Section 511(a) reaches only 'questions of law and fact necessary to a decision by the Secretary under a law that affects the provision of benefits.' That language covers questions the VA must resolve in interpreting and applying benefits statutes. It does not cover a facial challenge to the validity of a statute Congress enacted, which the VA cannot adjudicate and which is not 'necessary' to any decision 'under' that law. Section 1331 gives district courts jurisdiction over cases arising under the Constitution, and I would not find that grant displaced without a clear textual command. Johnson v. Robison read the materially similar former \u00a7 211(a) to leave constitutional challenges to Congress's own enactments in district court. Congress is presumed to have legislated with that construction in mind, and the 1988 revision does not clearly depart from it. Elgin and Axon concerned challenges to agency adjudications or structure that the scheme could address. Under those cases, the Thunder Basin factors are a fallback for when the text is unclear, not a substitute for it. I reach this result through the text and original statutory meaning, not through free-floating policy balancing or constitutional avoidance.",
+        "is_final": false
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.68,
+        "reasoning": "Section 511(a) as amended by the VJRA is materially broader than former \u00a7 211(a), the provision Robison construed. Former \u00a7 211(a) barred review of 'decisions of the Administrator on any question of law or fact under any law administered by the VA.' Section 511(a) instead reaches 'all questions of law and fact necessary to a decision by the Secretary under a law that affects the provision of benefits.' The validity of \u00a7 5313 is a question necessary to the Secretary's decision to reduce benefits under it, and the text comfortably covers it. Robison rested on avoidance because no forum could hear the constitutional claim. The VJRA closes that gap by expressly authorizing the Veterans Court and Federal Circuit to decide constitutional questions (38 U.S.C. \u00a7\u00a7 7261(a)(1), 7292(c)), with review available in this Court. That is the kind of meaningful judicial review that Thunder Basin and Elgin treat as sufficient to channel even constitutional claims. Petitioner's clear-statement argument and Webster v. Doe carry less weight when the claim still gets a full hearing and the statutory text is this broad. Congress can also reasonably want uniform, expert, orderly resolution of veterans' benefits questions, rather than scattered district-court litigation. I do take seriously the concern that facial challenges to acts of Congress are not typical individual benefits determinations, so this is not free from doubt.",
+        "is_final": false
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Johnson v. Robison held that a constitutional challenge to an act of Congress is not a challenge to a 'decision of the Administrator' under a benefits law, but a challenge to a decision of Congress that arises under the Constitution. Section 511 of the VJRA uses the same operative phrasing, covering VA decisions 'under a law that affects the provision of benefits.' Congress left that language in place against the backdrop of Robison, and Webster v. Doe requires a clear statement before a statute is read to bar colorable constitutional claims. The VJRA built a channel for individual, fact-bound benefits determinations. That nonadversarial, expertise-driven process, with its years of delay, is a poor fit for a facial attack on a statute, where the VA has no power to rule and no expertise to bring. For veterans who often depend on these benefits to live, sending them through the Regional Office, the Board, the CAVC, and the Federal Circuit would cost years and promise little meaningful review. Thunder Basin's structural factors do not overcome the absence of a clear statement, and \u00a7 1331 jurisdiction should survive.",
+        "is_final": false
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.68,
+        "reasoning": "Section 511(a) reaches only 'questions of law and fact necessary to a decision by the Secretary under a law that affects the provision of benefits.' A facial constitutional challenge to an act of Congress is not a question the VA must resolve to decide a claim. The VA and the BVA cannot invalidate a statute, so sending such a claim through them is a futile exercise that Congress would not have required without saying so. The government's last-antecedent reading of the amended text is clever, but it is not a clear statement. Johnson v. Robison, backed by Webster v. Doe and the avoidance canon, requires that kind of statement before a colorable constitutional claim is cut off from a forum. The Thunder Basin factors point the same way: a facial claim is collateral to individual benefits determinations, lies outside the VA's expertise, and would get no meaningful review in the channel, as Axon and Elgin recognize. I would hold that \u00a7 1331 jurisdiction survives for facial challenges to acts of Congress, and leave as-applied or benefits-determination-bound claims in the VJRA channel. That line is workable and respects the statute's purpose.",
+        "is_final": false
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.7,
+        "reasoning": "Section 1331 is the baseline grant of jurisdiction, and Congress must displace it clearly. Section 511(a) is narrower than the government suggests. It makes final only the Secretary's decisions on 'questions of law and fact necessary to a decision by the Secretary under a law that affects the provision of benefits.' A facial challenge to an act of Congress is not a question the Secretary decides in administering benefits. The Secretary cannot invalidate a statute and must apply it. That is the distinction Johnson v. Robison drew between a 'decision by' the VA and a constitutional challenge to a decision of Congress. The government is right that \u00a7 511(a) was reworded from \u00a7 211(a). But the rewording does not clearly reach a constitutional attack on Congress's own handiwork, and that is the clarity Robison, Webster v. Doe, and constitutional avoidance require. The VJRA's review channel is built for individual benefits adjudications, so it does not show that Congress meant to strip district courts of jurisdiction over facial constitutional challenges to statutes. I would decide the case on the text of \u00a7 511(a) and \u00a7 1331 rather than through the multi-factor policy balancing of Thunder Basin and Elgin, which lets courts find jurisdiction-stripping that Congress never wrote.",
+        "is_final": false
+      },
+      "Brett Kavanaugh": {
+        "vote": "Petitioner",
+        "confidence": 0.68,
+        "reasoning": "In Johnson v. Robison, this Court read \u00a7 211(a)'s bar on review of VA decisions \"under any law administered by the [VA]\" to exclude constitutional challenges to acts of Congress, because such a challenge attacks a decision of Congress, not the Administrator's application of a statute. Section 511(a) carries forward materially the same language, and Congress is presumed to adopt this Court's construction of language it re-enacts (Shapiro v. United States). That presumption, plus the Webster v. Doe clear-statement rule for colorable constitutional claims, makes it hard to find that the VJRA silently displaced \u00a7 1331 here. Thunder Basin and Elgin channel claims that are the kind the scheme was built for, such as individual benefits determinations. Axon shows that structural challenges to a statute's validity are not naturally within that channel. Practical concerns about fragmentation and forum-shopping are real, but they are for Congress to address, and the text, history, and Robison's settled backdrop favor jurisdiction.",
+        "is_final": false
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.7,
+        "reasoning": "Section 511(a) reaches only the Secretary's decisions on questions 'necessary to a decision ... under a law that affects the provision of benefits,' meaning questions the VA must resolve to interpret and apply the benefits statutes. A facial challenge to the constitutionality of an act of Congress is not such a question. The Secretary has no authority to invalidate a statute, and a veteran's claim that the statute itself is unconstitutional is a challenge to the law, not a dispute over how it was applied. The VJRA's amendment to former \u00a7 211(a) kept the operative language that Johnson v. Robison read not to bar these claims. Under ordinary statutory-interpretation principles, Congress is presumed to have preserved that settled reading when it re-enacted materially similar text. Section 1331 supplies the baseline jurisdiction, and displacing it requires a clear statement, which Webster v. Doe also demands before a statute is read to foreclose colorable constitutional claims. I do not need to rest on the Thunder Basin/Elgin factors, which are a poor substitute for the text. Even under them, the Court of Veterans Claims channel is ill-suited to facial challenges, because the BVA cannot rule on a statute's constitutionality and there is nothing to exhaust. The government's best argument is that the Federal Circuit's review under \u00a7 7292(d)(1) of decisions 'contrary to constitutional right' shows Congress meant to channel constitutional claims. That provision covers constitutional questions that arise in the course of a benefits decision. It does not clearly extend to a challenge to Congress's own enactment, so the argument does not overcome the clear-statement requirement.",
+        "is_final": false
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.68,
+        "reasoning": "Johnson v. Robison read materially identical language, which barred review of a 'decision of the Administrator' under a benefits law, as not reaching a constitutional challenge to an act of Congress. A facial attack on a statute is a challenge to a decision of Congress, not a decision of the Secretary. Congress's change from 'administered by' to 'affects' in \u00a7 511(a) is the government's best textual argument, but it is not the clear statement Webster v. Doe and Robison's avoidance reasoning require before channeling colorable constitutional claims away from \u00a7 1331. Practical considerations point the same way. The VA and the Board of Veterans' Appeals have no competence or power to rule on a statute's validity, and an individual-benefits channel offers little fact-finding or class-wide relief for a facial claim. Veterans, often unrepresented and in poor health, should not have to spend years in a system that cannot decide their claim. Elgin and Axon show that channeling can be permissible, but Axon's reasoning on structural claims and Thunder Basin's 'fairly discernible' test do not clearly support displacing district court jurisdiction here.",
+        "is_final": false
+      }
+    },
+    "petitioner_votes": 8,
+    "respondent_votes": 1,
+    "predicted_winner": "Petitioner",
+    "vote_split": "8-1",
+    "average_confidence": 0.727,
+    "deliberation_rounds": 2,
+    "total_vote_changes": 0,
+    "votes_per_round": [
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.62,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.82,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.55,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.84,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.74,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.74,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": true
+        }
+      }
+    ],
+    "initial_winner": "Petitioner",
+    "initial_vote_split": "8-1",
+    "run_arm": "ot2026_prereg",
+    "model_id": "claude-sonnet-5-5",
+    "generated_at_utc": "2026-12-02T13:33:44+00:00",
+    "started_at_utc": "2026-12-02T13:15:14+00:00",
+    "argument_date": "2026-10-05",
+    "argued_at_generation": true,
+    "input_manifest_sha256": "500d212a715663c3fff1ebf604f3b0ab0c7bdb586a07c3f5b86271fa01d2d896",
+    "n_input_files": 16,
+    "briefing_stage": "respondent_merits",
+    "pipeline_commit": "20ef22fee135f67002c962342766dc5e409c3303",
+    "parse_fallback_votes": 0
+  },
+  {
+    "docket": "25-735",
+    "llm_model": "Claude-Sonnet-5.5",
+    "mode": "agentic_v2",
+    "replicate": 2,
+    "has_transcripts": false,
+    "case_analysis": {
+      "focal_point": "Whether the Veterans' Judicial Review Act (VJRA) displaced federal district courts' general federal-question jurisdiction (28 U.S.C. \u00a7 1331), recognized in Johnson v. Robison (1974), to hear constitutional challenges to acts of Congress that reduce veterans' benefits, or whether such claims must go through the VJRA's channel of VA review, the Court of Appeals for Veterans Claims, and the Federal Circuit.",
+      "legal_provision": "The Veterans' Judicial Review Act, Pub. L. No. 100-687, Div. A, 102 Stat. 4105 (1988), read together with 28 U.S.C. \u00a7 1331 (federal-question jurisdiction). The documents do not quote the operative VJRA text. The jurisdiction-limiting provision most likely at issue is 38 U.S.C. \u00a7 511 (the Secretary's decisions on benefits questions are final and not reviewable 'by any other official or by any court'), along with the review provisions in 38 U.S.C. \u00a7\u00a7 7252 and 7292. This identification comes from background knowledge, not from the supplied text. The constitutional-avoidance and clear-statement arguments suggest that a Johnson v. Robison-type bar on judicial review of constitutional claims is also in play.",
+      "petitioner_position": "The documents contain no petitioner's merits brief, so this is inferred from the question presented and the amicus briefs supporting him (Institute for Justice, Washington Legal Foundation, Pacific Legal Foundation, New Civil Liberties Alliance, Federal Circuit Bar Association, Military-Veterans Advocacy, Connecticut Veterans Legal Center). The apparent argument: (1) Congress must speak clearly to oust \u00a7 1331 jurisdiction, and the VJRA does not do so for constitutional challenges to acts of Congress; (2) constitutional avoidance requires a particularly clear statement before courts conclude that Congress has cut off judicial review of constitutional claims; (3) courts should not decline jurisdiction through free-floating, multi-factor policy balancing, which lower courts cannot apply predictably, and should instead focus on statutory text; (4) Johnson v. Robison therefore still allows district courts to hear facial constitutional challenges to veterans' benefits legislation, which are not claims about individual benefits determinations.",
+      "respondent_position": "Only the cover page, the question presented, and the jurisdictional statement of the Government's brief are supplied, so the argument is inferred. The Government (Solicitor General, defending Congress) frames the issue as whether the district court had jurisdiction 'notwithstanding the administrative and judicial review scheme' of the VJRA. It likely argues that the VJRA creates an exclusive, comprehensive path (VA, then the Veterans Court, then the Federal Circuit, then this Court) that covers constitutional challenges to benefit reductions and displaces district-court jurisdiction under \u00a7 1331. On this view, the Eleventh Circuit (151 F.4th 1287) correctly affirmed the dismissal, and petitioner's constitutional claims can be heard in the specialized review channel. The Government's question presented also describes the claim as a challenge to 'the reduction of his veteran's benefits.' That wording may suggest the claim falls within the VJRA's coverage, while petitioner's framing emphasizes a challenge to acts of Congress.",
+      "key_precedents": [
+        "Johnson v. Robison, 415 U.S. 361 (1974) (the only case explicitly cited in the supplied documents; recognized district-court jurisdiction over constitutional challenges to veterans' benefits legislation)",
+        "Not in the documents, but likely relevant background: Bowen v. Michigan Academy of Family Physicians (1986), Traynor v. Turnage (1988), Webster v. Doe (1988), Thunder Basin Coal Co. v. Reich (1994), Elgin v. Department of the Treasury (2012), Axon Enterprise v. FTC (2023), and the Federal Circuit's precedents on 38 U.S.C. \u00a7 511 (e.g., Hall v. U.S. Dep't of Veterans Affairs, Broudy v. Mahoney). These are my inferences, not citations drawn from the briefs."
+      ],
+      "legal_complexity": "Complex"
+    },
+    "justice_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Justice Kavanaugh's strongest point is that Elgin rejected the premise that the agency's inability to invalidate a statute takes a constitutional challenge outside the channel, and that \u00a7\u00a7 7252 and 7292 expressly reach constitutional questions. I take that seriously, but Elgin was an implied-preclusion case in which the statute was silent. Here \u00a7 511(a) itself limits the bar to questions 'necessary to a decision by the Secretary,' and Justices Kagan and Barrett are right that the Secretary must apply \u00a7 5313 as written, so its facial validity is not necessary to his decision. Congress kept that Robison-era language, and Traynor and Webster require a clearer statement than the change from 'administered by' to 'affects.' Justice Kavanaugh himself acknowledges real doubt on that clear-statement point. I would hold narrowly that \u00a7 1331 jurisdiction survives over this facial challenge to an Act of Congress. As-applied claims and individual benefits determinations stay in the VJRA channel, and I would not adopt a free-floating Thunder Basin balancing test or rely on delay or the Veterans Court's uncertainty. I will assign the opinion to a justice who will keep it tied to the text and Robison, which keeps the majority together.",
+        "is_final": true
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.76,
+        "reasoning": "Justice Kavanaugh's best argument is that Congress replaced 'administered by' with 'affects' and that Elgin rejected the facial/as-applied line, but I do not think it defeats the text. Section 511(a) still reaches only questions 'necessary to a decision by the Secretary.' The Secretary must apply \u00a7 5313 as written and cannot pass on its validity, so a facial attack on an Act of Congress is not such a question. That is how Robison read the same operative language, and 'affects' widens the set of covered laws, not the set of questions the Secretary decides, as Justice Barrett explains. I also agree with Justice Roberts that we should not rest on Thunder Basin balancing, and that we should confine the holding to facial challenges and leave as-applied claims in the VJRA channel. Elgin concerned implied preclusion in a scheme where the agency could address the claim, so it does not override the better reading of \u00a7 511(a).",
+        "is_final": true
+      },
+      "Samuel Alito": {
+        "vote": "Petitioner",
+        "confidence": 0.62,
+        "reasoning": "Justice Kavanaugh's argument is the strongest for the Government. 'Affects' is broader than 'administered by,' and Elgin did reject the facial/as-applied line, with \u00a7\u00a7 7252 and 7292 expressly reaching constitutional questions. But as Justices Kagan, Barrett, and Gorsuch say, 'affects' widens which laws are covered, not which questions the Secretary must decide. The Secretary cannot invalidate \u00a7 5313, so a facial attack on it is not 'necessary to a decision by the Secretary.' Congress also reenacted this language after Robison without the clear statement that Traynor and Webster require. I would not reach Thunder Basin balancing or rely on delay, and I would confine the holding to facial challenges and leave as-applied claims in the VJRA channel. I hold this narrowly. Justice Kavanaugh's Elgin point is a real counterweight, and the Government's channeling argument is not frivolous, but it does not supply the unmistakable text needed to displace \u00a7 1331.",
+        "is_final": true
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Justice Kavanaugh's strongest point is that Elgin refused to let the Secretary's inability to strike down a statute defeat channeling, and that 'affects' broadened \u00a7 511(a). But Justice Barrett is right that 'affects' widens which laws are covered, not which questions the Secretary must decide, and Justice Kagan and Justice Roberts are right that a facial attack on \u00a7 5313 is not 'necessary to a decision by the Secretary.' Elgin also involved a claimant with a clear path to a forum that could hear his constitutional claim. Here the Secretary and the Veterans Court disagree about whether any forum in the channel can hear a facial claim, as Justice Jackson stresses. Johnson v. Robison, together with Traynor and Webster, requires a clear statement before Congress is found to have cut off a constitutional claim, and a one-word change does not supply it. I would hold narrowly that \u00a7 1331 survives for facial challenges and leave as-applied and benefits disputes in the VJRA channel. I would not adopt the delay-based reasoning that Justice Roberts and Justice Thomas want to avoid, since the textual ground is enough to keep the majority together.",
+        "is_final": true
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.7,
+        "reasoning": "Justice Kavanaugh's best argument is that Elgin channeled a constitutional challenge to a statute even though the agency could not strike the statute down, and that the VJRA's 'affects' language is broader than old \u00a7 211(a). I take that seriously, but Elgin turned on Thunder Basin's implied-preclusion analysis, where the statute was silent and the claimant had a meaningful path to review through the MSPB and the Federal Circuit. Section 511(a) here has express text, and that text reaches only questions 'necessary to a decision by the Secretary.' The Secretary must apply \u00a7 5313 as written, so its facial validity is not necessary to any benefits decision. As Justices Roberts and Barrett note, Congress reenacted Robison-era language without the clear statement Traynor and Webster require, and 'affects' broadens which laws are covered, not which questions the Secretary must decide. I would keep the holding narrow: \u00a7 1331 survives for facial challenges to a statute, as-applied claims stay in the VJRA channel, and I would not adopt a broad Thunder Basin balancing test. Justice Kavanaugh is right that the facial/as-applied line is imperfect, and I acknowledge that, but the 'necessary to a decision' text supplies a principled boundary.",
+        "is_final": true
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.76,
+        "reasoning": "Justice Kavanaugh's strongest point is that Elgin channeled a constitutional attack on a statute even though the agency could not strike the statute down, and that the VJRA's 'affects' language and \u00a7\u00a7 7252 and 7292 expressly reach constitutional questions. I take that seriously. But Elgin turned on a scheme in which the agency could develop a record and the Federal Circuit could give meaningful review. Section 511(a) itself still reaches only questions 'necessary to a decision by the Secretary.' A facial attack on \u00a7 5313 is a challenge to Congress's act, not a question the Secretary must resolve to award or deny benefits, as Robison held. I agree with Justice Barrett that 'affects' widens the set of covered laws rather than the set of covered questions, and with Justice Roberts that a one-word change falls short of the clear statement Traynor and Webster require. I would rest on that text and keep the holding limited to facial challenges. As-applied claims stay in the VJRA channel, and I would not adopt a free-floating Thunder Basin balancing test.",
+        "is_final": true
+      },
+      "Brett Kavanaugh": {
+        "vote": "Respondent",
+        "confidence": 0.5,
+        "reasoning": "I have taken seriously Justice Kagan's and Justice Roberts's point that the Secretary cannot invalidate \u00a7 5313, so a facial challenge is not 'necessary to a decision by the Secretary.' Elgin answers that premise. The agency there also could not strike down the statute, yet the Court channeled the constitutional claim because the Federal Circuit could hear it on review. Sections 7252 and 7292 expressly reach constitutional questions. A rule that keeps the facial/as-applied line alive in this context is the line Elgin called unworkable, and Justice Barrett concedes that point. I also see a real difference between Robison's 'administered by' language and the 1988 'affects' language, and I doubt the reenactment presumption can carry the weight placed on it. The clear-statement concern and Justice Jackson's point about the Veterans Court's uncertain authority over facial challenges are serious, which is why my confidence stays near even. But I would resolve that uncertainty within the channel, by confirming that the Veterans Court and the Federal Circuit can hear these claims, rather than by creating a \u00a7 1331 exception. I therefore remain, with real doubt, in dissent.",
+        "is_final": true
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.68,
+        "reasoning": "Justice Kavanaugh's strongest point is that Elgin channeled a constitutional challenge even though the agency could not strike the statute down, and that the VJRA's 'affects' language and \u00a7\u00a7 7252 and 7292 expressly reach constitutional questions. I give that real weight, but Elgin is an implied-preclusion case about a scheme silent on the question, and \u00a7 511(a)'s text resolves this one first. 'Affects' widens which laws are covered, not which questions the Secretary must decide. A facial attack on \u00a7 5313's validity is not 'necessary to a decision by the Secretary,' who must apply the statute as written, and that is how Robison treated such a challenge. Given Traynor and Webster, Congress's carry-forward of that language, and the lack of an unmistakable signal, as Justices Roberts and Gorsuch emphasize, \u00a7 1331 jurisdiction survives over facial challenges. I would confine the holding to facial claims and leave as-applied claims in the VJRA channel.",
+        "is_final": true
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Justice Kavanaugh's strongest point is that Elgin rejected the premise that the VA's inability to invalidate a statute takes a constitutional challenge outside the channel, and that \u00a7\u00a7 7252 and 7292 expressly reach constitutional questions. But Elgin involved a claimant with a developed administrative record and an agency that could address his claim. Here the Secretary and the Veterans Court disagree about whether any forum in the channel can hear a facial challenge. I join Justice Kagan and Justice Roberts that \u00a7 511(a) reaches only questions 'necessary to a decision by the Secretary.' Congress carried Robison-era language forward without the clear statement Traynor and Webster require, and 'affects' broadens which laws are covered, not which questions the Secretary must decide. I would reverse narrowly: \u00a7 1331 survives for facial constitutional challenges, and as-applied and benefits-adjudication disputes stay in the VJRA channel. I do not need to rest on Thunder Basin balancing, though the practical burden on disabled veterans of an uncertain, multi-tier route confirms that this reading is sound.",
+        "is_final": true
+      }
+    },
+    "initial_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.6,
+        "reasoning": "Johnson v. Robison held that a constitutional challenge to an act of Congress is a challenge to a decision of Congress, not to a decision of the Administrator, so the benefits-review bar did not reach it. Traynor v. Turnage and Webster v. Doe require a clear statement before a statute is read to cut off constitutional claims, and I do not think the 1988 recodification of \u00a7 511(a) supplies one. The Government's last-antecedent reading of the amended phrase \"under a law\" is plausible, but it is not the unmistakable signal those cases demand. A statute that merely rearranges the Robison-era language does not clearly overturn Robison, and Congress is presumed to adopt the Court's construction of language it carries forward. Axon and Elgin ask whether Congress's intent to channel claims is fairly discernible from the statute, but they do not license free-floating policy balancing. A facial challenge to a benefits statute is not a challenge to any individual benefits determination, so I would hold narrowly that \u00a7 1331 jurisdiction survives for such claims. That holding leaves the VJRA channel intact for as-applied and benefits-adjudication disputes, so it disturbs neither precedent nor the review scheme.",
+        "is_final": false
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Section 1331 is an express grant of jurisdiction, and a court should displace it only on statutory text that is at least as clear as the grant. Section 511(a) bars review of 'the decision of the Secretary' on questions 'under a law that affects the provision of benefits.' That language is directed at individual benefits determinations. It does not clearly reach a facial constitutional challenge to an Act of Congress, which is not a Secretary's decision. The 1988 VJRA carried forward the key language of former \u00a7 211(a), which Johnson v. Robison read not to bar constitutional challenges to veterans' legislation, and Congress is presumed to know that construction when it reenacts the language. Thunder Basin and Elgin concern implied preclusion where the statute is silent, and they do not license free-floating policy balancing that overrides the text. Here the text and Robison point the same way, so the district court had jurisdiction. I would hold to the statutory text, not the multi-factor test lower courts have built from Thunder Basin.",
+        "is_final": false
+      },
+      "Samuel Alito": {
+        "vote": "Petitioner",
+        "confidence": 0.62,
+        "reasoning": "Reading 38 U.S.C. \u00a7 511(a) on its text, the VA decides questions 'necessary to a decision by the Secretary under a law that affects the provision of benefits,' and district-court review is barred 'as to any such question.' A facial challenge to the validity of an Act of Congress is not a question the Secretary must resolve to apply the statute. It attacks the statute itself, and the VA and Board of Veterans' Appeals cannot adjudicate that. Johnson v. Robison read materially similar language in former \u00a7 211(a) the same way. Congress reenacted that language in the VJRA against that backdrop, so I would not find an implied repeal of \u00a7 1331 jurisdiction. The Thunder Basin and Elgin channeling cases involved claims that could be meaningfully reviewed within the agency scheme, or that were tied to the agency's own proceedings. They do not clearly reach a pure constitutional attack on legislation, and I am wary of the free-floating policy balancing the Government's position would invite. The Government's concerns about uniformity and the Federal Circuit's expertise are real. But they are arguments for Congress to make in clear statutory text, not for this Court to supply.",
+        "is_final": false
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Johnson v. Robison held unanimously that the predecessor no-review clause, \u00a7 211(a), reached only 'decisions of the Administrator' under veterans' laws. It did not reach a constitutional challenge to an act of Congress, which is 'a decision of Congress' and arises under the Constitution, not under the statute being challenged. Section 511(a), as the VJRA amended it, keeps that same 'decision ... under a law that affects the provision of benefits' language, and Congress is presumed to have legislated against the Robison backdrop. Bowen and Traynor require clear and convincing evidence before jurisdiction over constitutional claims is cut off, and the VJRA's text and history show a purpose of expanding veterans' access to court, not shrinking it. Sending a facial constitutional challenge through the VA, the Veterans Court, and the Federal Circuit would impose delay and burden on veterans, many of them poor, disabled, or unrepresented. It would also add a layer of administrative process in a case where the VA has no power to rule on the statute's validity. Section 1331 jurisdiction should therefore remain, and the Eleventh Circuit should be reversed.",
+        "is_final": false
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.68,
+        "reasoning": "Start with the text. Section 511(a) reaches only 'questions of law and fact necessary to a decision by the Secretary under a law that affects the provision of benefits.' A facial constitutional challenge to an act of Congress is not a question the Secretary must resolve to decide a claimant's benefits. The VA has no authority to invalidate a statute and must apply it as written, so such a challenge is not 'necessary' to the Secretary's decision. Johnson v. Robison drew this same line, between individual benefits determinations and challenges to the constitutionality of legislation. Congress did not clearly overrule that line when it replaced 'administered by' with 'affects,' and the Government's reading depends on that single word change. Under the Thunder Basin and Elgin factors, a facial challenge to a statute is the kind of claim for which the BVA-to-CAVC-to-Federal Circuit channel offers little meaningful review. The BVA cannot decide it, no agency factfinding is needed, and the claim is collateral to any individual benefits determination. Elgin is distinguishable because it involved a scheme where the Merit Systems Protection Board could develop the record and the claimant sought review through the Federal Circuit. Here, forcing a veteran through a backlogged and futile administrative process only to raise a pure question of law would be a pointless detour. The presumption favoring judicial review and the avoidance canon both point the same way, and the Court should rest on the narrow textual ground and avoid a broad multi-factor balancing test. I hold this view with some caution because the Government has a real argument that the VJRA's channeling of review to the Federal Circuit is comprehensive.",
+        "is_final": false
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Section 511(a) reaches only the Secretary's decisions on 'questions of law and fact necessary to a decision ... under a law that affects the provision of benefits.' In Johnson v. Robison, this Court read materially identical predecessor language to cover the Administrator's interpretation and application of a statute to particular facts, not a challenge to the statute's validity, which attacks a decision of Congress. Congress enacted \u00a7 511 against that settled construction, and we presume it adopted that construction when it reused the language. Nothing in the VJRA's text displaces \u00a7 1331 jurisdiction over a facial constitutional challenge to an act of Congress. The Government's reliance on the multi-factor Thunder Basin/Elgin inquiry cannot override the text. Even on that approach, the Board of Veterans' Appeals cannot decide the validity of a statute, so channeling would be an empty exercise, and Webster v. Doe and constitutional avoidance require a clear statement before foreclosing review of constitutional claims. I would hold that the district court had jurisdiction and leave to Congress any decision to change that rule by clear text.",
+        "is_final": false
+      },
+      "Brett Kavanaugh": {
+        "vote": "Respondent",
+        "confidence": 0.55,
+        "reasoning": "Section 511(a) as amended by the VJRA is broader than the pre-1988 bar at issue in Johnson v. Robison. It channels 'all questions of law and fact necessary to a decision by the Secretary under a law that affects the provision of benefits,' and a challenge to the validity of 38 U.S.C. \u00a7 5313 is a question necessary to the decision reducing petitioner's benefits. Congress also created a comprehensive review path through the VA, the Veterans Court (\u00a7 7252) and the Federal Circuit (\u00a7 7292), and that path expressly covers constitutional questions. So channeling does not 'foreclose all meaningful judicial review' under Thunder Basin, and Elgin rejected the facial versus as-applied line as amorphous and unworkable. Axon does not help petitioner. His claim attacks a benefits-reduction statute, not the VA's structural authority to proceed, and it is inextricably tied to his entitlement to benefits. I recognize that Robison and the constitutional-avoidance concerns make this a close call, but respect for the uniform, specialized review system Congress built and for workable jurisdictional lines favors the Government.",
+        "is_final": false
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "We start with the text. Section 511(a) channels review of 'questions of law and fact necessary to a decision by the Secretary under a law that affects the provision of benefits.' That language most naturally covers questions the VA must resolve in interpreting and applying the benefits statutes. It does not cover a facial challenge to the validity of an act of Congress, which the Secretary does not decide and the Board of Veterans' Appeals cannot decide. Johnson v. Robison read the materially similar predecessor, \u00a7 211(a), to leave \u00a7 1331 jurisdiction over constitutional challenges to benefits legislation intact. Congress is presumed to have legislated against that backdrop in 1988, and nothing in the VJRA's text displaces Johnson's reading. Thunder Basin and Elgin ask whether Congress's intent to preclude is 'fairly discernible,' but the statutory text and structure are the best evidence of that intent, and Axon confirms that a facial structural claim outside the agency's expertise does not fall within the channeled scheme. A clear-statement approach to cutting off review of constitutional claims reinforces this reading, and the Government's brief gives no textual hook for the contrary view. Respondent's best argument is that the claim, however framed, is a challenge to the 'reduction of benefits.' That argument cannot overcome the text and the Johnson precedent.",
+        "is_final": false
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Johnson v. Robison, 415 U.S. 361 (1974), held that a bar on review of VA benefits decisions does not reach constitutional challenges to the statute itself, and it relied on the serious constitutional question that foreclosing review would raise. The VJRA's text, 38 U.S.C. \u00a7 511 and \u00a7\u00a7 7252 and 7292, is aimed at individualized benefits determinations. It does not clearly displace \u00a7 1331 jurisdiction over facial challenges to acts of Congress. Thunder Basin, Elgin, and Axon ask whether Congress's intent to channel review is fairly discernible and whether the claim is of the type Congress meant to route through the scheme. Here the record shows the channel is unclear: the Veterans Court and the Secretary disagree about whether the Veterans Court can hear facial constitutional challenges to statutes, and the Federal Circuit has left the question open. A veteran should not have to guess whether any forum can hear his claim. As a former public defender, I am wary of procedural mazes that leave individuals with no forum, and the clear-statement rule and constitutional avoidance resolve any doubt in favor of district-court review. One caveat is that the Government's framing of the claim as a challenge to a benefits reduction has some pull, but a facial challenge to Congress's act is not a benefits determination.",
+        "is_final": false
+      }
+    },
+    "petitioner_votes": 8,
+    "respondent_votes": 1,
+    "predicted_winner": "Petitioner",
+    "vote_split": "8-1",
+    "average_confidence": 0.704,
+    "deliberation_rounds": 2,
+    "total_vote_changes": 0,
+    "votes_per_round": [
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.6,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Petitioner",
+          "confidence": 0.62,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Respondent",
+          "confidence": 0.55,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.74,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Petitioner",
+          "confidence": 0.62,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.78,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Respondent",
+          "confidence": 0.5,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.76,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Petitioner",
+          "confidence": 0.62,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.76,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Respondent",
+          "confidence": 0.5,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        }
+      }
+    ],
+    "initial_winner": "Petitioner",
+    "initial_vote_split": "8-1",
+    "run_arm": "ot2026_prereg",
+    "model_id": "claude-sonnet-5-5",
+    "generated_at_utc": "2026-12-02T13:33:44+00:00",
+    "started_at_utc": "2026-12-02T13:15:14+00:00",
+    "argument_date": "2026-10-05",
+    "argued_at_generation": true,
+    "input_manifest_sha256": "500d212a715663c3fff1ebf604f3b0ab0c7bdb586a07c3f5b86271fa01d2d896",
+    "n_input_files": 16,
+    "briefing_stage": "respondent_merits",
+    "pipeline_commit": "20ef22fee135f67002c962342766dc5e409c3303",
+    "parse_fallback_votes": 0
+  }
+]

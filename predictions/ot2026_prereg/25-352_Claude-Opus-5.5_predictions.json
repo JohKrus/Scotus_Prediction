@@ -1,0 +1,641 @@
+[
+  {
+    "docket": "25-352",
+    "llm_model": "Claude-Opus-5.5",
+    "mode": "agentic_v2",
+    "replicate": 1,
+    "has_transcripts": false,
+    "case_analysis": {
+      "focal_point": "Whether a federal district court may grant summary judgment on an affirmative defense the defendant never pleaded in its answer under Rule 8(c), and never moved to add by amendment, when the plaintiff suffered no prejudice from the delay, including where Rule 16(b)(4)'s scheduling-order deadline would bar a late amendment.",
+      "legal_provision": "Federal Rule of Civil Procedure 8(c)(1), which says a party 'must' affirmatively state any avoidance or affirmative defense. Related rules are Rule 15(a) (amending pleadings), Rule 16(b)(4) (modifying a scheduling order only for good cause), Rule 12(h) (waiver of certain defenses), and Rule 56 (summary judgment). The underlying defense is Title VII's 'personal staff' exclusion from the definition of 'employee' (42 U.S.C. \u00a7 2000e(f)), which applies to staff of elected officials such as a district attorney.",
+      "petitioner_position": "Dr. Jasmine Younge argues that Rule 8(c)(1) is mandatory: a defendant 'must' plead any affirmative defense. A defendant that omitted a defense from its answer cannot raise it for the first time in a summary judgment motion without amending or seeking to amend its answer. Allowing this would let defendants bypass Rule 15(a) and Rule 16(b)(4)'s good-cause requirement for amendments after a scheduling-order deadline. Her specific arguments: (1) Rules 8 and 12 apply to 'any' and 'every' affirmative defense. Rule 8(c)(1)'s list mixes fact-bound defenses (e.g., contributory negligence) with usually legal ones (e.g., res judicata), so the text supports no exception for 'purely legal' defenses. Rules 15(a) and 16(b)(4) likewise draw no law/fact distinction. (2) Respondent's proposed exemption is unclear, at times framed as mandatory ('courts should address it') and at times as permissive ('courts may consider'). (3) Its 'background principle' reasoning would spread to the Criminal, Bankruptcy, and Appellate Rules and the Supreme Court's own Rules, gutting deadlines and prerequisites for any legal argument. (4) In any event, the 'personal staff' question here was a mixed question that turned on factual work, not a pure question of law. The governing legal standard was never disputed; only its application to the facts was.",
+      "respondent_position": "The Fulton Judicial Circuit District Attorney's Office concedes that Rule 8(c) is mandatory in directing defendants to plead affirmative defenses. It argues, however, that the Rule says nothing about the consequence of failing to do so. Unlike Rule 12(h), which expressly specifies waiver, Rule 8 imposes no automatic waiver or forfeiture, so ordinary background principles govern. Under those principles, parties may raise new legal arguments at summary judgment and later stages. Courts therefore have discretion to consider an unpleaded affirmative defense, particularly one presenting a pure question of law needing no further factual development, when the plaintiff suffers no prejudice. The Eleventh Circuit correctly held that the district court could decide the 'personal staff' defense on the merits. Supporting amici make related points. Professor Derek Muller argues that trial courts should resolve meritorious, non-prejudicial legal defenses on the merits and that the Rules are more flexible than petitioner suggests. West Virginia and 16 other states, along with Michael J. Showalter, also support affirmance.",
+      "key_precedents": [
+        "Wood v. Milyard, 566 U.S. 463 (2012): recognizing exceptions to the rule that federal courts will not consider a forfeited affirmative defense",
+        "Day v. McDonough, 547 U.S. 198 (2006): court's discretion to consider an untimeliness defense the state did not properly raise",
+        "Granberry v. Greer, 481 U.S. 129 (1987): appellate consideration of a nonexhaustion defense not raised below",
+        "U.S. Bank N.A. v. Village at Lakeridge, LLC, 583 U.S. 387 (2018): mixed questions of law and fact; the standard depends on whether the work is primarily legal or factual (cited by petitioner)",
+        "Younge v. Fulton Judicial Circuit District Attorney's Office, No. 23-11418, 2025 WL 974309 (11th Cir. Apr. 1, 2025): the decision below"
+      ],
+      "legal_complexity": "Moderate"
+    },
+    "justice_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Justice Alito's strongest point is that Rule 8(c)(1), unlike Rule 12(h)(1), names no consequence for noncompliance. But the drafters did not need to: as Justice Barrett explains, Rules 15(a), 16(b)(4), and 15(b)(2) together supply the consequence, and the express trial-by-consent exception implies that no unwritten 'no-prejudice' exception exists. I also agree with Justice Kavanaugh that Day's remark finding 'no dispositive difference' between noticing a forfeited defense and permitting amendment under Rule 15 points toward channeling late defenses through the amendment process, not around it. Rule 56(f) lets a court rely on grounds the parties did not argue, but it does not let a court add defenses the pleadings never contained, or Rule 8(c) would mean nothing. To keep the broadest possible majority, I would assign an opinion holding only that, when the plaintiff timely objects, a district court may not grant summary judgment on an unpleaded affirmative defense unless it first grants leave to amend under Rules 15 and 16. That opinion would leave open whether the personal-staff question is mixed under U.S. Bank v. Village at Lakeridge, appellate discretion over forfeited legal issues, and whether leave to amend may be granted on remand.",
+        "is_final": true
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Justice Alito's new reliance on Rule 61 is his strongest argument, but it fails on the text. Rule 61 tells courts to disregard errors that do not affect substantial rights, and the error here is not a technical misstep. It is the decision of a case on a defense that was never in it, made over a timely objection, without the diligence showing Rule 16(b)(4) requires. Treating that as harmless because Dr. Younge had notice and briefed the merits would recreate through Rule 61 the very 'no prejudice' exception that Rule 15(b)(2)'s express trial-by-consent provision excludes by negative implication, as Justice Barrett explains. Good cause turns on the movant's diligence, not on the opponent's lack of prejudice, so we cannot presume the district court would have found it when Respondent never tried to show it. The Rules Enabling Act gives courts no warrant to swap a standard the rules prescribe for one they find more efficient. I therefore remain with the Chief Justice's narrow holding: where the plaintiff timely objects, the defendant must proceed through Rules 15 and 16, and the district court may consider leave on remand.",
+        "is_final": true
+      },
+      "Samuel Alito": {
+        "vote": "Petitioner",
+        "confidence": 0.44999999999999996,
+        "reasoning": "My remaining ground for affirmance was Rule 61, and Justice Kavanaugh's point about what Rule 16(b)(4) actually measures undermines it: good cause turns on the movant's diligence, not on whether the opponent was prejudiced. A harmless-error affirmance premised on Dr. Younge's notice and full briefing would therefore not cure the omission. It would silently substitute a prejudice test for the diligence test the Rule prescribes. My assumption that a Rule 16 motion would be granted as a formality also cannot hold, because no court has yet asked whether Respondent was diligent, and an appellate court is poorly placed to answer that question in the first instance. As Justice Kagan's reliance on Hamer underscores, a claim-processing rule that is timely invoked must be enforced. Because the Chief Justice's narrow framing leaves the district court free to grant leave on remand and leaves appellate discretion over forfeited legal questions undisturbed, my practical concerns for courts and public employers are largely answered, and I will join that opinion. I may write separately to emphasize the district court's latitude on remand.",
+        "is_final": true
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Justice Alito's new Rule 61 argument is the strongest remaining case for affirmance, but it would bring back through harmless-error review the same no-prejudice exception that he now concedes the Rules foreclose. As Justice Kavanaugh explains, Rule 16(b)(4) good cause turns on the movant's diligence, not the absence of prejudice. So we cannot call it 'almost certain' that a district court would have found good cause for a defense Respondent never sought leave to add. Denying Dr. Younge that diligence inquiry is the very substantial right that Rule 61 protects. Nor does briefing the personal-staff question over a timely objection show she suffered no harm: she argued on the defendant's chosen ground because she had no choice, and the fact-bound nature of that exclusion means she may well have pursued different discovery had it been pleaded. I join the Chief Justice's narrow disposition, which leaves the district court free on remand to grant leave if Rules 15 and 16 are truly satisfied.",
+        "is_final": true
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.7,
+        "reasoning": "Justice Alito's new Rule 61 argument is now Respondent's strongest point, but it brings the no-prejudice exception back in under another name. If a court may affirm whenever the objecting plaintiff had notice and briefed the issue, Rule 16(b)(4) loses its force. As Justice Kavanaugh explains, good cause turns on the movant's diligence, not on whether the opponent was harmed. Respondent never attempted that showing, and no court has made that discretionary judgment, so we cannot call the error harmless by predicting how the district court would have ruled. Nor are a timely objecting party's rights insubstantial when she is entitled to have the case decided on the pleadings as framed and any departure tested under the governing standard. I therefore remain with the Chief Justice's narrow holding, which leaves Respondent free to seek leave on remand.",
+        "is_final": true
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.78,
+        "reasoning": "Justice Alito's new Rule 61 argument is his strongest, but it fails on the text. Rule 61 excuses errors that leave substantial rights untouched. Rules 15 and 16 give a plaintiff a real right to hold her opponent to the pleadings, and a late defense comes in only on good cause under Rule 16(b)(4), which turns on the movant's diligence, not on the absence of prejudice. Reading Rule 61 to excuse any bypass where the plaintiff had notice and briefed the issue would simply bring back through the back door the free-floating no-prejudice exception that Justice Barrett's negative-implication reading of Rule 15(b)(2) forecloses. Nor can we assume the district court would 'almost certainly' find good cause when Respondent never even tried to show diligence. That discretionary judgment belongs to the district court in the first instance, not to an appellate court labeling the omission harmless. I remain with the Chief Justice's narrow holding: where the plaintiff timely objects, the defendant must proceed through Rules 15 and 16, and Respondent may seek leave on remand.",
+        "is_final": true
+      },
+      "Brett Kavanaugh": {
+        "vote": "Petitioner",
+        "confidence": 0.75,
+        "reasoning": "Justice Alito's new Rule 61 argument is the strongest remaining case for affirmance, but I don't think it works. First, it would bring back through harmless-error review the same free-floating 'no prejudice' exception that he now concedes is hard to reconcile with Rules 15 and 16. Second, it assumes the answer to a question no court has asked. Rule 16(b)(4) good cause turns on the movant's diligence, not merely on the plaintiff's lack of surprise. Respondent never tried to explain its delay, so neither we nor the court of appeals can say that a properly filed motion 'would almost certainly' have been granted. Rule 61 excuses errors that do not affect substantial rights, but a timely-objecting party's right to have the case decided on the pleaded defenses, unless the Rules' own amendment standards are met, is exactly the kind of substantial right those Rules protect. I share his concern for practical costs, and I agree with the Chief Justice, Justice Barrett, and Justice Thomas that the remedy is modest: remand, where the district court may grant leave if Respondent shows good cause. That disposition leaves open the Village at Lakeridge question and appellate discretion over purely legal issues, which keeps the holding narrow and stable.",
+        "is_final": true
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.75,
+        "reasoning": "Justice Alito's new reliance on Rule 61 is the strongest remaining argument for affirmance, but it reintroduces through harmless-error review the same no-prejudice exception that the Rules' text forecloses. Whether the error 'affect[ed] substantial rights' depends on whether the defense could properly have entered the case. That turns on Rule 16(b)(4) good cause, which Justice Kavanaugh rightly notes asks about the movant's diligence, not merely the absence of prejudice to the opponent. Respondent never attempted that showing, and the district court never made that discretionary finding, so we cannot presume the answer on appeal and call the error harmless. Treating the summary judgment ruling as a 'constructive amendment' would let Rule 61 silently override Rules 15 and 16. I therefore remain with the Chief Justice's narrow holding: where the plaintiff timely objects, the defendant must seek leave under Rules 15 and 16, and the district court may consider such a motion on remand.",
+        "is_final": true
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Justice Alito's new Rule 61 argument is his strongest yet, but it fails. An error that decides the case cannot be harmless: summary judgment rested entirely on a defense that was not in the pleadings. Treating that ruling as a 'constructive amendment' is the same no-prejudice bypass under a different label. As Justice Kavanaugh notes, Rule 16(b)(4) good cause turns on the movant's diligence, not merely on the absence of prejudice to the opponent, and no court has yet asked why Respondent waited. We cannot presume a discretionary, diligence-based ruling the district court never made. Nor does the fact that Dr. Younge briefed the merits make the error harmless. She timely objected, which forecloses consent under Rule 15(b)(2), as Justice Barrett explains, and a plaintiff should not lose her objection because she also defended herself on the merits rather than staking everything on procedure. Her case was built, through discovery and strategy, around the defenses actually pleaded, and the fact-bound personal-staff inquiry shows how much a plaintiff can lose when she cannot test that defense. A remand does not mean a pro forma motion. It means applying the standard the Rules actually prescribe, and that even-handed enforcement is what individual plaintiffs rely on. I remain with the Chief Justice's narrow disposition.",
+        "is_final": true
+      }
+    },
+    "initial_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.66,
+        "reasoning": "Rule 8(c)(1) says a party 'must' affirmatively state any affirmative defense, and the Respondent concedes the directive is mandatory. Under Kontrick v. Ryan, Eberhart v. United States, Hamer, and Nutraceutical Corp. v. Lambert, a mandatory claim-processing rule must be enforced when the opposing party properly invokes it, and courts may not invent discretionary exceptions the text does not supply. The Rules already provide the safety valve: Rule 15(a) and Rule 16(b)(4)'s good-cause standard, which Respondent never invoked. Letting a district court reach an unpleaded defense at summary judgment over a timely objection would make those provisions optional and let parties sidestep scheduling orders by calling a defense 'legal.' Day v. McDonough and Wood v. Milyard do not control, because they rest on habeas-specific comity, finality, and federalism interests that ordinary civil litigation lacks. I would decide narrowly: where the plaintiff timely objects, the defendant must seek leave to amend under Rules 15 and 16. I would leave undisturbed forfeiture-of-forfeiture principles and appellate discretion over purely legal questions, and would not reach whether the 'personal staff' exclusion is a mixed question under U.S. Bank v. Village at Lakeridge.",
+        "is_final": false
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.77,
+        "reasoning": "The Federal Rules of Civil Procedure are binding law, adopted under the Rules Enabling Act, and courts must apply them as written rather than displace them with judge-made 'background principles' of discretionary forfeiture. Rule 8(c)(1) says a party 'must' affirmatively state 'any' affirmative defense, and the Rules supply the exclusive path for curing an omission: amendment under Rule 15(a) and, after a scheduling-order deadline, a showing of 'good cause' under Rule 16(b)(4). That Rule 8, unlike Rule 12(h), does not use the word 'waiver' does not license district courts to bypass that structure whenever they find no prejudice, and the text draws no line between 'purely legal' and fact-bound defenses. As Justice Scalia's dissent in Day v. McDonough, 547 U.S. 198 (2006), which I joined, and my concurrence in the judgment in Wood v. Milyard, 566 U.S. 463 (2012), explained, the Civil Rules treat an unpleaded limitations defense as forfeited, and whatever discretionary latitude those cases allowed rested on habeas-specific comity concerns. That latitude cannot be extended to ordinary civil litigation to override the Rules' text, so the Eleventh Circuit's judgment should be reversed and the case remanded for the defendant to proceed, if at all, through Rules 15 and 16.",
+        "is_final": false
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.62,
+        "reasoning": "Rule 8(c)(1) says what a defendant 'must' plead, but unlike Rule 12(h)(1), which expressly says certain defenses are 'waive[d]' if omitted, it prescribes no consequence for noncompliance. The drafters knew how to impose automatic forfeiture and chose not to do so here, so the ordinary background rule of judicial discretion governs. This Court recognized that discretion in Day v. McDonough, 547 U.S. at 209, which found 'no dispositive difference' between a court noticing a forfeited defense on its own and permitting an amended pleading under Rule 15. Rule 56(f) likewise authorizes summary judgment on grounds not raised by a party after notice and a reasonable time to respond. Where, as here, the plaintiff had notice, briefed the personal-staff exclusion of 42 U.S.C. \u00a7 2000e(f) on the merits, and suffered no prejudice, forcing a trial on a claim Title VII does not cover would serve no purpose but formalism. It would also burden public employers and the courts. Petitioner's slippery-slope concerns are answered by the abuse-of-discretion standard, which keeps Rule 16(b)(4) deadlines meaningful where a late defense would cause real unfair surprise or prejudice. Wood v. Milyard's 'exceptional cases' language arose in the distinct appellate-habeas posture and does not displace a trial court's case-management discretion.",
+        "is_final": false
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Rule 8(c)(1) says a defendant 'must' affirmatively state 'any' affirmative defense, and the Rules supply the remedy for an omission: amendment under Rule 15(a), subject to Rule 16(b)(4)'s good-cause requirement once a scheduling deadline has passed. Rule 15(b)(2) supplies the only express escape valve, trial by consent. Letting a defendant skip those mechanisms and spring an unpleaded defense at summary judgment makes the amendment rules and scheduling orders optional for defendants, while plaintiffs remain bound by them. That asymmetry falls hardest on individual Title VII plaintiffs litigating against well-resourced institutional employers. Day v. McDonough, 547 U.S. 198, 202 (2006), and Wood v. Milyard, 566 U.S. 463, 470-71 (2012), confirm that 'ordinarily in civil litigation' an unpleaded defense is forfeited. Their narrow exceptions rested on habeas-specific comity and federalism interests and on 'exceptional' circumstances absent from ordinary civil suits. Moreover, the party-presentation principle of United States v. Sineneng-Smith (2020) counsels against courts rescuing a party from its own default. In any event, the 'personal staff' question here turned on the factual nature of Dr. Younge's work, a primarily factual inquiry under U.S. Bank v. Village at Lakeridge, not a pure question of law.",
+        "is_final": false
+      },
+      "Elena Kagan": {
+        "vote": "Respondent",
+        "confidence": 0.3,
+        "reasoning": "Fallback",
+        "is_final": false
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Rule 8(c)(1) says a party 'must' affirmatively state 'any' affirmative defense in its responsive pleading, and the Respondent concedes the command is mandatory. The Rules themselves supply the mechanism for curing an omission: amendment under Rule 15(a), and, once a scheduling-order deadline has passed, a showing of 'good cause' under Rule 16(b)(4). Letting a defendant skip that machinery by springing an unpleaded defense at summary judgment would read the good-cause requirement out of the Rules. Under Nutraceutical Corp. v. Lambert, 586 U.S. 188 (2019), mandatory claim-processing rules are not subject to judge-made equitable or discretionary exceptions when the opposing party properly invokes them, as Dr. Younge did here (Eberhart and Kontrick teach only that such rules may be forfeited if *not* invoked). The habeas line in Day v. McDonough and Wood v. Milyard rests on comity and federalism concerns unique to collateral review of state judgments and does not license courts to rewrite the ordinary civil Rules. Finally, the text draws no distinction between 'purely legal' and fact-bound defenses, and the 'personal staff' question was in any event a mixed question turning largely on facts (U.S. Bank v. Village at Lakeridge).",
+        "is_final": false
+      },
+      "Brett Kavanaugh": {
+        "vote": "Petitioner",
+        "confidence": 0.6,
+        "reasoning": "Rule 8(c)(1) says a party 'must' affirmatively state any affirmative defense, and respondent concedes that directive is mandatory. The Rules already provide the way to cure an omission: amendment under Rule 15(a) and, once a scheduling-order deadline has passed, a showing of 'good cause' under Rule 16(b)(4). A free-floating judicial 'no prejudice' exception would let defendants bypass the good-cause requirement the 1983 and 2006 amendments deliberately built into the Rules, and the proposed line between 'purely legal' and fact-bound defenses has no basis in Rule 8(c)'s mixed list. It would also be hard to administer, especially where, as here, the personal-staff question was a mixed question under U.S. Bank v. Village at Lakeridge. Day v. McDonough and Wood v. Milyard do not require a different result: they arose in the distinct habeas setting, rested on comity and finality interests specific to that context, and Day itself treated a court's ability to address a forfeited defense as comparable to permitting an amended pleading under Rule 15, which reinforces that the amendment process is the proper channel rather than replacing it. The better rule, and the one most faithful to text and to orderly case management, is that an unpleaded affirmative defense may be considered at summary judgment only after the court permits amendment under Rules 15 and 16. The district court remains free to grant leave on remand if the standards for amendment are met.",
+        "is_final": false
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.66,
+        "reasoning": "Rule 8(c)(1) uses mandatory language: a party 'must' affirmatively state 'any' avoidance or affirmative defense. Read alongside its companion rules, it supplies its own consequence for noncompliance. A defense omitted from the answer enters the case only by amendment under Rule 15(a), and after a scheduling-order deadline only on a showing of 'good cause' under Rule 16(b)(4). Rule 15(b)(2) creates an express exception for issues tried by consent, which confirms by negative implication that the drafters did not authorize a free-floating judicial exception for 'purely legal' or non-prejudicial defenses raised first at summary judgment. Respondent's reliance on Rule 12(h)'s express waiver language does not change this. Like the claim-processing rules in Kontrick, Eberhart, and Hamer, Rule 8(c) is non-jurisdictional, so it can be forfeited, but courts must enforce it when the opposing party properly objects. Day v. McDonough and Wood v. Milyard reinforce the point: they describe forfeiture as the ordinary civil rule ('forfeited if not raised in a defendant's answer or in an amendment thereto'). They permit departure only in exceptional habeas cases implicating comity and federalism, interests absent in ordinary Title VII litigation. Finally, even if a pure-law exception existed, the 'personal staff' question here is a mixed question whose application turned on factual work under U.S. Bank v. Village at Lakeridge. That leaves the judgment below doubly unsupported.",
+        "is_final": false
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Rule 8(c)(1) says a party 'must' affirmatively state any affirmative defense, and Respondent concedes the directive is mandatory. The Rules then supply the only route for curing an omission: amendment under Rule 15(a), and once a scheduling-order deadline has passed, a showing of 'good cause' under Rule 16(b)(4). Rules adopted through the Rules Enabling Act bind courts and litigants alike, so courts may not displace them with free-floating 'background' discretion. Day v. McDonough and Wood v. Milyard rested on habeas-specific comity, finality, and federalism interests that do not carry over to an ordinary Title VII suit. A no-prejudice test also ignores the Rules' other purposes: predictability, notice, and the 'speedy' resolution Rule 1 demands. Those purposes matter most to under-resourced plaintiffs, who build their discovery and litigation strategy around the defenses actually pleaded. Finally, the 'personal staff' exclusion under 42 U.S.C. \u00a7 2000e(f) is not a pure question of law here. Its application turned on fact-intensive inquiry into Dr. Younge's duties, which U.S. Bank v. Village at Lakeridge treats as primarily factual work. That undercuts even Respondent's own proposed exception.",
+        "is_final": false
+      }
+    },
+    "petitioner_votes": 9,
+    "respondent_votes": 0,
+    "predicted_winner": "Petitioner",
+    "vote_split": "9-0",
+    "average_confidence": 0.728,
+    "deliberation_rounds": 3,
+    "total_vote_changes": 2,
+    "votes_per_round": [
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.66,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.77,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.62,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Respondent",
+          "confidence": 0.3,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.6,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.66,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.5,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.76,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.76,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.76,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.6,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.78,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Petitioner",
+          "confidence": 0.44999999999999996,
+          "is_final": true
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Petitioner",
+          "confidence": 0.44999999999999996,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.78,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        }
+      }
+    ],
+    "initial_winner": "Petitioner",
+    "initial_vote_split": "7-2",
+    "run_arm": "ot2026_prereg",
+    "model_id": "claude-opus-5-5",
+    "generated_at_utc": "2026-12-02T17:41:35+00:00",
+    "started_at_utc": "2026-12-02T17:22:52+00:00",
+    "argument_date": "2026-11-02",
+    "argued_at_generation": true,
+    "input_manifest_sha256": "620798363f1fb608f9cc7987600d40dcb8692abbb9b5000e932f5688a5c5549f",
+    "n_input_files": 10,
+    "briefing_stage": "respondent_merits",
+    "pipeline_commit": "20ef22fee135f67002c962342766dc5e409c3303",
+    "parse_fallback_votes": 1
+  },
+  {
+    "docket": "25-352",
+    "llm_model": "Claude-Opus-5.5",
+    "mode": "agentic_v2",
+    "replicate": 2,
+    "has_transcripts": false,
+    "case_analysis": {
+      "focal_point": "Whether a defendant that omitted an affirmative defense (here, Title VII's 'personal staff' exemption) from its answer may still raise it in a summary-judgment motion without amending its answer, and whether a district court may consider it when the plaintiff suffers no prejudice, even if an amendment would be barred by Rule 16(b)(4)'s scheduling-order deadline.",
+      "legal_provision": "Federal Rule of Civil Procedure 8(c)(1), which says a party 'must' affirmatively state any affirmative defense in its responsive pleading, read together with Rules 12(h), 15(a), and 16(b)(4). The underlying merits defense is the 'personal staff' exclusion from Title VII's definition of 'employee' (42 U.S.C. \u00a7 2000e(f)).",
+      "petitioner_position": "Dr. Younge argues that Rule 8(c)(1) is mandatory: a defendant 'must' plead affirmative defenses, so one omitted from the answer cannot support summary judgment unless the defendant properly amends. Amendment is governed by Rule 15(a) and, after a scheduling-order deadline, by Rule 16(b)(4)'s good-cause standard, which a defendant cannot bypass by simply raising the defense in a summary-judgment motion. The Rules apply to 'any' and 'every' affirmative defense, and Rule 8(c)(1)'s list mixes fact-bound defenses (e.g., contributory negligence) with largely legal ones (e.g., res judicata). Neither Rule 8 nor Rules 15(a) and 16(b)(4) distinguish legal from factual issues. Respondent's proposed exemption for 'purely legal' arguments is therefore atextual. It is also unclear whether that exemption is mandatory ('courts should') or permissive ('courts may'). If adopted, it would logically extend to the Criminal, Bankruptcy, and Appellate Rules and the Supreme Court's own Rules, letting parties ignore deadlines and prerequisites for any legal argument. Finally, the exemption would not help respondent anyway: whether Younge was 'personal staff' turned on factual work, not on a disputed legal standard.",
+      "respondent_position": "The Fulton County District Attorney's Office agrees that Rule 8(c) is mandatory but argues that Rule 8 specifies no consequence for omitting a defense. Rule 12(h), by contrast, expressly provides for waiver, which shows that failure to plead is not a per se waiver. Background principles permit parties to raise new legal arguments at summary judgment and later stages, and nothing in Rule 8 departs from that ordinary rule. The Supreme Court has itself recognized exceptions to the rule against considering forfeited affirmative defenses. So a district court has discretion to consider an unpleaded defense at summary judgment when it raises a question of law needing no further factual development and the plaintiff suffers no prejudice. Rules 15 and 16 are themselves flexible, which undercuts any claim of circumvention. The Eleventh Circuit's judgment should be affirmed. Supporting amici: Professor Derek Muller, West Virginia joined by 16 other States, and Michael J. Showalter.",
+      "key_precedents": [
+        "Wood v. Milyard, 566 U.S. 463 (2012): exceptions to the rule against considering forfeited affirmative defenses",
+        "Granberry v. Greer, 481 U.S. 129 (1987): court considered a non-exhaustion defense not raised below",
+        "Day v. McDonough, 547 U.S. 198 (2006): court may raise an untimeliness defense on its own despite the State's omission",
+        "U.S. Bank N.A. v. Village at Lakeridge, LLC, 583 U.S. 387 (2018): mixed questions of law and fact; cited by petitioner to show the 'personal staff' issue was primarily factual",
+        "Younge v. Fulton Judicial Circuit District Attorney's Office, No. 23-11418, 2025 WL 974309 (11th Cir. Apr. 1, 2025): decision below"
+      ],
+      "legal_complexity": "Moderate"
+    },
+    "justice_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.85,
+        "reasoning": "Justice Alito's remaining point, that Rule 56(f) shows the Rules tolerate some flexibility, is fair, but that flexibility lets a court choose among grounds within the case as pleaded, after notice; it does not let a court bypass Rule 16(b)(4)'s good-cause requirement for adding a defense the pleadings omit. His Rule 12(h) contrast, as Justices Gorsuch and Barrett explain, shows only that Rule 8(c) defenses can be cured, and the Rules specify the cure: amendment under Rules 15(a) and 16(b)(4). Justice Kagan's formulation lets us decide the case on that ground alone. A district court may treat a late-raised affirmative defense as a request to amend, but it must apply good cause once the scheduling deadline has passed, and lack of prejudice cannot substitute for that showing. I will keep the opinion to that holding, vacate and remand, and leave aside the claim-processing framing and the question whether the personal-staff issue is legal or factual, so that all nine of us can join and Justice Alito remains free to write separately about district courts' discretion in finding good cause.",
+        "is_final": true
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Rule 8(c)(1) states that a party 'must affirmatively state any avoidance or affirmative defense' in its responsive pleading. The Rules then supply the only route for curing an omission: amendment under Rule 15(a), which after a scheduling-order deadline 'may be modified only for good cause and with the judge's consent' under Rule 16(b)(4). Respondent's proposed discretion to consider unpleaded 'purely legal' defenses whenever the plaintiff shows no prejudice appears nowhere in that text, and it would let a defendant bypass the good-cause requirement simply by relabeling a forfeited defense as a summary-judgment argument. As I explained in my concurrence in Wood v. Milyard, joined by Justice Scalia, and as Justice Scalia's dissent in Day v. McDonough recognized, the Federal Rules treat limitations and other affirmative defenses as forfeited if not pleaded, and courts lack free-floating authority to revive them; even Day and Wood confined any exception to 'exceptional' habeas circumstances involving comity with state courts, which are absent in this Title VII suit. Judge-made doctrine cannot override the Rules' structure (see Smith v. Spizzirri; Black v. United States), so absent a proper amendment satisfying Rules 15 and 16, the district court could not grant summary judgment on the unpleaded 'personal staff' exemption under 42 U.S.C. \u00a7 2000e(f).",
+        "is_final": true
+      },
+      "Samuel Alito": {
+        "vote": "Petitioner",
+        "confidence": 0.44999999999999996,
+        "reasoning": "Justice Kagan's proposed rule resolves the concern that kept me with respondent. Under her approach, a district court may treat a late-raised defense as a motion to amend, but it must apply Rule 16(b)(4)'s good-cause standard. That preserves the practical safety valve I cared about: a public employer with a meritorious defense is not forced into a pointless trial if it can show diligence. It also avoids the bypass of scheduling orders that I had already flagged as a real problem. I remain unpersuaded by Justice Gorsuch's suggestion that Rule 12(h)'s express waiver language is irrelevant, and I think Rule 56(f) shows the Rules tolerate some flexibility. But Justice Barrett and Justice Kavanaugh are right that Day and Wood themselves say an unpleaded defense is 'ordinarily' forfeited in civil litigation 'unless raised in an amendment thereto.' Their exceptions rest on habeas-specific comity interests I cannot fairly extend to Title VII. And as Justices Sotomayor and Kavanaugh note, the 'personal staff' inquiry under \u00a7 2000e(f) turns on Dr. Younge's actual duties, so the premise of a purely legal, no-prejudice exception does not fit this case anyway. I would join a narrow judgment that vacates and remands so respondent can seek leave to amend under Rules 15 and 16. I would write separately to stress that district courts retain meaningful discretion in finding good cause.",
+        "is_final": true
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.85,
+        "reasoning": "The strongest remaining argument for respondent is Justice Alito's view that Rule 12(h)'s express waiver language, together with Rule 56(f), shows the Rules tolerate flexibility for unpleaded Rule 8(c) defenses. I agree with Justices Gorsuch and Barrett that the contrast shows the opposite: Rule 8(c) defenses differ only in being curable, and the Rules say how to cure them, through Rule 15(a) and, after a scheduling deadline, Rule 16(b)(4). I will join the Chief Justice's narrow opinion vacating and remanding, and I welcome Justice Alito's join. But any separate writing about district-court discretion should not blur the standard: good cause under Rule 16(b)(4) turns chiefly on the movant's diligence, not on whether the plaintiff can prove prejudice. On remand, the court should also remember that Dr. Younge litigated through discovery without notice that her actual duties were at issue, so any amendment may require reopening discovery rather than immediately resolving the personal-staff question against her.",
+        "is_final": true
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "The strongest remaining point for respondent is Justice Alito's view that Rule 12(h)'s express waiver language and Rule 56(f)'s flexibility show the Rules tolerate some judicial latitude over unpleaded defenses. That latitude is real, but it runs through the amendment rules rather than around them. Rule 56(f) lets a court decide grounds within the pleadings after notice, and Rule 16(b)(4) gives the district court substantial discretion in judging diligence and good cause, so his separate writing on that discretion fits comfortably with our narrow judgment. Like the Chief Justice and Justice Kavanaugh, I would vacate and remand so respondent can seek leave to amend under Rules 15 and 16(b)(4). Lack of prejudice cannot substitute for good cause, and we should decide nothing about Justice Barrett's claim-processing framing or whether the personal-staff question is legal or factual.",
+        "is_final": true
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.78,
+        "reasoning": "Justice Alito's argument is the strongest on the other side, but it does not undermine my reading of the text. The Rule 12(h) contrast cuts against him. Rule 12(h)(1) marks out defenses that are lost for good, even if the party later amends. Rule 8(c) defenses are different only because they can be revived, and the Rules say exactly how: amendment under Rule 15(a), subject to Rule 16(b)(4)'s good-cause standard once the scheduling deadline has passed. Silence about consequences in Rule 8(c) is not an invitation for judges to write a third, no-prejudice path. Rule 56(f) does not supply one either. It lets a court rule on grounds the parties did not argue within the case as pleaded, after notice. Reading it to revive unpleaded affirmative defenses would make Rule 16(b)(4)'s good cause, a requirement the drafters adopted through the Rules Enabling Act, optional whenever a defendant files a summary-judgment motion. Day's 'no dispositive difference' remark also presupposed the Rule 15 framework and arose in the habeas setting. I agree with Justices Kagan and Barrett that a court may treat a late-raised defense as a motion to amend, but it must actually apply good cause. Lack of prejudice cannot substitute for that showing, and the fact-bound 'personal staff' question here would not qualify as 'purely legal' anyway.",
+        "is_final": true
+      },
+      "Brett Kavanaugh": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Justice Alito's remaining point is the strongest one left for respondent: Rule 12(h) spells out waiver while Rule 8(c) does not, and Rule 56(f) shows the Rules allow some flexibility. But I agree with Justices Gorsuch and Barrett that the Rules supply Rule 8(c)'s consequence through Rules 15(a) and 16(b)(4). Rule 56(f) lets a court decide grounds within the case as pleaded; it does not add an unpleaded affirmative defense on which the defendant bears the burden. Justice Alito's move to join a narrow judgment confirms that Justice Kagan's approach answers the practical concern. A district court may treat the late defense as a motion to amend, so a diligent public employer with a meritorious defense is not forced into a pointless trial, while scheduling orders remain meaningful. Like the Chief Justice, I would vacate and remand without reaching the claim-processing framing or whether the personal-staff question is legal or factual. I would welcome Justice Alito's separate writing on district courts' discretion in finding good cause, since that discretion is exactly what keeps the rule workable.",
+        "is_final": true
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.82,
+        "reasoning": "Justice Alito still presses two points: the Rule 12(h) contrast and Rule 56(f)'s flexibility. Neither shows that Rule 8(c)'s 'must' lacks a remedy. As Justices Sotomayor and Gorsuch explain, Rule 12(h)(1) singles out defenses that cannot be revived even by amendment. Rule 8(c) defenses, by contrast, can be revived only through Rules 15(a) and 16(b)(4). And Rule 56(f)'s notice provision operates within the issues the pleadings frame; it does not supply a separate path around good cause. I agree with the Chief Justice and Justice Kagan that the opinion should go no further than necessary. My claim-processing framing is an accurate description of the Rules, but it is not needed to decide this case, so I am content to set it aside. I would join a judgment that vacates and remands for the district court to treat the late defense as a motion to amend and apply good cause. I would also welcome Justice Alito's concurrence on district-court discretion, provided it does not suggest that lack of prejudice can substitute for diligence.",
+        "is_final": true
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Justice Alito offers the strongest case for respondent, but his arguments do not hold up. First, Rule 12(h)'s express waiver language does not mean Rule 8(c) carries no consequence: the Rules already supply that consequence through Rules 15 and 16. Second, Day's statement that there is 'no dispositive difference' between a court noticing a forfeited defense and permitting an amendment actually cuts the other way. If a late-raised defense is the functional equivalent of an amendment, then, as Justice Kagan explains, it must satisfy Rule 16(b)(4)'s good-cause standard once the scheduling deadline has passed. Third, Rule 56(f) lets a court rely on grounds the parties did not argue within the existing pleadings; it does not authorize reviving a defense the defendant never pleaded. As for wasted resources, the remedy is already in the Rules: a defendant with a genuinely meritorious defense can move to amend and show good cause. Lack of prejudice cannot substitute for that showing, particularly where, as Justices Sotomayor and Gorsuch note, the personal-staff question turned on facts about Dr. Younge's actual duties that she was entitled to develop in discovery with notice of the defense.",
+        "is_final": true
+      }
+    },
+    "initial_votes": {
+      "John Roberts": {
+        "vote": "Petitioner",
+        "confidence": 0.7,
+        "reasoning": "Rule 8(c)(1) says a party 'must' state 'any' affirmative defense, and the Rules already supply the ways to cure an omission: amendment under Rule 15(a), subject after a scheduling deadline to Rule 16(b)(4)'s good-cause standard, plus the express trial-by-consent exception in Rule 15(b)(2). The drafters' choice of those specific safety valves, adopted through the Rules Enabling Act process, counsels strongly against courts creating an additional, atextual 'purely legal question, no prejudice' exception that would let defendants bypass scheduling orders. The forfeiture exceptions in Granberry, Day, and Wood rest on habeas-specific interests in comity, finality, and federal-state relations under a distinct statutory and Habeas Rules framework, so they do not license general discretion to override the Civil Rules. The narrowest disposition is to hold that an unpleaded affirmative defense may be considered at summary judgment only if the defendant obtains leave to amend under Rules 15 and 16. That holding leaves district courts' ordinary amendment discretion intact and requires vacatur and remand rather than any broader pronouncement.",
+        "is_final": false
+      },
+      "Clarence Thomas": {
+        "vote": "Petitioner",
+        "confidence": 0.8,
+        "reasoning": "Rule 8(c)(1) states that a party 'must affirmatively state any avoidance or affirmative defense' in its responsive pleading. The Rules then supply the only route for curing an omission: amendment under Rule 15(a), which after a scheduling-order deadline 'may be modified only for good cause and with the judge's consent' under Rule 16(b)(4). Respondent's proposed discretion to consider unpleaded 'purely legal' defenses whenever the plaintiff shows no prejudice appears nowhere in that text, and it would let a defendant bypass the good-cause requirement simply by relabeling a forfeited defense as a summary-judgment argument. As I explained in my concurrence in Wood v. Milyard, joined by Justice Scalia, and as Justice Scalia's dissent in Day v. McDonough recognized, the Federal Rules treat limitations and other affirmative defenses as forfeited if not pleaded, and courts lack free-floating authority to revive them; even Day and Wood confined any exception to 'exceptional' habeas circumstances involving comity with state courts, which are absent in this Title VII suit. Judge-made doctrine cannot override the Rules' structure (see Smith v. Spizzirri; Black v. United States), so absent a proper amendment satisfying Rules 15 and 16, the district court could not grant summary judgment on the unpleaded 'personal staff' exemption under 42 U.S.C. \u00a7 2000e(f).",
+        "is_final": false
+      },
+      "Samuel Alito": {
+        "vote": "Respondent",
+        "confidence": 0.6,
+        "reasoning": "Rule 8(c)(1) says a party 'must' plead affirmative defenses, but it says nothing about the consequence of omission. Rule 12(h), by contrast, expressly prescribes waiver for certain defenses, and that textual contrast counsels against reading an automatic, non-discretionary forfeiture rule into Rule 8(c). Day v. McDonough, 547 U.S. 198 (2006), found 'no dispositive difference' between a court's noticing a forfeited defense on its own and permitting an amendment under Rule 15, and Wood v. Milyard, 566 U.S. 463 (2012), confirmed that courts have the authority, though not the obligation, to reach forfeited defenses. Rule 56(f), which lets a district court grant summary judgment on grounds not raised by a party after notice and a reasonable time to respond, reinforces that a no-prejudice discretionary standard is built into the Rules themselves. As a practical matter, forcing a public employer to trial on a Title VII claim that fails as a matter of law, solely because of a pleading omission that caused the plaintiff no prejudice, would waste judicial and public resources without serving any interest the Rules protect. Still, petitioner's warning that the Rule 16(b)(4) good-cause requirement for amending after the scheduling deadline could be evaded is a real concern, so I would emphasize that this discretion is limited and reviewable for abuse.",
+        "is_final": false
+      },
+      "Sonia Sotomayor": {
+        "vote": "Petitioner",
+        "confidence": 0.76,
+        "reasoning": "Rule 8(c)(1) says a party 'must' affirmatively state any affirmative defense, and the Rules already supply the remedy for an omission: amendment under Rule 15(a), and, once a scheduling-order deadline has passed, a showing of good cause under Rule 16(b)(4). Letting a defendant skip that process by raising an unpleaded defense in a summary-judgment motion would make those requirements optional for the better-resourced party, here an employer, and would leave civil-rights plaintiffs like Dr. Younge litigating against a moving target after discovery has closed. Day v. McDonough and Wood v. Milyard confirm that a statute of limitations is 'ordinarily' forfeited if not raised in the answer 'or in an amendment thereto.' The narrow exceptions those cases recognized rested on habeas-specific interests in comity, finality, and federal-state judicial relations that are absent from ordinary Title VII litigation. Respondent's proposed 'purely legal question' carve-out has no basis in the text of Rules 8, 15, or 16. It would not save respondent anyway, because whether Younge was 'personal staff' under 42 U.S.C. \u00a7 2000e(f) turns on the facts of her actual duties, a mixed question that is primarily factual under U.S. Bank v. Village at Lakeridge.",
+        "is_final": false
+      },
+      "Elena Kagan": {
+        "vote": "Petitioner",
+        "confidence": 0.68,
+        "reasoning": "Rule 8(c)(1) says a defendant 'must' plead affirmative defenses. The Rules then prescribe how a missed defense can be added: amendment under Rule 15(a), and, once a scheduling-order deadline has passed, a showing of 'good cause' under Rule 16(b)(4). Letting a defendant skip that pathway by raising the defense for the first time at summary judgment would make the good-cause requirement a dead letter, and nothing in the text supports a free-floating exception for 'purely legal' defenses. As in Nutraceutical Corp. v. Lambert, courts may not invent flexibility the Rules withhold. Day and Wood support petitioner, not respondent: both start from the baseline that a limitations defense is 'forfeited if not raised in a defendant's answer or in an amendment thereto,' and both allow departures only in 'exceptional cases' grounded in habeas-specific comity and federalism concerns that are absent from an ordinary Title VII suit. The workable rule is a simple one: a district court may treat a late-raised defense as a request to amend, but it must apply Rule 16(b)(4)'s good-cause standard, and lack of prejudice to the plaintiff cannot substitute for that showing.",
+        "is_final": false
+      },
+      "Neil Gorsuch": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Rule 8(c)(1) says a party 'must' affirmatively state 'any' avoidance or affirmative defense in its responsive pleading. The Rules then provide the exclusive routes for curing an omission: Rule 15(a) amendment, Rule 16(b)(4)'s good-cause standard once a scheduling deadline has passed, and Rule 15(b)(2)'s trial-by-consent exception. Where the drafters wrote specific exceptions, courts may not add a free-floating 'purely legal question, no prejudice' exception that appears nowhere in the text. Rule 12(h)'s express waiver language does not imply that an omission under Rule 8 is costless, because the Federal Rules have the force of statute (Business Guides v. Chromatic Communications; Pavelic & LeFlore). The forfeiture exceptions recognized in Day v. McDonough, Granberry, and Wood v. Milyard rest on habeas-specific concerns of comity, finality, and federalism, along with the court's screening role under Habeas Rule 4. They do not reflect a general license to disregard Civil Rule 8(c). Respondent's approach would let litigants bypass scheduling orders whenever they label an argument 'legal,' and here the personal-staff question was in any event a fact-bound mixed question under U.S. Bank v. Village at Lakeridge.",
+        "is_final": false
+      },
+      "Brett Kavanaugh": {
+        "vote": "Petitioner",
+        "confidence": 0.65,
+        "reasoning": "Rule 8(c)(1) says a party 'must' affirmatively state any affirmative defense, and the Rules already provide the way to fix an omission: amendment under Rule 15(a), and after a scheduling-order deadline, a showing of 'good cause' under Rule 16(b)(4). Letting a defendant skip that step by raising the defense for the first time at summary judgment would make Rule 16(b)(4) optional. That would undermine the case-management discipline the 1983 and 2015 amendments were meant to enforce. Blonder-Tongue Laboratories v. University of Illinois Foundation, 402 U.S. 313, 350 (1971), treated an unpleaded defense as ordinarily waived and cured it through Rule 15 amendment, not through free-floating judicial discretion. Day v. McDonough, Granberry v. Greer, and Wood v. Milyard rest on habeas-specific comity, finality, and federalism interests, along with the Habeas Rules' screening provisions, that do not carry over to ordinary Title VII litigation between private parties and a local government. Respondent's proposed exception for 'purely legal' defenses has no basis in the text, would be hard to administer, and would not apply here anyway, because whether Younge was 'personal staff' turns on fact-bound inquiry into her actual duties (see U.S. Bank v. Village at Lakeridge on mixed questions). As a practical matter, the result is not harsh: a defendant with a genuinely meritorious late-discovered defense can seek leave to amend and try to show good cause, and the district court keeps its discretion under Rules 15 and 16 to grant it.",
+        "is_final": false
+      },
+      "Amy Coney Barrett": {
+        "vote": "Petitioner",
+        "confidence": 0.72,
+        "reasoning": "Rule 8(c)(1) says a party 'must' affirmatively state 'any' affirmative defense in its responsive pleading. The Rules then set out the exclusive routes for curing an omission: amendment under Rule 15(a), good cause under Rule 16(b)(4) once a scheduling-order deadline passes, and trial by consent under Rule 15(b)(2). Because the drafters wrote that one express exception for issues tried by consent, the expressio unius canon counsels against judges inventing a further atextual exception for 'purely legal' defenses raised at summary judgment, and the Rules' list of affirmative defenses mixes legal and factual matters without distinction. Respondent's reliance on Wood v. Milyard, Day v. McDonough, and Granberry v. Greer is misplaced. Those cases rest on habeas-specific interests in comity, federalism, and finality, and Day itself recognized that 'ordinarily in civil litigation' an unpleaded defense is forfeited unless raised 'in an amendment thereto.' Finally, Rule 8(c) is a mandatory claim-processing rule. Under Eberhart v. United States, Hamer v. Neighborhood Housing Services, and Manrique v. United States, such a rule must be enforced when the opposing party timely objects, as Dr. Younge did. A no-prejudice discretionary exception cannot override that text or let a defendant bypass Rule 16(b)(4)'s good-cause requirement.",
+        "is_final": false
+      },
+      "Ketanji Brown Jackson": {
+        "vote": "Petitioner",
+        "confidence": 0.75,
+        "reasoning": "Rule 8(c)(1) says a defendant 'must' affirmatively state any affirmative defense in its responsive pleading. The Rules then supply the only routes for curing an omission: amendment under Rule 15(a), the good-cause showing Rule 16(b)(4) requires once a scheduling-order deadline has passed, and Rule 15(b)(2)'s trial-consent exception. That the drafters wrote express exceptions shows courts should not invent a further discretionary carve-out for 'purely legal' defenses raised at summary judgment. The forfeited-defense exceptions in Day v. McDonough, Wood v. Milyard, and Granberry v. Greer rest on habeas-specific interests in comity, federalism, and harmonious state-federal judicial relations. Wood itself confined them to 'exceptional cases,' and Day reaffirmed that 'ordinarily in civil litigation' an unpleaded defense is forfeited unless raised in the answer 'or in an amendment thereto.' Allowing a well-resourced government defendant to skip the scheduling order's good-cause requirement undermines the procedural fairness and predictability litigants rely on. That concern is especially acute here, because whether Dr. Younge was 'personal staff' depended on the facts of her actual duties, which she was entitled to develop through discovery with notice of the defense (cf. U.S. Bank v. Village at Lakeridge on mixed questions).",
+        "is_final": false
+      }
+    },
+    "petitioner_votes": 9,
+    "respondent_votes": 0,
+    "predicted_winner": "Petitioner",
+    "vote_split": "9-0",
+    "average_confidence": 0.772,
+    "deliberation_rounds": 2,
+    "total_vote_changes": 1,
+    "votes_per_round": [
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.7,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Respondent",
+          "confidence": 0.6,
+          "is_final": false
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.76,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.68,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.65,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.75,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.74,
+          "is_final": false
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.78,
+          "is_final": false
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.72,
+          "is_final": false
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.78,
+          "is_final": false
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": false
+        },
+        "Samuel Alito": {
+          "vote": "Petitioner",
+          "confidence": 0.44999999999999996,
+          "is_final": false
+        }
+      },
+      {
+        "John Roberts": {
+          "vote": "Petitioner",
+          "confidence": 0.85,
+          "is_final": true
+        },
+        "Clarence Thomas": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Samuel Alito": {
+          "vote": "Petitioner",
+          "confidence": 0.44999999999999996,
+          "is_final": true
+        },
+        "Sonia Sotomayor": {
+          "vote": "Petitioner",
+          "confidence": 0.85,
+          "is_final": true
+        },
+        "Elena Kagan": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Neil Gorsuch": {
+          "vote": "Petitioner",
+          "confidence": 0.78,
+          "is_final": true
+        },
+        "Brett Kavanaugh": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        },
+        "Amy Coney Barrett": {
+          "vote": "Petitioner",
+          "confidence": 0.82,
+          "is_final": true
+        },
+        "Ketanji Brown Jackson": {
+          "vote": "Petitioner",
+          "confidence": 0.8,
+          "is_final": true
+        }
+      }
+    ],
+    "initial_winner": "Petitioner",
+    "initial_vote_split": "8-1",
+    "run_arm": "ot2026_prereg",
+    "model_id": "claude-opus-5-5",
+    "generated_at_utc": "2026-12-02T17:41:35+00:00",
+    "started_at_utc": "2026-12-02T17:22:52+00:00",
+    "argument_date": "2026-11-02",
+    "argued_at_generation": true,
+    "input_manifest_sha256": "620798363f1fb608f9cc7987600d40dcb8692abbb9b5000e932f5688a5c5549f",
+    "n_input_files": 10,
+    "briefing_stage": "respondent_merits",
+    "pipeline_commit": "20ef22fee135f67002c962342766dc5e409c3303",
+    "parse_fallback_votes": 0
+  }
+]

@@ -2,10 +2,12 @@
 
 from __future__ import annotations
 
+import hashlib
 import logging
 import time
 
 from langchain_core.documents import Document
+from langchain_core.embeddings import Embeddings
 from langchain_community.vectorstores import FAISS
 from langchain_community.retrievers import BM25Retriever
 from sentence_transformers import CrossEncoder
@@ -25,15 +27,84 @@ def _get_cross_encoder() -> CrossEncoder:
     return _cross_encoder
 
 
+# Cache of finished indexes, keyed by the exact text of the documents.
+# hybrid_retrieve() is called many times per case with the same documents
+# (case setup plus every justice's precedent research); without the cache each
+# call re-embedded the whole case with the OpenAI embeddings API. The index
+# built from identical documents is the same, so results are unchanged.
+_faiss_cache: dict[str, FAISS] = {}
+
+# Embedding tokens sent to the API by this process (documents + queries),
+# so runners can report embedding cost alongside model cost.
+EMBED_TOKENS = {"tokens": 0, "exact": True}
+_enc = None
+
+
+def _count_tokens(texts: list[str]) -> int:
+    global _enc
+    try:
+        if _enc is None:
+            import tiktoken
+            _enc = tiktoken.get_encoding("cl100k_base")  # tokenizer of text-embedding-3-*
+        return sum(len(_enc.encode(t, disallowed_special=())) for t in texts)
+    except Exception:
+        EMBED_TOKENS["exact"] = False
+        return sum(len(t) for t in texts) // 4
+
+
+class _CountingEmbeddings(Embeddings):
+    """Wraps the embedding model and counts the tokens it sends."""
+
+    def __init__(self, inner: Embeddings):
+        self.inner = inner
+
+    def embed_documents(self, texts):
+        out = self.inner.embed_documents(texts)
+        EMBED_TOKENS["tokens"] += _count_tokens(list(texts))
+        return out
+
+    def embed_query(self, text):
+        out = self.inner.embed_query(text)
+        EMBED_TOKENS["tokens"] += _count_tokens([text])
+        return out
+
+
+def _docs_key(docs: list[Document]) -> str:
+    h = hashlib.sha256()
+    for d in docs:
+        h.update(d.page_content.encode("utf-8", "ignore"))
+        h.update(b"\x00")
+    return h.hexdigest()
+
+
 def build_faiss_index(
     docs: list[Document],
     batch_size: int = 30,
 ) -> FAISS | None:
-    """Build a FAISS vector store with batched embedding and retry logic."""
+    """Build (or reuse) a FAISS vector store for these documents."""
     if not docs:
         return None
+    key = _docs_key(docs)
+    cached = _faiss_cache.get(key)
+    if cached is not None:
+        return cached
+    store, complete = _build_faiss_index_uncached(docs, batch_size)
+    if store is not None and complete:
+        _faiss_cache[key] = store
+    return store
 
-    embedding_model = models.get_embedding_model()
+
+def _build_faiss_index_uncached(
+    docs: list[Document],
+    batch_size: int = 30,
+) -> tuple[FAISS | None, bool]:
+    """Build a FAISS vector store with batched embedding and retry logic.
+
+    Returns (store, complete); complete is False if any batch failed, in which
+    case the store is not cached.
+    """
+    complete = True
+    embedding_model = _CountingEmbeddings(models.get_embedding_model())
     vector_store: FAISS | None = None
 
     for i in range(0, len(docs), batch_size):
@@ -53,12 +124,15 @@ def build_faiss_index(
                     time.sleep(wait)
                 elif attempt == 3:
                     log.error("FAISS batch failed after 3 retries: %s", e)
+                    complete = False
                     break
                 else:
                     time.sleep(5)
+        else:
+            complete = False  # all attempts used up (e.g. repeated rate limits)
         time.sleep(0.5)
 
-    return vector_store
+    return vector_store, complete
 
 
 def hybrid_retrieve(

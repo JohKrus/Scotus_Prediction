@@ -7,6 +7,17 @@ models:
   anthropic: claude-sonnet-4-6
   google: gemini-2.5-flash
 
+# OT2026 prospective arm (run_ot2026.py only; ignored by the older runners).
+# Labels are written into the prediction JSONs as llm_model.
+# Reasoning models: thinking is on and a custom temperature is not supported
+# (Claude 5.5, GPT-6.2), so provider defaults apply; Gemini is set to 1.0,
+# Google's recommended value for Gemini 3+ thinking models.
+extra_prediction_models:
+  - {label: Claude-Opus-5.5,   provider: anthropic, model: claude-opus-5-5}
+  - {label: Claude-Sonnet-5.5, provider: anthropic, model: claude-sonnet-5-5}
+  - {label: GPT-6.2-Astra,     provider: openai,    model: gpt-6.2-astra, reasoning_effort: medium}
+  - {label: Gemini-4-Argon,    provider: google,    model: gemini-4-argon, temperature: 1.0}
+
 prediction:
   replicates: 2
   temperature: 0.3
